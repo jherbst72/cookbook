@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Handgebäck",
+  "recipeIngredient": [
+    "430g Weizenmehl 700",
+    "8g aktives Gerstenmalz",
+    "140ml Wasser (18-20°C)",
+    "60ml Vollmilch",
+    "14g Backhefe",
+    "10g Butter",
+    "10g Salz"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "WEIZENVORTEIG - POOLISH",
+      "text": "Für das Weizenpoolish alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Zimmertemperatur 10-20 Stunden reifen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "HAUPTTEIG",
+      "text": "Für den Hauptteig das Wasser und Vollmilch in eine Schüssel geben, Weizenpoolish, Weizenmehl, Gerstenmalz und Hefe zufügen.\n6 Minuten langsam mischen, dann Salz und Butter hinzugeben und 3-4 Minuten schnell auskneten.\nDer Teig sollte sich vom Schüsselrand lösen. Beim Mischen mit der Küchenmaschine darauf auchten, den Teig nicht zu überkneten. Die ideale Teigtemperatur nach dem Kneten beträgt 26°C.\nDen Teig dann für 45 Minuten bei Raumtemperatur mit einem Tuch abgedeckt ruhen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufbereitung",
+      "text": "Den reifen Teig auf eine mit Roggenmehl bemehlte Arbeitsfläche geben und in 60g schwere Stücke teilen, rundschleifen und abge- deckt für 25 Minuten rasten lassen. Nun die entspannten Teiglin- ge beidseitig in Roggenmehl 500 tauchen und zu Handsemmel formen und mit dem Stern nach unten auf ein bemehltes Tuch legen und für 25 Minuten zugedeckt aufgehen lassen. Sind nun die geformten Teiglinge aufgegangen, werden die Semmel umgedreht, mit dem Stern nach oben auf ein mit Backpapier ausgelegtes Belch gelegt und mit Wasser abgesprüht."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "In das auf 235°C aufgeheizte Backrohr geben und sofort beschwa- den. Die Semmel für ca. 15-16 Minuten goldbraun backen. Auf einem Gitterrost auskühlen lassen."
+    }
+  ],
+  "recipeCategory": [
+    "Brot und Gebäck"
+  ],
+  "recipeYield": "15 Stück",
+  "prepTime": "PT12H",
+  "cookTime": "PT16M",
+  "totalTime": "PT13H36M",
+  "dateModified": "2025-10-04T17:04:59.000Z"
+}

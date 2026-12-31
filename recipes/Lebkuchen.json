@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lebkuchen",
+  "recipeIngredient": [
+    "750g Roggenmehl",
+    "250g Gelbzucker",
+    "300g Honig",
+    "100g Nüsse gerieben",
+    "100g Orangat, Zitronat, Aranzini fein gerieben",
+    "1.5EL Lebkuchengewürz",
+    "0.5TL Zimt",
+    "0.5EL Natron",
+    "0.5 Zitronen- und Orangen (Saft+Schale)",
+    "4 Eier"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Alle Zutaten zusammenmischen und zu festen Teig kneten.\n2 Tage in Klarsichtfolie im Kühlschrank rasten lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Teig nicht zu dünn ausrollen, Formen ausstechen und auf Backpapier legen.\nDanach bei 190°C Heissluft ca 5 Minuten (hell) backen."
+    }
+  ],
+  "recipeCategory": [
+    "Kekse"
+  ],
+  "recipeYield": "2 kg",
+  "dateModified": "2026-12-10T17:12:16.000Z"
+}

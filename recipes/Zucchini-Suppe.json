@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini-Suppe",
+  "recipeIngredient": [
+    "Butter",
+    "Öl",
+    "2 Zucchini",
+    "1 Zwiebel",
+    "3 Knoblauchzehen",
+    "2 Erdäpfel",
+    "2 Karotten",
+    "1L Gemüsebrühe",
+    "1 Chilischote",
+    "200ml Schlagsahne",
+    "Salz",
+    "Pfeffer schwarz",
+    "Petersilie"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Zwiebel würfeln, Knoblauch fein schneiden.\nKarotten und Erdäpfel schälen und klein schneiden.\nZucchini halbieren und in Scheiben schneiden, Chili feinhacken."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Kochen",
+      "text": "Öl und Butter erhitzen, Zwiebeln darin anschwitzen. Am Ende auch Knoblauch mit anschwitzen.\nDann Karotten und Erdäpfel reingeben, diese unter Rühren mit anschwitzen und danach Zucchini dazugeben. \nMit Gemüsebrühe aufgießen, Chili dazu und aufkochen lassen.\nDann 20 min mit Deckel köcheln lassen, danach mit Pürierstab pürieren.\nSahne dazugeben, salzen bzw pfeffern und dann nochmal aufkochen lassen. \nMit Petersilie verfeinern und servieren."
+    }
+  ],
+  "recipeCategory": [
+    "Suppen"
+  ],
+  "recipeYield": "4 ",
+  "video": {
+    "@type": "VideoObject",
+    "name": "Zucchini-Suppe - Video",
+    "embedUrl": "https://m.youtube.com/embed/nVVJDYUnAes&feature=youtu.be"
+  },
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

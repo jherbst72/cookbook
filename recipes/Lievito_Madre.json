@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lievito Madre",
+  "recipeIngredient": [
+    "20g EVA Pulver",
+    "160g Weizenmehl",
+    "80g Wasser"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Starter",
+      "text": "Das Pulver mit 20 g Wasser und 40 g Mehl verkneten und möglichst warm (um die 28-30 Grad, z.B. im eingeschalteten Backofen ohne Temperatur oder in einer Gärbox) stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Nach 12 Stunden nochmal mit dem restlichen Wasser und Weizenmehl verkneten und weitere 12 Stunden möglichst warm gehen lassen."
+    }
+  ],
+  "recipeYield": "1 ",
+  "isBasedOn": "https://brotbackliebeundmehr.com/lievito-madre-italienischer-sauerteig/",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

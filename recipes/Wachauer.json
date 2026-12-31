@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Wachauer",
+  "recipeIngredient": [
+    "1000g Weizenmehl",
+    "1g Hefe",
+    "190g Wasser (24-28°C)",
+    "Vorteig",
+    "400ml Wasser (18°C)",
+    "20g Salz",
+    "15g Backhefe",
+    "8g Gerstenmalz"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorteig",
+      "text": "Für das Weizenvorteig Mehl, Wasser und Backhefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 12h stehen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Hauptteig",
+      "text": "Für den Hauptteig das Wasser in eine Schüssel geben, Weizenvorteig, Weizenmehl, Salz , Gerstenmalz und Hefe zufügen.\n6 Minuten langsam mischen und 3-4 Minuten schnell auskneten.\nDer Teig sollte sich vom Schüsselrand lösen und eine glatte Oberfläche bekommen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten.\nDie ideale Teigtemeratur nach dem Kneten beträgt 26-28°C.\nDen Teig dann für 50 Minuten bei Raumtemperatur gut zugedeckt ruhen lassen. Während dieser Teigruhe den Teig einmal zusammenstoßen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufbereitung",
+      "text": "Den reifen Teig auf eine mit Roggenmehl 500 bemehlte Arbeitsfläche geben und in 60g schwere Stücke teilen, rundschleifen und abgedeckt für 20 Minuten rasten lassen.\nNun die Teiglinge in Roggenmehl 500 tauchen und auf einem Bäckertuch oder auf der Rückseite eines Backsimperls schleifen. Der Schluss sollte beim schleifen noch etwas offen bleiben.\nDie Teiglinge mit dem Schluss nach unten auf ein leicht bemehlten Bäckertuch setzten und für 20-40 Minuten zugedeckt aufgehen lassen. Die Teiglinge sollten während dieser Stückgare nicht zu sehr auskühlen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Die fertig aufgegangenen Teiglinge mit dem Schluss nach oben auf ein mit Backpapier ausgelegtes Blech geben, mit Wasser absprühen und im Ofen mit viel Schwaden bei 230°C für 16-18 Minuten backen."
+    }
+  ],
+  "recipeYield": "25 ",
+  "isBasedOn": "https://youtu.be/jkWvKBCKJQU",
+  "video": {
+    "@type": "VideoObject",
+    "name": "Wachauer - Video",
+    "embedUrl": "https://youtu.be/jkWvKBCKJQU"
+  },
+  "dateModified": "2025-07-08T19:13:03.000Z"
+}
