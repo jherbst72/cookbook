@@ -1,0 +1,3241 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Recipe",
+      "name": "Baguettes",
+      "recipeIngredient": [
+        "1140g Weizenmehl 700",
+        "30g Wasser (25-30°C)",
+        "5g Anstellgut",
+        "10g Roggenmehl 2500",
+        "230g Wasser (15-20°C)",
+        "2g Backhefe",
+        "reifes Poolish",
+        "reifer Sauerteig",
+        "25g Salz",
+        "570g Wasser (30°C)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "WEIZENSAUERTEIG",
+          "text": "Für den einstufigen Weizensauerteig alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei (24-26°C) für 8-10 Stunden reifen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "40g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "30g Wasser (25-30°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "5g Anstellgut"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "WEIZENVORTEIG - POOLISH",
+          "text": "Für das Poolish Weizenmehl, Roggenmehl, Wasser und Hefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 8-10 Stunden reifen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "210g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g Roggenmehl 2500"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "230g Wasser (15-20°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1g Backhefe"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "HAUPTTEIG",
+          "text": "Für den Hauptteig Sauerteig, Poolish, Weizenmehl, Backhefe und Wasser in die Knetschüssel geben und für 1-2 Minuten zu einem klumpenfreien Autolyseteig verkneten.Den Teig nun für 30-45 Minuten rasten lassen.\nNach der Autolyserast den Teig langsam 8 Minuten mischen.\nDanach das Salz hinzufügen und den Teig etwas schneller auskneten.\nDer voll ausgeknetete Teig sollte sich leicht vom Schüsselrand lösen, eine Teigtemperatur von 24-26°C haben und eine glatte leicht glänzende Oberfläche bekommen.\nDen fertigen Teig in eine geölte Teigwanne geben und für 45 Minuten bei Raumtemperatur rasten lassen. Nach 45 Minuten den Teig schonend falten, zudecken und im Kühlschrank bei 4-6°C für 8-24h reifen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "reifes Poolish"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "reifer Sauerteig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "890g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1g Backhefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "25g Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "570g Wasser (30°C)"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufbereitung",
+          "text": "Die Teigwanne aus dem Kühlschrank geben 45 Minuten bei Raumtemperatur akklimatisieren lassen, vorsichtig auf eine mit wenig Weizenmehl bestaubte Arbeitsfläche stürzen und Teiglinge je 250g abstechen. Nun die Teiglinge zusammenrollen, dabei gut auf Spannung bringen und vorlängen. Die vorgelängten Baguettes 10 Minuten rasten lassen und danach etwas länger ausrollen und die Enden leicht spitz formen. Die fertig geformten Teiglinge nun mit dem Schluss nach oben in gestaubte Baguettetücher legen und für 30 Minuten entspannen lassen.",
+          "stepTitle": "Aufbereitung",
+          "stepDescription": "<p>Die Teigwanne aus dem K&uuml;hlschrank geben 45 Minuten bei Raumtemperatur akklimatisieren lassen, vorsichtig auf eine mit wenig Weizenmehl bestaubte Arbeitsfl&auml;che st&uuml;rzen und Teiglinge je 250g abstechen. Nun die Teiglinge zusammenrollen, dabei gut auf Spannung bringen und vorl&auml;ngen. Die vorgel&auml;ngten Baguettes 10 Minuten rasten lassen und danach etwas l&auml;nger ausrollen und die Enden leicht spitz formen. Die fertig geformten Teiglinge nun mit dem Schluss nach oben in gestaubte Baguettet&uuml;cher legen und f&uuml;r 30 Minuten entspannen lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Die entspannten Teiglinge mit dem Schluss nach unten auf ein Backpapier legen und in den auf 245°C vorgeheizten Ofen geben und mit viel Schwaden für ca. 18-20 Minuten backen. Bei Baguettes ist eine gute Unterhitze sehr wichtig! Daher den Ofen mit einem Backstein oder einem Backblech vorheizen und die Teiglinge direkt auf die heiße Oberfläche ziehen!",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>Die entspannten Teiglinge mit dem Schluss nach unten auf ein Backpapier legen und in den auf 245&deg;C vorgeheizten Ofen geben und mit viel Schwaden f&uuml;r ca. 18-20 Minuten backen. Bei Baguettes ist eine gute Unterhitze sehr wichtig! Daher den Ofen mit einem Backstein oder einem Backblech vorheizen und die Teiglinge direkt auf die hei&szlig;e Oberfl&auml;che ziehen!</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Brot und Gebäck"
+      ],
+      "recipeYield": "8 Stück",
+      "dateModified": "2025-07-08T19:13:03.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Cheesecake",
+      "recipeIngredient": [
+        "300g Butterkekse",
+        "150g Butter, flüssig",
+        "250g Philadelphia",
+        "250g Topfen, cremig",
+        "100g Kristallzucker",
+        "1 Ei",
+        "150g Joghurt",
+        "150g Schlagobers",
+        "2Löffel Zitronensaft",
+        "1Packung Vanillezucker"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Boden vorbereiten",
+          "text": "Butterkekse fein zerkleinern und mit den Butter in einem Topf vermischen und durchkneten, danach mit dieser Mischung die Backform auskleiden.\nIn den Kühlschrank stellen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "300g Butterkekse"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Butter, flüssig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Philadelphia"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Topfen, cremig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Kristallzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Ei"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Joghurt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Schlagobers"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2Löffel Zitronensaft"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Packung Vanillezucker"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Saure Sahne",
+          "text": "In einer Schüssel Schlagobers, Joghurt und 2 Löffel Zitronensaft gut verrühren.",
+          "stepTitle": "Saure Sahne",
+          "stepDescription": "<p>In einer Sch&uuml;ssel Schlagobers, Joghurt und 2 L&ouml;ffel Zitronensaft gut verr&uuml;hren.</p>\n<p>&nbsp;</p>\n<div id=\"simple-translate\" class=\"simple-translate-system-theme\">\n<div>\n<div class=\"simple-translate-button isShow\" style=\"background-image: url('moz-extension://a8a72b02-3d17-4273-89d3-ec67ea7faed2/icons/512.png'); height: 22px; width: 22px; top: 82px; left: -1px;\">&nbsp;</div>\n<div class=\"simple-translate-panel \" style=\"width: 300px; height: 200px; top: 0px; left: 0px; font-size: 13px;\">\n<div class=\"simple-translate-result-wrapper\" style=\"overflow: hidden;\">\n<div class=\"simple-translate-move\" draggable=\"true\">&nbsp;</div>\n<div class=\"simple-translate-result-contents\">\n<p class=\"simple-translate-result\" dir=\"auto\">&nbsp;</p>\n<p class=\"simple-translate-candidate\" dir=\"auto\">&nbsp;</p>\n</div>\n</div>\n</div>\n</div>\n</div>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Topfenfüllung",
+          "text": "In einer anderen Schüssel Philadelphia, Topfen, Zucker, Vanillezucker mit den Handmixer verrühren. Danach das Ei dazugeben und nochmals cremig verrühren.\nVon der sauren Sahne 170g dazugeben und verrühren, den Rest zur Seite stellen.",
+          "stepTitle": "Topfenfüllung",
+          "stepDescription": "<p>In einer anderen Sch&uuml;ssel Philadelphia, Topfen, Zucker, Vanillezucker mit den Handmixer verr&uuml;hren. Danach das Ei dazugeben und nochmals cremig verr&uuml;hren.</p>\n<p>Von der sauren Sahne 170g dazugeben und verr&uuml;hren, den Rest zur Seite stellen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Torte backen",
+          "text": "Ofen auf 165°C Ober/Unterhitze erhitzen.\nDie Form aus dem Kühlschrank nehmen und die Topfencreme einfüllen, danach kommt die Torte für 1h in den Ofen.\nNach 1h die Torte aus dem Ofen nehmen, 2-3 Löffen der sauren Sahne oben verteilen und sofort in den Kühlschrank geben.Nach 1h die restliche saure Sahne oben verteilen und dann für mind. 10h in den Kühlschrank geben.",
+          "stepTitle": "Torte backen",
+          "stepDescription": "<p>Ofen auf 165&deg;C Ober/Unterhitze erhitzen.</p>\n<p>Die Form aus dem K&uuml;hlschrank nehmen und die Topfencreme einf&uuml;llen, danach kommt die Torte f&uuml;r 1h in den Ofen.</p>\n<p>Nach 1h die Torte aus dem Ofen nehmen, 2-3 L&ouml;ffen der sauren Sahne oben verteilen und sofort in den K&uuml;hlschrank geben.<br>Nach 1h die restliche saure Sahne oben verteilen und dann f&uuml;r mind. 10h in den K&uuml;hlschrank geben.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "16-18cm Backform für hohe Torte, 22cm wird entsprechend weniger hoch.",
+      "recipeCategory": [
+        "Nachtisch"
+      ],
+      "recipeYield": "8 ",
+      "isBasedOn": "https://www.tavolartegusto.it/ricetta/new-york-cheesecake/",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Erdbeerkuchen mit Vanillecreme",
+      "recipeIngredient": [
+        "5Stk Eier",
+        "150g Zucker",
+        "150g Mehl",
+        "1 Vanillezucker",
+        "1Msp Backpulver",
+        "500g Erdbeeren",
+        "100g Butter",
+        "70g Staubzucker",
+        "Tortengelee (rot)",
+        "1 Vanillepuddingpulver"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Für den Erdbeerkuchen mit Vanillecreme erst den Biskuitteig zubereiten.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "5Stk Eier"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Zucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Mehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Vanillezucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Msp Backpulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "500g Erdbeeren"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "70g Staubzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Tortengelee (rot)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Vanillepuddingpulver"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Für den Biskuitteig die Eier trennen.\nDas Eiklar zu Schnee aufschlagen.\nDie Dotter mit Zucker schaumig schlagen und das Ganze mit Mehl, Backpulver und den Schnee unterheben.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>F&uuml;r den Biskuitteig die Eier trennen.</p>\n<p>Das Eiklar zu Schnee aufschlagen.</p>\n<p>Die Dotter mit Zucker schaumig schlagen und das Ganze mit Mehl, Backpulver und den Schnee unterheben.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 3",
+          "text": "Bei 180 °C Ober- und Unterhitze 35 Minuten backen.\nFür die Creme den Vanillepudding nach Packungsanleitung zubereiten und erkalten lassen.",
+          "stepTitle": "Schritt 3",
+          "stepDescription": "<p>Bei 180 &deg;C Ober- und Unterhitze 35 Minuten backen.</p>\n<p>F&uuml;r die Creme den Vanillepudding nach Packungsanleitung zubereiten und erkalten lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Die Butter mit dem Staubzucker schaumig schlagen und den Pudding unterrühren. Die Creme auf dem Biskuitboden verteilen und fest werden lassen.",
+          "stepTitle": "Schritt 4",
+          "stepDescription": "<p>Die Butter mit dem Staubzucker schaumig schlagen und den Pudding unterr&uuml;hren. Die Creme auf dem Biskuitboden verteilen und fest werden lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Auf der festen Creme halbierte Erdbeeren verteilen und mit rotem Tortengelee überziehen. Denn Erdbeerkuchen mit Vanillecreme mit Schlagobers servieren.",
+          "stepTitle": "Schritt 5",
+          "stepDescription": "<p>Auf der festen Creme halbierte Erdbeeren verteilen und mit rotem Tortengelee überziehen. Denn Erdbeerkuchen mit Vanillecreme mit Schlagobers servieren.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Nachtisch"
+      ],
+      "recipeYield": "10 ",
+      "cookTime": "PT1H",
+      "totalTime": "PT1H",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "146 g",
+        "fatContent": "7 g",
+        "proteinContent": "9 g",
+        "sugarContent": "10 g"
+      },
+      "isBasedOn": "ichkoche.at",
+      "dateModified": "2025-07-08T17:13:19.000Z",
+      "disambiguatingDescription": "Tipp\nWer möchte streut noch ein paar gehackte Pistazienkerne über den Erdbeerkuchen mit Vanillecreme."
+    },
+    {
+      "@type": "Recipe",
+      "name": "Handgebäck",
+      "recipeIngredient": [
+        "430g Weizenmehl 700",
+        "8g aktives Gerstenmalz",
+        "140ml Wasser (18-20°C)",
+        "60ml Vollmilch",
+        "14g Backhefe",
+        "10g Butter",
+        "10g Salz"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "WEIZENVORTEIG - POOLISH",
+          "text": "Für das Weizenpoolish alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Zimmertemperatur 10-20 Stunden reifen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "100g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Wasser (18-20°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1g Backhefe"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "HAUPTTEIG",
+          "text": "Für den Hauptteig das Wasser und Vollmilch in eine Schüssel geben, Weizenpoolish, Weizenmehl, Gerstenmalz und Hefe zufügen.\n6 Minuten langsam mischen, dann Salz und Butter hinzugeben und 3-4 Minuten schnell auskneten.\nDer Teig sollte sich vom Schüsselrand lösen. Beim Mischen mit der Küchenmaschine darauf auchten, den Teig nicht zu überkneten. Die ideale Teigtemperatur nach dem Kneten beträgt 26°C.\nDen Teig dann für 45 Minuten bei Raumtemperatur mit einem Tuch abgedeckt ruhen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "Poolish"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "140ml Wasser (16-18°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "60ml Vollmilch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "430g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "8g aktives Gerstenmalz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "14g Backhefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g Salz"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufbereitung",
+          "text": "Den reifen Teig auf eine mit Roggenmehl bemehlte Arbeitsfläche geben und in 60g schwere Stücke teilen, rundschleifen und abge- deckt für 25 Minuten rasten lassen. Nun die entspannten Teiglin- ge beidseitig in Roggenmehl 500 tauchen und zu Handsemmel formen und mit dem Stern nach unten auf ein bemehltes Tuch legen und für 25 Minuten zugedeckt aufgehen lassen. Sind nun die geformten Teiglinge aufgegangen, werden die Semmel umgedreht, mit dem Stern nach oben auf ein mit Backpapier ausgelegtes Belch gelegt und mit Wasser abgesprüht.",
+          "stepTitle": "Aufbereitung",
+          "stepDescription": "<p>Den reifen Teig auf eine mit Roggenmehl bemehlte Arbeitsfl&auml;che geben und in 60g schwere St&uuml;cke teilen, rundschleifen und abge- deckt f&uuml;r 25 Minuten rasten lassen. Nun die entspannten Teiglin- ge beidseitig in Roggenmehl 500 tauchen und zu Handsemmel formen und mit dem Stern nach unten auf ein bemehltes Tuch legen und f&uuml;r 25 Minuten zugedeckt aufgehen lassen. Sind nun die geformten Teiglinge aufgegangen, werden die Semmel umgedreht, mit dem Stern nach oben auf ein mit Backpapier ausgelegtes Belch gelegt und mit Wasser abgespr&uuml;ht.</p>",
+          "time": 60,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "In das auf 235°C aufgeheizte Backrohr geben und sofort beschwa- den. Die Semmel für ca. 15-16 Minuten goldbraun backen. Auf einem Gitterrost auskühlen lassen.",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>In das auf 235&deg;C aufgeheizte Backrohr geben und sofort beschwa- den. Die Semmel f&uuml;r ca. 15-16 Minuten goldbraun backen. Auf einem Gitterrost ausk&uuml;hlen lassen.</p>",
+          "time": 16,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Brot und Gebäck"
+      ],
+      "recipeYield": "15 Stück",
+      "prepTime": "PT12H",
+      "cookTime": "PT16M",
+      "totalTime": "PT13H36M",
+      "dateModified": "2025-10-04T17:04:59.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Heurigenbrot",
+      "recipeIngredient": [
+        "250g Sauerteig",
+        "250g Roggenmehl (Type 960), gesiebt",
+        "250g Weizenmehl (Type 1600)",
+        "15g Brotgewürz",
+        "18g Salz",
+        "15g Hefe",
+        "370g Wasser oder Weißwein (Raumtemperatur)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Hauptteig",
+          "text": "Für den Hauptteig die Mehle mit dem Sauerteig und allen anderen Zutaten vermengen. Auf langsamster Stufe der Küchenmaschine rund 10 Minuten kneten, bis ein homogener Teig entsteht. Danach mit einem feachten Tuch abgedeckt 30 bis 35 Minuten ruhen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "250g Sauerteig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Roggenmehl (Type 960), gesiebt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Weizenmehl (Type 1600)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "15g Brotgewürz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "18g Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "15g Hefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "370g Wasser oder Weißwein (Raumtemperatur)"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufarbeiten",
+          "text": "Den Teig auf eine bemehlte Arbeitsfläche geben und zum Laib rundwirken (siehe S. 21). Mit dem Schluss nach oben in ein rundes Simperl legen, das vorher mit Roggenmehl bestäubt wurde. Mit einem Tuch abgedeckt 50 bis 60 Minuten an einem warmen Ort (wenn kühler, erhöht sich die Gärzeit) ruhen lassen.",
+          "stepTitle": "Aufarbeiten",
+          "stepDescription": "<p>&nbsp;Den Teig auf eine bemehlte Arbeitsfl&auml;che geben und zum Laib rundwirken (siehe S. 21). Mit dem Schluss nach oben in ein rundes Simperl legen, das vorher mit Roggenmehl best&auml;ubt wurde. Mit einem Tuch abgedeckt 50 bis 60 Minuten an einem warmen Ort (wenn k&uuml;hler, erh&ouml;ht sich die G&auml;rzeit) ruhen lassen.</p>",
+          "time": 50,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Das Brot aus dem Simperl nehmen, mit dem Schluss nach oben auf ein mit Backtrennpapier ausgelegtes Blech legen. In den auf 250 °C vorgeheizten Backofen schieben, nach 5 Minuten die Backofentüre öffnen und den Schwaden ablassen. Danach bei fallender Hitze auf 180°C in 60 bis 65 Minuten fertig backen. Auf einem Gitterrost abkühlen lassen.",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>Das Brot aus dem Simperl nehmen, mit dem Schluss nach oben auf ein mit Backtrennpapier ausgelegtes Blech legen. In den auf 250 &deg;C vorgeheizten Backofen schieben, nach 5 Minuten die Backofent&uuml;re &ouml;ffnen und den Schwaden ablassen. Danach bei fallender Hitze auf 180&deg;C in 60 bis 65 Minuten fertig backen. Auf einem Gitterrost abk&uuml;hlen lassen.</p>",
+          "time": 70,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Brot und Gebäck"
+      ],
+      "recipeYield": "1 Laib",
+      "dateModified": "2025-07-08T18:38:00.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Bechamelsauce",
+      "recipeIngredient": [
+        "60g Butter",
+        "60g Mehl, glatt",
+        "0.75L Milch",
+        "6EL Hartkäse, gerieben",
+        "Salz",
+        "Pfeffer, gemahlen",
+        "Muskatnuss, gerieben"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Butter in Topf schmelzen",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "60g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "60g Mehl, glatt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.75L Milch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "6EL Hartkäse, gerieben"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Pfeffer, gemahlen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Muskatnuss, gerieben"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Mehl einrühren, farblos anschwitzen, vom Herd nehmen und etwas abkühlen.",
+          "stepTitle": "",
+          "stepDescription": "<p>Mehl einr&uuml;hren, farblos anschwitzen, vom Herd nehmen und etwas abk&uuml;hlen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Milch aufkochen, mit Schneebesen rasch unter mehl butter Gemisch rühren",
+          "stepTitle": "",
+          "stepDescription": "<p>Milch aufkochen, mit Schneebesen rasch unter mehl butter Gemisch r&uuml;hren</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "ca. 5 min kochen, mit salz, pfeffer und muskatnuss würzen, käse einrühren",
+          "stepTitle": "",
+          "stepDescription": "<p>ca. 5 min kochen, mit salz, pfeffer und muskatnuss w&uuml;rzen, k&auml;se einr&uuml;hren</p>",
+          "time": 5,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Hauptspeise"
+      ],
+      "recipeYield": "6 ",
+      "dateModified": "2025-10-04T17:17:57.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Hühnergeschnetzeltes mit Kokos-Currysauce",
+      "recipeIngredient": [
+        "3EL Currypulver",
+        "3 Stk Knoblauchzehen",
+        "400ml Kokosmilch",
+        "1Prise Paprikapulver",
+        "500g Hühnerschnitzel",
+        "1Prise Salz und Pfeffer",
+        "2TL TK -Kräutermischung",
+        "1 Schuss Zitronenöl",
+        "1 Stk Zwiebel"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "1. Schnitzel in Streifen schneiden. Die Zwiebel und den Knoblauch klein schneiden und in einer größeren Pfanne andünsten bis die Zwiebel glasig werden.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "3EL Currypulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3 Stk Knoblauchzehen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400ml Kokosmilch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Prise Paprikapulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "500g Hühnerschnitzel"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Prise Salz und Pfeffer"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2TL TK -Kräutermischung"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Schuss Zitronenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Stk Zwiebel"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "2. Danach das Fleisch in die Pfanne geben und mit anbraten, bis das Fleisch Bratensaft von sich gegeben hat. Nun das Fleisch mit Salz, Pfeffer und Paprikapulver gut durchwürzen.",
+          "stepTitle": "",
+          "stepDescription": "<p>2. Danach das Fleisch in die Pfanne geben und mit anbraten, bis das Fleisch Bratensaft von sich gegeben hat. Nun das Fleisch mit Salz, Pfeffer und Paprikapulver gut durchwürzen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "3. Anschließend erst ca 200 ml von der Kokosmilch zugeben und zwei EL Currypulver. Wenn nun die Sauce etwas dicker geworden ist, die restliche Kokosmilch dazu und nochmal einen EL Currypulver.",
+          "stepTitle": "",
+          "stepDescription": "<p>3. Anschließend erst ca 200 ml von der Kokosmilch zugeben und zwei EL Currypulver. Wenn nun die Sauce etwas dicker geworden ist, die restliche Kokosmilch dazu und nochmal einen EL Currypulver.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "4. Nun zum Schluss kommt die Kräutermischung rein und einen kleinen Schuss Zitronenöl.",
+          "stepTitle": "",
+          "stepDescription": "<p>4. Nun zum Schluss kommt die Kräutermischung rein und einen kleinen Schuss Zitronenöl.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Hauptspeise"
+      ],
+      "recipeYield": "3 für Portionen",
+      "dateModified": "2025-07-08T17:13:03.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Knusprige Ofenkartoffeln – Kartoffel Wedges",
+      "recipeIngredient": [
+        "800g festkochende Kartoffeln",
+        "4EL Olivenöl",
+        "2TL mildes Paprikapulver",
+        "1TL Salz"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Den Ofen auf 200 Grad Umluft vorheizen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "800g festkochende Kartoffeln"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "4EL Olivenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2TL mildes Paprikapulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1TL Salz"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Zuerst schälst Du die Kartoffeln und schneidest sie in Deine gewünschte Form.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Zuerst sch&auml;lst Du die Kartoffeln und schneidest sie in Deine gew&uuml;nschte Form.&nbsp;</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Die geschnittenen Kartoffeln gibst Du direkt in eine Schüssel und mischt sie gut mit dem Olivenöl, Paprika und dem Salz. TIPP: Du kannst als Variation auch noch 1-2 TL frischen, gehackten Rosmarin unter die Kartoffeln heben.",
+          "stepTitle": "Schritt 4",
+          "stepDescription": "<p>Die geschnittenen Kartoffeln gibst Du direkt in eine Sch&uuml;ssel und mischt sie gut mit dem Oliven&ouml;l, Paprika und dem Salz.&nbsp;TIPP: Du kannst als Variation auch noch 1-2 TL frischen, gehackten Rosmarin unter die Kartoffeln heben.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Im Anschluss verteilst Du die Kartoffel Wedges auf ein mit Backpapier belegtes Blech. Achte bitte drauf, dass sie alle einzeln und nicht über einander liegen.",
+          "stepTitle": "Schritt 5",
+          "stepDescription": "<p>Im Anschluss verteilst Du die Kartoffel Wedges auf ein mit Backpapier belegtes Blech. Achte bitte drauf, dass sie alle einzeln und nicht &uuml;ber einander liegen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 6",
+          "text": "Dann sollten Sie ca. 30 Minuten auf der mittleren Schiene im Ofen backen bzw. bis sie leicht gebräunt und durch sind - Gabeltest oder Probiertest ;)\nWICHTIGER HINWEIS:\nJe nach Schnittvariante verändert sich auch die Backzeit, also nicht ganz aus den Augen lassen.",
+          "stepTitle": "Schritt 6",
+          "stepDescription": "<p>Dann sollten Sie ca. 30 Minuten auf der mittleren Schiene im Ofen backen bzw. bis sie leicht gebr&auml;unt und durch sind - Gabeltest oder Probiertest ;)</p>\n<p>WICHTIGER HINWEIS:</p>\n<p>Je nach Schnittvariante ver&auml;ndert sich auch die Backzeit, also nicht ganz aus den Augen lassen.</p>",
+          "time": 30,
+          "ingredients": []
+        }
+      ],
+      "description": "Das einfache Rezept für knusprige Ofenkartoffeln.",
+      "recipeCategory": [
+        "Beilage"
+      ],
+      "keywords": "Pommes, Erdapfel, Kartoffel",
+      "recipeYield": "4 Portionen",
+      "prepTime": "PT10M",
+      "cookTime": "PT30M",
+      "totalTime": "PT40M",
+      "isBasedOn": "emmikochteinfach.de",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Kroketten",
+      "recipeIngredient": [
+        "500g mehlige Kartoffeln, gekocht, passiert",
+        "3 Dotter",
+        "20g Butter",
+        "Salz",
+        "Muskatnuss, gerieben",
+        "Fett zum Frittieren",
+        "Mehl, glatt",
+        "Ei, verschlagen",
+        "Semmelbrösel"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Heiße, passierte Kartoffeln am Herd mit Dotter, Butter und Gewürzen vermischen bis die Masse bindet.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "500g mehlige Kartoffeln, gekocht, passiert"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3 Dotter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Muskatnuss, gerieben"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Fett zum Frittieren"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Mehl, glatt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Ei, verschlagen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Semmelbrösel"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Zubereitung ",
+          "text": "Masse mit einem Spritzsack ohne Tülle auf eine bemehlte Arbeits- fläche spritzen und in ca. 5 cm lange Stücke schneiden.\nIn Mehl, Ei und Semmelbröseln panieren.\nSchwimmend in heißem Öl bei 170 °C knusprig backen.",
+          "stepTitle": "Zubereitung ",
+          "stepDescription": "<ol>\n<li>Masse mit einem Spritzsack ohne T&uuml;lle auf eine bemehlte Arbeits- fl&auml;che spritzen und in ca. 5 cm lange St&uuml;cke schneiden.</li>\n<li>In Mehl, Ei und Semmelbr&ouml;seln panieren.</li>\n<li>Schwimmend in hei&szlig;em &Ouml;l bei 170 &deg;C knusprig backen.</li>\n</ol>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "1kg erdäpfel = ca 55 kroketten",
+      "recipeCategory": [
+        "Beilage"
+      ],
+      "recipeYield": "500 Gramm",
+      "dateModified": "2025-07-08T17:13:03.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Lasagne",
+      "recipeIngredient": [
+        "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware",
+        "Käsesauce (siehe unten)",
+        "60g Zwiebeln",
+        "60g Karotten",
+        "60g Knollensellerie",
+        "400g Faschiertes",
+        "400g Tomaten, aus der Dose, mit Saft",
+        "Butter zum Ausstreichen",
+        "2EL Olivenöl",
+        "2 Knoblauchzehen, gepresst",
+        "Salz",
+        "Pfeffer, gemahlen",
+        "1 Lorbeerblatt",
+        "Oregano",
+        "0.1L Rindsuppe oder Wasser",
+        "6EL Parmesan, gerieben, zum Bestreuen",
+        "1EL Tomatenmark"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "1. Olivenöl erhitzen, Zwiebeln beigeben, hell rösten, Knoblauch, Karotten und Selleriewürfel kurz mitrösten.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Käsesauce (siehe unten)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "60g Zwiebeln"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "60g Karotten"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "60g Knollensellerie"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400g Faschiertes"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400g Tomaten, aus der Dose, mit Saft"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Butter zum Ausstreichen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2EL Olivenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Knoblauchzehen, gepresst"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Pfeffer, gemahlen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Lorbeerblatt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Oregano"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.1L Rindsuppe oder Wasser"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "6EL Parmesan, gerieben, zum Bestreuen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1EL Tomatenmark"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "2. Faschiertes beigeben, mit Salz, Pfeffer und Oregano würzen, kurz rösten.",
+          "stepTitle": "",
+          "stepDescription": "<p>2. Faschiertes beigeben, mit Salz, Pfeffer und Oregano würzen, kurz rösten.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "3. Tomatenmark einrühren, Tomaten hinzufügen, mit Tomatensaft und Suppe (Wasser) aufgießen.",
+          "stepTitle": "",
+          "stepDescription": "<p>3. Tomatenmark einrühren, Tomaten hinzufügen, mit Tomatensaft und Suppe (Wasser) aufgießen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "4. Zugedeckt ca. ½ Stunde dünsten, nach Bedarf Tomatensaft und Suppe (Wasser) zugießen.",
+          "stepTitle": "",
+          "stepDescription": "<p>4. Zugedeckt ca. ½ Stunde dünsten, nach Bedarf Tomatensaft und Suppe (Wasser) zugießen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "5. Formboden mit wenig Kasesauce bestreichen, mit Teigblättern auslegen.",
+          "stepTitle": "",
+          "stepDescription": "<p>5. Formboden mit wenig Kasesauce bestreichen, mit Teigblättern auslegen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "6. Abwechselnd Käse- und Fleischsauce einstreichen, mit Nudel- blättern bedecken.",
+          "stepTitle": "",
+          "stepDescription": "<p>6. Abwechselnd Käse- und Fleischsauce einstreichen, mit Nudel- blättern bedecken.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "7. Vorgang wiederholen, bis alle Zutaten verbraucht sind. Die obers Schicht sind Nudelblätter.",
+          "stepTitle": "",
+          "stepDescription": "<p>7. Vorgang wiederholen, bis alle Zutaten verbraucht sind. Die obers Schicht sind Nudelblätter.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "8. Mit Käsesauce bestreichen, mit geriebenem Parmesan bestreuen und mit Butterflocken belegen. Im vorgeheizten Rohr backen.",
+          "stepTitle": "",
+          "stepDescription": "<p>8. Mit Käsesauce bestreichen, mit geriebenem Parmesan bestreuen und mit Butterflocken belegen. Im vorgeheizten Rohr backen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Backen:",
+          "stepTitle": "",
+          "stepDescription": "<p>Backen:</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "2. Schiene von unten, 200°C Umluft Backdauer: ca. 25 Minuten",
+          "stepTitle": "",
+          "stepDescription": "<p>2. Schiene von unten, 200°C Umluft Backdauer: ca. 25 Minuten</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Hauptspeise"
+      ],
+      "keywords": "Pasta, Lasagne, Italienisch",
+      "recipeYield": "6 ",
+      "dateModified": "2025-10-04T17:04:50.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Lebkuchen",
+      "recipeIngredient": [
+        "750g Roggenmehl",
+        "250g Gelbzucker",
+        "300g Honig",
+        "100g Nüsse gerieben",
+        "100g Orangat, Zitronat, Aranzini fein gerieben",
+        "1.5EL Lebkuchengewürz",
+        "0.5TL Zimt",
+        "0.5EL Natron",
+        "0.5 Zitronen- und Orangen (Saft+Schale)",
+        "4 Eier"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Alle Zutaten zusammenmischen und zu festen Teig kneten.\n2 Tage in Klarsichtfolie im Kühlschrank rasten lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "750g Roggenmehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Gelbzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "300g Honig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Nüsse gerieben"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Orangat, Zitronat, Aranzini fein gerieben"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1.5EL Lebkuchengewürz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.5TL Zimt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.5EL Natron"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.5 Zitronen- und Orangen (Saft+Schale)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "4 Eier"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Teig nicht zu dünn ausrollen, Formen ausstechen und auf Backpapier legen.\nDanach bei 190°C Heissluft ca 5 Minuten (hell) backen.",
+          "stepTitle": "",
+          "stepDescription": "<p>Teig nicht zu d&uuml;nn ausrollen, Formen ausstechen und auf Backpapier legen.</p>\n<p>Danach bei 190&deg;C Heissluft ca 5 Minuten (hell) backen.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Kekse"
+      ],
+      "recipeYield": "2 kg",
+      "dateModified": "2026-12-10T17:12:16.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Lievito Madre",
+      "recipeIngredient": [
+        "20g EVA Pulver",
+        "160g Weizenmehl",
+        "80g Wasser"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Starter",
+          "text": "Das Pulver mit 20 g Wasser und 40 g Mehl verkneten und möglichst warm (um die 28-30 Grad, z.B. im eingeschalteten Backofen ohne Temperatur oder in einer Gärbox) stellen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "10g EVA Pulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "80g Weizenmehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "40g Wasser"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g EVA Pulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "40g Weizenmehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Wasser"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Nach 12 Stunden nochmal mit dem restlichen Wasser und Weizenmehl verkneten und weitere 12 Stunden möglichst warm gehen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "40g Weizenmehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Wasser"
+            }
+          ]
+        }
+      ],
+      "recipeYield": "1 ",
+      "isBasedOn": "https://brotbackliebeundmehr.com/lievito-madre-italienischer-sauerteig/",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Limoncello",
+      "recipeIngredient": [
+        "10 Zitronen",
+        "1L Alkohol",
+        "700g Zucker",
+        "1L Wasser"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Zitronen dünn schälen und mindestens 14 Tage in Alkohol einlegen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "10 Zitronen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1L Alkohol"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Wasser mit Zucker aufkochen, erkalten lassen und mit dem Saft einer Zitrone und dem Alkohol vermengen.\nDanach Schalen entfernen",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "700g Zucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1L Wasser"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "In Flasche füllen, mindestens 1 Monat reifen lassen",
+          "stepTitle": "",
+          "stepDescription": "<p>In Flasche f&uuml;llen, mindestens 1 Monat reifen lassen</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        }
+      ],
+      "recipeCategory": [
+        "Getränke"
+      ],
+      "recipeYield": "2 Liter",
+      "dateModified": "2025-12-14T10:05:35.000Z",
+      "disambiguatingDescription": ""
+    },
+    {
+      "@type": "Recipe",
+      "name": "Linzer Augen",
+      "recipeIngredient": [
+        "300g Mehl",
+        "100g Staubzucker",
+        "1 Eigelb",
+        "200g Butter (zimmerwarm, in Stücke geschnitten)",
+        "1Pkg Vanillezucker",
+        "Salz",
+        "Zitronenschale (gerieben)",
+        "Ribiselmarmelade (zum Füllen)",
+        "Staubzucker (zum Bestreuen)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Für den Mürbteig Mehl und Staubzucker versieben und mit den anderen Zutaten schnell zu einem geschmeidigen Teig verkneten. In Frischhaltefolie einschlagen und für ca. 1 Stunde im Kühlschrank ruhen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "300g Mehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Staubzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Eigelb"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Butter (zimmerwarm, in Stücke geschnitten)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Pkg Vanillezucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Zitronenschale (gerieben)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Ribiselmarmelade (zum Füllen)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Staubzucker (zum Bestreuen)"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Ein Backblech mit Backpapier auslegen und das Backrohr auf 200 °C vorheizen.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Ein Backblech mit Backpapier auslegen und das Backrohr auf 200 °C vorheizen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 3",
+          "text": "Den Teig auf einer bemehlten Arbeitsfläche dünn ausrollen. Mit einem runden, gewellten Keksaustecher große Kreise ausstechen. In die Hälfte der Kreise je drei kleine Sterne ausstechen.",
+          "stepTitle": "Schritt 3",
+          "stepDescription": "<p>Den Teig auf einer bemehlten Arbeitsfläche dünn ausrollen. Mit einem runden, gewellten Keksaustecher große Kreise ausstechen. In die Hälfte der Kreise je drei kleine Sterne ausstechen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Auf das Backblech legen und ungefähr 10 Minuten backen. Danach auskühlen lassen.",
+          "stepTitle": "Schritt 4",
+          "stepDescription": "<p>Auf das Backblech legen und ungefähr 10 Minuten backen. Danach auskühlen lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Die Marmelade glattrühren und die Kreise ohne Löcher damit bestreichen. Die anderen Kekse daraufsetzen. Vor dem Servieren die Linzer Augen mit Staubzucker bestreuen.",
+          "stepTitle": "Schritt 5",
+          "stepDescription": "<p>Die Marmelade glattrühren und die Kreise ohne Löcher damit bestreichen. Die anderen Kekse daraufsetzen. Vor dem Servieren die Linzer Augen mit Staubzucker bestreuen.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Kekse"
+      ],
+      "recipeYield": "90 Kekse",
+      "cookTime": "PT1H",
+      "totalTime": "PT1H",
+      "isBasedOn": "ichkoche.at",
+      "dateModified": "2025-07-08T19:13:19.000Z",
+      "disambiguatingDescription": "Tipp\nWer möchte, kann für die Linzer Augen natürlich auch eine andere Marmelade verwenden."
+    },
+    {
+      "@type": "Recipe",
+      "name": "Nudelauflauf mit Tomaten und Mozzarella",
+      "recipeIngredient": [
+        "400g Rigatoni oder Penne",
+        "1 Zwiebel(n)",
+        "2 Zehe/n Knoblauch",
+        "1 Chilischote(n), frisch",
+        "500g Tomate(n), passierte",
+        "1Becher Sahne",
+        "50g Parmesan, frisch gerieben",
+        "125g Mozzarella",
+        "400g Cherrytomate(n)",
+        "1 Bund Basilikum, frisch",
+        "Olivenöl",
+        "n. B. Salz und Pfeffer, schwarzer",
+        "Zucker"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Den Ofen auf 200°C (Umluft 180°C) vorheizen.\nDie Zwiebel und den Knoblauch sehr fein schneiden. Die Chilischote entkernen und ebenso fein hacken. Die Kirschtomaten waschen und halbieren. Den Parmesan reiben und den Mozzarella grob würfeln. Die Basilikumblätter abzupfen, waschen und trocken tupfen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "400g Rigatoni oder Penne"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Zwiebel(n)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Zehe/n Knoblauch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Chilischote(n), frisch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "500g Tomate(n), passierte"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Becher Sahne"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Parmesan, frisch gerieben"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "125g Mozzarella"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400g Cherrytomate(n)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Bund Basilikum, frisch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Olivenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "n. B. Salz und Pfeffer, schwarzer"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Zucker"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pasta kochen",
+          "text": "In einem großen Topf Salzwasser zum Kochen bringen und die Nudeln darin laut Packungsangabe al Dente garen.",
+          "stepTitle": "Pasta kochen",
+          "stepDescription": "<p>In einem gro&szlig;en Topf Salzwasser zum Kochen bringen und die Nudeln darin laut Packungsangabe al Dente garen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Sauce kochen",
+          "text": "Währenddessen in einer großen Pfanne Olivenöl erhitzen und die Zwiebel, den Knoblauch und die Chilischote anschwitzen. Die passierten Tomaten hinzufügen und ein paar Minuten leicht köcheln lassen. Dann die Sahne und den geriebenen Parmesan unterrühren und die Sauce mit Salz, Pfeffer und einer ordentlichen Prise Zucker abschmecken.",
+          "stepTitle": "Sauce kochen",
+          "stepDescription": "<p>W&auml;hrenddessen in einer gro&szlig;en Pfanne Oliven&ouml;l erhitzen und die Zwiebel, den Knoblauch und die Chilischote anschwitzen. Die passierten Tomaten hinzuf&uuml;gen und ein paar Minuten leicht k&ouml;cheln lassen. Dann die Sahne und den geriebenen Parmesan unterr&uuml;hren und die Sauce mit Salz, Pfeffer und einer ordentlichen Prise Zucker abschmecken.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Wenn die Nudeln soweit sind, diese abgießen und in die Pfanne zur Sauce geben. Die Pfanne von der Hitze nehmen und die halbierten Kirschtomaten und die Hälfte der Mozzarellawürfel unterheben. Die Basilikumblätter in Streifen schneiden und ebenfalls unterheben.",
+          "stepTitle": "",
+          "stepDescription": "<p>Wenn die Nudeln soweit sind, diese abgie&szlig;en und in die Pfanne zur Sauce geben. Die Pfanne von der Hitze nehmen und die halbierten Kirschtomaten und die H&auml;lfte der Mozzarellaw&uuml;rfel unterheben. Die Basilikumbl&auml;tter in Streifen schneiden und ebenfalls unterheben.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Alles zusammen in eine Auflaufform geben, mit dem restlichen Mozzarella bestreuen und für ca. 20 Minuten auf mittlerer Schiene im Backofen gratinieren lassen.",
+          "stepTitle": "",
+          "stepDescription": "<p>Alles zusammen in eine Auflaufform geben, mit dem restlichen Mozzarella bestreuen und für ca. 20 Minuten auf mittlerer Schiene im Backofen gratinieren lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Aus",
+          "stepTitle": "",
+          "stepDescription": "<p>Aus <http://www.chefkoch.de/rezepte/2352371374010722/Cremiger-Nudelauflauf-mit-Tomaten-und-Mozzarrella.html</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeYield": "4 Personen",
+      "dateModified": "2025-09-26T17:32:51.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Pasta al limone",
+      "recipeIngredient": [
+        "500g Linguine",
+        "400ml frische Sahne",
+        "1 Zitrone (unbehandelt)",
+        "1 Zwiebel",
+        "Olivenöl nativ extra",
+        "Petersilie (nach Geschmack)",
+        "Salz (nach Geschmack)",
+        "Pfeffer (nach Geschmack)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Die Zitrone sehr gründlich waschen und mit einer Zester Reibe die gelbe Schale von der Zitrone vorsichtig abreiben. Darauf achten, dass die darunterliegende weiße Haut nicht mit abgerieben wird, da diese Bitterstoffe enthält. Die Zitronenzesten in eine kleine Schüssel geben und Beiseite stellen. Die Zitrone halbieren und den Saft auspressen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "500g Linguine"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400ml frische Sahne"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Zitrone (unbehandelt)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Zwiebel"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Olivenöl nativ extra"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Petersilie (nach Geschmack)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz (nach Geschmack)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Pfeffer (nach Geschmack)"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Einen großen Topf mit reichlich gesalzenem Wasser zum Kochen bringen und die Pasta darin al dente kochen.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Einen gro&szlig;en Topf mit reichlich gesalzenem Wasser zum Kochen bringen und die Pasta darin al dente kochen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 3",
+          "text": "Die Zwiebel schälen und grob hacken. Etwas Olivenöl in eine große Pfanne geben und die Zwiebel darin glasig dünsten.",
+          "stepTitle": "Schritt 3",
+          "stepDescription": "<p>Die Zwiebel sch&auml;len und grob hacken. Etwas Oliven&ouml;l in eine gro&szlig;e Pfanne geben und die Zwiebel darin glasig d&uuml;nsten.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Die angeschwitzten Zwiebeln mit der Sahne ablöschen. Den Zitronensaft hinzugeben und unter ständigem Rühren kurz aufkochen lassen.",
+          "stepTitle": "Schritt 4",
+          "stepDescription": "<p>Die angeschwitzten Zwiebeln mit der Sahne ablöschen. Den Zitronensaft hinzugeben und unter ständigem Rühren kurz aufkochen lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Die Soße in den Becher des Stabmixers geben und gründlich mixen, bis eine schöne, cremige Soße entstanden ist. Anschließend zurück in die Pfanne gießen, etwa die Hälfte der Zitronenzesten hinzugeben, mit Salz und Pfeffer abschmecken und erneut kurz aufkochen lassen. Die Hitze anschließend reduzieren und leicht köcheln lassen, bis die Nudeln gar sind.",
+          "stepTitle": "Schritt 5",
+          "stepDescription": "<p>Die Soße in den Becher des Stabmixers geben und gründlich mixen, bis eine schöne, cremige Soße entstanden ist. Anschließend zurück in die Pfanne gießen, etwa die Hälfte der Zitronenzesten hinzugeben, mit Salz und Pfeffer abschmecken und erneut kurz aufkochen lassen. Die Hitze anschließend reduzieren und leicht köcheln lassen, bis die Nudeln gar sind.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 6",
+          "text": "Die fertige Pasta direkt in die Pfanne abtropfen lassen. Alles gründlich vermischen und kurz ziehen lassen.",
+          "stepTitle": "Schritt 6",
+          "stepDescription": "<p>Die fertige Pasta direkt in die Pfanne abtropfen lassen. Alles gründlich vermischen und kurz ziehen lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 7",
+          "text": "Letztlich auf tiefe Teller verteilen, mit den restlichen Zitronenzesten und gehackter Petersilie garnieren und heiß servieren.Buon appetito!",
+          "stepTitle": "Schritt 7",
+          "stepDescription": "<p>Letztlich auf tiefe Teller verteilen, mit den restlichen Zitronenzesten und gehackter Petersilie garnieren und heiß servieren.Buon appetito!</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "Wer den Geschmack von sonnengereiften Zitronen liebt, wird auch dieses Gericht mögen. Die Zubereitung ist im Handumdrehen erledigt, und das Ergebnis ist ein leichtes, aber geschmacklich intensives Gericht, das besonders in den wärmeren Monaten seine volle Wirkung entfaltet. Zwiebel, Sahne, Zitrone und ein paar Gewürze, mehr braucht es nicht. Dazu ein Glas gut gekühlten Weißwein! Besser und schneller kann ein Feierabend mit einem selbst gekochten Gericht nicht beginnen.",
+      "recipeCategory": [
+        "Hauptspeise"
+      ],
+      "recipeYield": "4 ",
+      "prepTime": "PT5M",
+      "cookTime": "PT15M",
+      "totalTime": "PT20M",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "506 g",
+        "fatContent": "43 g",
+        "proteinContent": "12 g",
+        "sugarContent": "13 g"
+      },
+      "isBasedOn": "italianstylecooking.net",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Pizza flaumig",
+      "recipeIngredient": [
+        "1000g Weizenmehl Type 00",
+        "25g Salz",
+        "1.5g Germ",
+        "620ml Wasser"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Hefe in Wasser auflösen, dann die Hälfte vom Mehl dazugeben und alles verrühren. \nDann Salz dazugeben, ebenfalls kurz verrühren lassen. \nErst dann restliches Mehl dazugeben und 15 Minuten in einer Knetmaschine kneten lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "1000g Weizenmehl Type 00"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "25g Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1.5g Germ"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "620ml Wasser"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Stockgare",
+          "text": "Den gekneteten Teig als Ganzes abgedeckt 1h ruhen lassen.",
+          "stepTitle": "Stockgare",
+          "stepDescription": "<p>Den gekneteten Teig als Ganzes abgedeckt 1h ruhen lassen.&nbsp;</p>",
+          "time": 60,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Stückgare",
+          "text": "Teig portionieren in 280g Teiglinge, auf Spannung bringen und dann mind. 12h (max 24h) in einer Pizzabox in den Kühlschrank stellen.",
+          "stepTitle": "Stückgare",
+          "stepDescription": "<p>Teig portionieren in 280g Teiglinge, auf Spannung bringen und dann mind. 12h (max 24h) in einer Pizzabox in den K&uuml;hlschrank stellen.</p>",
+          "time": 720,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "4h vor Zubereitung Pizzabox aus dem Kühlschrank nehmen und Teiglinge darin anwärmen lassen.\nDanach Pizza zubereiten.",
+          "stepTitle": "",
+          "stepDescription": "<p>4h vor Zubereitung Pizzabox aus dem K&uuml;hlschrank nehmen und Teiglinge darin anw&auml;rmen lassen.</p>\n<p>Danach Pizza zubereiten.</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        }
+      ],
+      "recipeCategory": [
+        "Hauptspeise"
+      ],
+      "recipeYield": "6 ",
+      "dateModified": "2026-08-08T20:08:42.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Rindsrouladen",
+      "recipeIngredient": [
+        "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)",
+        "100g Zwiebeln",
+        "Salz",
+        "Pfeffer, schwarz, gemahlen",
+        "Estragonsenf zum Bestreichen",
+        "4EL Öl zum Anbraten",
+        "Mehl zum Bestauben",
+        "1EL Tomatenmark",
+        "0.75L Wasser oder Rindsuppe",
+        "10 Pfefferkörner",
+        "1 Lorbeerblatt",
+        "FÜR DIE FÜLLE",
+        "50g Karotten, geschält",
+        "50g Gelbe Rüben, geschält",
+        "80g Selchspeck",
+        "50g Essiggurken",
+        "FÜR DIE SAUCE",
+        "0.2L Sauerrahm",
+        "1EL Estragonsenf",
+        "20g Mehl, glatt"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Rindschnitzel zwischen Frischhaltefolie plattieren.\nKarotten, Gelbe Rüben, Speck und Essiggurken in ca. 4 mm dicke Streifen schneiden.\nZwiebeln schälen, in grobe Würfel schneiden.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Zwiebeln"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Pfeffer, schwarz, gemahlen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Estragonsenf zum Bestreichen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "4EL Öl zum Anbraten"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Mehl zum Bestauben"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1EL Tomatenmark"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.75L Wasser oder Rindsuppe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10 Pfefferkörner"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Lorbeerblatt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "FÜR DIE FÜLLE"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Karotten, geschält"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Gelbe Rüben, geschält"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "80g Selchspeck"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Essiggurken"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "FÜR DIE SAUCE"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "0.2L Sauerrahm"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1EL Estragonsenf"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Mehl, glatt"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "So wird es gemacht",
+          "text": "Fleisch salzen, pfeffern, mit Senf bestreichen.\nMit Speck-, Gurkerln- und Wurzelstreifen belegen.\nEinrollen und fixieren.\nÖl erhitzen, Fleisch rundum anbraten, aus dem Topf heben Zwiebeln im Ol rosten. Mehl ein- rühren, braun rösten. Tomatenmark beigeben, rösten, mit Flüssigkeit aufgießen.\nRouladen in den kochenden Saft legen\nGewürze beigeben, zugedeckt im heißen Rohr bei 180 °C ca. 1&frac12; Stunden weich dunsten.\nRouladen aus der Sauce heben. Zahnstocher, Spagat etc. entfernen. warm stellen.\nSenf und Mehl verrühren, in die kochende Sauce rühren.\nSauce aufkochen, Rouladen einlegen, ziehen lassen.",
+          "stepTitle": "So wird es gemacht",
+          "stepDescription": "<ol>\n<li>Fleisch salzen, pfeffern, mit Senf bestreichen.</li>\n<li>Mit Speck-, Gurkerln- und Wurzelstreifen belegen.</li>\n<li>Einrollen und fixieren.</li>\n<li>&Ouml;l erhitzen, Fleisch rundum anbraten, aus dem Topf heben Zwiebeln im Ol rosten. Mehl ein- r&uuml;hren, braun r&ouml;sten. Tomatenmark beigeben, r&ouml;sten, mit Fl&uuml;ssigkeit aufgie&szlig;en.</li>\n<li>Rouladen in den kochenden Saft legen</li>\n<li>Gew&uuml;rze beigeben, zugedeckt im hei&szlig;en Rohr bei 180 &deg;C ca. 1&frac12; Stunden weich dunsten.</li>\n<li>Rouladen aus der Sauce heben. Zahnstocher, Spagat etc. entfernen. warm stellen.</li>\n<li>Senf und Mehl verr&uuml;hren, in die kochende Sauce r&uuml;hren.</li>\n<li>Sauce aufkochen, Rouladen einlegen, ziehen lassen.</li>\n</ol>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Hauptspeise"
+      ],
+      "recipeYield": "4 ",
+      "dateModified": "2025-07-08T17:13:03.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Selbstgemachte Pommes vom Grill",
+      "recipeIngredient": [
+        "500g Kartoffeln",
+        "3EL Olivenöl",
+        "2EL Paprikapulver",
+        "Etwas Salz"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Die Kartoffeln schälen und mit einem scharfen Messer in Streifen schneiden. Anschließend noch einmal die Stärke von den Kartoffeln waschen",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "500g Kartoffeln"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3EL Olivenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2EL Paprikapulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Etwas Salz"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Zubereitung",
+          "text": "Nun die Pommes in einer Grillpfanne oder auf der Grillplatte auf dem Grill mit geschlossenem Deckel circa 30 Minuten goldbraun grillen.",
+          "stepTitle": "Zubereitung",
+          "stepDescription": "<p>Nun die Pommes in einer Grillpfanne oder auf der Grillplatte auf dem Grill mit geschlossenem Deckel circa 30 Minuten goldbraun grillen.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "Rustikales veganes Gemüsegericht für Grill-Anfänger und maximal 4 Gäste. Man hat mit einer Vorbereitungszeit von 10 Minuten zu rechnen; die reine Grillzeit beträgt ca. 30 Minuten. Es wird ein/e Pfanne benötigt.",
+      "recipeYield": "4 ",
+      "prepTime": "PT10M",
+      "totalTime": "PT10M",
+      "isBasedOn": "bbqlove.de",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Thunfischsteak vom Grill",
+      "recipeIngredient": [
+        "800g Thunfisch",
+        "grober schwarzer Pfeffer",
+        "grobes Meersalz",
+        "2 Knoblauchzehen",
+        "1 Limette",
+        "Olivenöl",
+        "1 Bund Frühlingszwiebeln"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Zunächst tupft man den Thunfisch mit Küchenrolle gut ab. Sofern du den Fisch am Stück gekauft hast, schneidest du nun 4 schöne Steaks &agrave; 200 g in etwa 2-3 cm Dicke daraus. Dann kannst du den Grill schon mal auf 280-300 Grad direkte Hitze vorheizen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "800g Thunfisch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "grober schwarzer Pfeffer"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "grobes Meersalz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Knoblauchzehen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Limette"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Olivenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Bund Frühlingszwiebeln"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Da ich den schönen Geschmack des Thunfischs nicht verfälschen will, mariniere ich die Steaks vorher nicht. Leg die Steaks auf das Grillrost und schließe den Deckel. Pro Seite grillst du den Thunfisch für ca. 60 Sekunden auf direkter Hitze. Der Fisch sollte nun ein richtig schönes Grillmuster bekommen haben. Anschließend lässt du den Thunfisch noch 2 Minuten bei indirekter Hitze (140 Grad) ruhen und ziehen.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Da ich den sch&ouml;nen Geschmack des Thunfischs nicht verf&auml;lschen will, mariniere ich die Steaks vorher nicht. Leg die Steaks auf das Grillrost und schlie&szlig;e den Deckel. Pro Seite grillst du den Thunfisch f&uuml;r ca. 60 Sekunden auf direkter Hitze. Der Fisch sollte nun ein richtig sch&ouml;nes Grillmuster bekommen haben. Anschlie&szlig;end l&auml;sst du den Thunfisch noch 2 Minuten bei indirekter Hitze (140 Grad) ruhen und ziehen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 3",
+          "text": "Während der Fisch noch ruht, presst du eine Limette und vermischst den Saft mit 2-3 Esslöffeln Olivenöl. Ich habe bewusst eine Limette und keine Zitrone gewählt, da die Säure der Limette nicht so intensiv ist wie die einer Zitrone. Dann schälst du den Knoblauch, hackst Ihn in feine Stücke und gibst Ihn ebenfalls zu dem Öl. Die Frühlingszwiebeln schneidest du in feine Röllchen.",
+          "stepTitle": "Schritt 3",
+          "stepDescription": "<p>Während der Fisch noch ruht, presst du eine Limette und vermischst den Saft mit 2-3 Esslöffeln Olivenöl. Ich habe bewusst eine Limette und keine Zitrone gewählt, da die Säure der Limette nicht so intensiv ist wie die einer Zitrone. Dann schälst du den Knoblauch, hackst Ihn in feine Stücke und gibst Ihn ebenfalls zu dem Öl. Die Frühlingszwiebeln schneidest du in feine Röllchen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Dein Fisch ist jetzt fertig und kann vom Grill genommen werden. Zum Abschluss noch etwas groben Pfeffer uns grobes Salz darüber und ein Löffel deiner Olivenölmixtur sowie eine handvoll von den geschnittenen Frühlingszwiebeln.",
+          "stepTitle": "Schritt 4",
+          "stepDescription": "<p>Dein Fisch ist jetzt fertig und kann vom Grill genommen werden. Zum Abschluss noch etwas groben Pfeffer uns grobes Salz darüber und ein Löffel deiner Olivenölmixtur sowie eine handvoll von den geschnittenen Frühlingszwiebeln.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Perfekt dazu passt unser gegrillter Spargel, ein Grillgemüse oder einfach ein grüner Blattsalat. Ich wünsche viel Spaß beim Nachgrillen und guten Appetit.",
+          "stepTitle": "Schritt 5",
+          "stepDescription": "<p>Perfekt dazu passt unser gegrillter Spargel, ein Grillgemüse oder einfach ein grüner Blattsalat. Ich wünsche viel Spaß beim Nachgrillen und guten Appetit.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "Eine leckere  und gesunde Alternative zum üblichen Steak oder Pute.",
+      "recipeYield": "4 ",
+      "prepTime": "PT1H10M",
+      "cookTime": "PT1H5M",
+      "totalTime": "PT2H15M",
+      "isBasedOn": "grillkameraden.de",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Vanilleeis",
+      "recipeIngredient": [
+        "300ml Schlagobers",
+        "75ml Milch",
+        "3 St. Eigelb",
+        "90g Staubzucker",
+        "1St Vanillestange"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "In einem Topf die Sahne mit der Milch, den Vanillekörnchen mitsamt der ausgekratzten Vanilleschote langsam erwärmen, 10 min ziehen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "300ml Schlagobers"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "75ml Milch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3 St. Eigelb"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "90g Staubzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1St Vanillestange"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Die Eigelbe mit dem Zucker in einer Schüssel verrühren. Die Eiermasse über dem heißen Wasserbad mit den Schneebesen des Handrührgeräts dickschaumig aufschlagen.",
+          "stepTitle": "",
+          "stepDescription": "<p>Die Eigelbe mit dem Zucker in einer Schüssel verrühren. Die Eiermasse über dem heißen Wasserbad mit den Schneebesen des Handrührgeräts dickschaumig aufschlagen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Die Vanilleschote aus der heißen Sahne entfernen und 5 EL heißes Vanilleobers unter die Eigelb-Creme rühren.",
+          "stepTitle": "",
+          "stepDescription": "<p>Die Vanilleschote aus der heißen Sahne entfernen und 5 EL heißes Vanilleobers unter die Eigelb-Creme rühren.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Nach und nach das ganze Vanilleobers unter ständigem Rühren dazugeben, bis die Mischung dicklich ist.",
+          "stepTitle": "",
+          "stepDescription": "<p>Nach und nach das ganze Vanilleobers unter ständigem Rühren dazugeben, bis die Mischung dicklich ist.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "In eine Schüssel mit Eiswürfeln stellen und gelegentlich umrühren.",
+          "stepTitle": "",
+          "stepDescription": "<p>In eine Schüssel mit Eiswürfeln stellen und gelegentlich umrühren.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Wenn diese Creme richtig kalt ist, in der Eismaschine 25 min zu Eis rühren.",
+          "stepTitle": "",
+          "stepDescription": "<p>Wenn diese Creme richtig kalt ist, in der Eismaschine 25 min zu Eis rühren.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Nachtisch"
+      ],
+      "recipeYield": "4 ",
+      "dateModified": "2025-07-08T18:44:03.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Vanillekipferl - Das klassische Rezept",
+      "recipeIngredient": [
+        "280g Mehl (glatt)",
+        "200g Butter (zimmerwarm)",
+        "100g Walnüsse (geriebene)",
+        "80g Staubzucker",
+        "",
+        ""
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Alle Zutaten mischen und rasch zu einem geschmeidigen Teig kneten. Den Teig in Klarsichtfolie einschlagen und zwei Stunden rasten lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "280g Mehl (glatt)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Butter (zimmerwarm)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Walnüsse (geriebene)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "80g Staubzucker"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Das Backrohr auf 170 &ordm;C Heißluft vorheizen.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Das Backrohr auf 170 &ordm;C Hei&szlig;luft vorheizen.</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 3",
+          "text": "Den Teig mit einer Teigkarte in einige gleich große Teile abtrennen und daraus Rollen zu ca. 1 1/2 cm Durchmesser machen. Diese Stränge wiederum in kleine Stücke teilen und daraus Kipferln formen.",
+          "stepTitle": "Schritt 3",
+          "stepDescription": "<p>Den Teig mit einer Teigkarte in einige gleich gro&szlig;e Teile abtrennen und daraus Rollen zu ca. 1 1/2 cm Durchmesser machen. Diese Str&auml;nge wiederum in kleine St&uuml;cke teilen und daraus Kipferln formen.</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Auf ein mit Backpapier ausgelegtes Blech legen und ca. 15 Minuten backen.",
+          "stepTitle": "Schritt 4",
+          "stepDescription": "<p>Auf ein mit Backpapier ausgelegtes Blech legen und ca. 15 Minuten backen.</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Vanillezucker und Staubzucker vermischen und auf die noch heißen Vanillekipferln streuen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "Staubzucker (zum Bestreuen)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Vanillezucker (zum Bestreuen)"
+            }
+          ]
+        }
+      ],
+      "recipeCategory": [
+        "Kekse"
+      ],
+      "recipeYield": "2 Bleche",
+      "cookTime": "PT1H",
+      "totalTime": "PT1H",
+      "isBasedOn": "ichkoche.at",
+      "dateModified": "2025-12-14T11:04:30.000Z",
+      "disambiguatingDescription": "Tipp\nErsetzen Sie die Nüsse durch Mandeln - so erhalten Sie hellere Kipferl. Diese sind aber auch etwas trockener.\nDie saftigsten Vanillekipferl erhalten Sie mit Walnüssen.\nVermissen Sie im Rezept ein Ei? Vanillekipferl ohne Ei werden ganz besonders mürb. Die Kipferl zergehen förmlich auf der Zunge!\nEine Frage an unsere User:Welche Tipps haben Sie, damit die Vanillekipferl nicht brechen?Jetzt kommentieren und Herzen sammeln!"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Wachauer",
+      "recipeIngredient": [
+        "1000g Weizenmehl",
+        "1g Hefe",
+        "190g Wasser (24-28°C)",
+        "Vorteig",
+        "400ml Wasser (18°C)",
+        "20g Salz",
+        "15g Backhefe",
+        "8g Gerstenmalz"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorteig",
+          "text": "Für das Weizenvorteig Mehl, Wasser und Backhefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 12h stehen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "300g Weizenmehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1g Hefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "190g Wasser (24-28°C)"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Hauptteig",
+          "text": "Für den Hauptteig das Wasser in eine Schüssel geben, Weizenvorteig, Weizenmehl, Salz , Gerstenmalz und Hefe zufügen.\n6 Minuten langsam mischen und 3-4 Minuten schnell auskneten.\nDer Teig sollte sich vom Schüsselrand lösen und eine glatte Oberfläche bekommen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten.\nDie ideale Teigtemeratur nach dem Kneten beträgt 26-28°C.\nDen Teig dann für 50 Minuten bei Raumtemperatur gut zugedeckt ruhen lassen. Während dieser Teigruhe den Teig einmal zusammenstoßen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "Vorteig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "700g Weizenmehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400ml Wasser (18°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "15g Backhefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "8g Gerstenmalz"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufbereitung",
+          "text": "Den reifen Teig auf eine mit Roggenmehl 500 bemehlte Arbeitsfläche geben und in 60g schwere Stücke teilen, rundschleifen und abgedeckt für 20 Minuten rasten lassen.\nNun die Teiglinge in Roggenmehl 500 tauchen und auf einem Bäckertuch oder auf der Rückseite eines Backsimperls schleifen. Der Schluss sollte beim schleifen noch etwas offen bleiben.\nDie Teiglinge mit dem Schluss nach unten auf ein leicht bemehlten Bäckertuch setzten und für 20-40 Minuten zugedeckt aufgehen lassen. Die Teiglinge sollten während dieser Stückgare nicht zu sehr auskühlen.",
+          "stepTitle": "Aufbereitung",
+          "stepDescription": "<p>Den reifen Teig auf eine mit Roggenmehl 500 bemehlte Arbeitsfl&auml;che geben und in 60g schwere St&uuml;cke teilen, rundschleifen und abgedeckt f&uuml;r 20 Minuten rasten lassen.</p>\n<p>Nun die Teiglinge in Roggenmehl 500 tauchen und auf einem B&auml;ckertuch oder auf der R&uuml;ckseite eines Backsimperls schleifen. Der Schluss sollte beim schleifen noch etwas offen bleiben.</p>\n<p>Die Teiglinge mit dem Schluss nach unten auf ein leicht bemehlten B&auml;ckertuch setzten und f&uuml;r 20-40 Minuten zugedeckt aufgehen lassen. Die Teiglinge sollten w&auml;hrend dieser St&uuml;ckgare nicht zu sehr ausk&uuml;hlen.</p>",
+          "time": 60,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Die fertig aufgegangenen Teiglinge mit dem Schluss nach oben auf ein mit Backpapier ausgelegtes Blech geben, mit Wasser absprühen und im Ofen mit viel Schwaden bei 230°C für 16-18 Minuten backen.",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>Die fertig aufgegangenen Teiglinge mit dem Schluss nach oben auf ein mit Backpapier ausgelegtes Blech geben, mit Wasser abspr&uuml;hen und im Ofen mit viel Schwaden bei 230&deg;C f&uuml;r 16-18 Minuten backen.</p>",
+          "time": 20,
+          "ingredients": []
+        }
+      ],
+      "recipeYield": "25 ",
+      "isBasedOn": "https://youtu.be/jkWvKBCKJQU",
+      "video": {
+        "@type": "VideoObject",
+        "name": "Wachauer - Video",
+        "embedUrl": "https://youtu.be/jkWvKBCKJQU"
+      },
+      "dateModified": "2025-07-08T19:13:03.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Wurzelbrot",
+      "recipeIngredient": [
+        "500g Wasser (22°C)",
+        "490g Weizenmehl 700",
+        "200g Roggenmehl 960",
+        "5g Backhefe",
+        "15g Salz"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Teig",
+          "text": "Für den Hauptteig, bis auf das Salz alle Zutaten in eine Misch- schüssel geben und 8 Minuten langsam mischen. Danach das Salz hinzufügen und den Teig etwas schneller 3 Minuten auskneten. Den fertigen Teig in eine geölte Teigwanne geben und zugedeckt bei Raumtemperatur 30 Minuten rasten lassen. Danach den Teig mit nassen Händen falten, wieder zudecken und im Kühlschrank bei 4-8° C 12-24 Stunden reifen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "500g Wasser (22°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "490g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Roggenmehl 960"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "5g Backhefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "15g Salz"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufarbeitung Wurzelbrot",
+          "text": "Den Teig aus dem Kühlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfläche geben. Den Teig an der Oberseite leicht bemehlen, vorsichtig zu einem Rechteck ziehen und in 4 gleich große Stücke abstechen. Die Teiglinge zu Wurzelbroten verdrehen, auf ein mit Backpapier ausgelegtes Blech setzen und für 30 Minuten entspannen lassen.\n \nTipp\nDie Brote können auch beliebig bestreut werden. Dazu die ver- drehten Wurzelbrote mit Wasser absteichen und in die Streumischung tauchen.",
+          "stepTitle": "Aufarbeitung Wurzelbrot",
+          "stepDescription": "<p>Den Teig aus dem K&uuml;hlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfl&auml;che geben. Den Teig an der Oberseite leicht bemehlen, vorsichtig zu einem Rechteck ziehen und in 4 gleich gro&szlig;e St&uuml;cke abstechen. Die Teiglinge zu Wurzelbroten verdrehen, auf ein mit Backpapier ausgelegtes Blech setzen und f&uuml;r 30 Minuten entspannen lassen.</p>\n<p>&nbsp;</p>\n<p><strong>Tipp</strong></p>\n<p>Die Brote k&ouml;nnen auch beliebig bestreut werden. Dazu die ver- drehten Wurzelbrote mit Wasser absteichen und in die Streumischung tauchen.</p>\n<p>&nbsp;</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufarbeitung Weizenlaibe",
+          "text": "Den Teig aus dem Kühlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfläche geben. Den Teig in zwei gleich große Stücke teilen und zu Laiben falten. Die Laibe mit dem Schluss nach unten in bemehlte Gärkörbe geben und 45-90 Minuten zur Gare stellen.",
+          "stepTitle": "Aufarbeitung Weizenlaibe",
+          "stepDescription": "<p>Den Teig aus dem K&uuml;hlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfl&auml;che geben. Den Teig in zwei gleich gro&szlig;e St&uuml;cke teilen und zu Laiben falten. Die Laibe mit dem Schluss nach unten in bemehlte G&auml;rk&ouml;rbe geben und 45-90 Minuten zur Gare stellen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen Wurzelbrote",
+          "text": "Das Backrohr auf 230° C vorheizen, das Blech einschieben und gut beschwaden. Die Wurzelbrote ca. 20-24 Minuten goldbraun ausbacken.",
+          "stepTitle": "Backen Wurzelbrote",
+          "stepDescription": "<p>Das Backrohr auf 230&deg; C vorheizen, das Blech einschieben und gut beschwaden. Die Wurzelbrote ca. 20-24 Minuten goldbraun ausbacken.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen Weizenlaibe",
+          "text": "Das Backrohr mitsamt Brotbacktopf auf 230° C aufheizen. Den ersten der Laibe in den heißen Topf geben und mit geschlosse nen Deckel 15 und mit geöffneten Deckel weitere 10-15 Minuten backen.\nDa der Teig aufgrund der Reifung im Kühlschrank recht langsam ist, können die Brote ohne weiters hintereinander gebacken werden.",
+          "stepTitle": "Backen Weizenlaibe",
+          "stepDescription": "<p>Das Backrohr mitsamt Brotbacktopf auf 230&deg; C aufheizen. Den ersten der Laibe in den hei&szlig;en Topf geben und mit geschlosse nen Deckel 15 und mit ge&ouml;ffneten Deckel weitere 10-15 Minuten backen.</p>\n<p>Da der Teig aufgrund der Reifung im K&uuml;hlschrank recht langsam ist, k&ouml;nnen die Brote ohne weiters hintereinander gebacken werden.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Brot und Gebäck"
+      ],
+      "keywords": "Backen, Brot",
+      "recipeYield": "4 Wurzelbrote",
+      "cookTime": "PT1H",
+      "totalTime": "PT13H",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Zimtknöpfe",
+      "recipeIngredient": [
+        "600g Weizenmehl 700",
+        "160ml Rohmilch (24-26°C)",
+        "160ml Wasser",
+        "50g Butter",
+        "50g Zucker",
+        "20g Dotter (1 Stk.)",
+        "15g Backhefe",
+        "12g Salz",
+        "6g Vanillezucker"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "TEIG",
+          "text": "Für den Teig das Wasser und Rohmilch in eine Schüssel geben, Weizenmehl, Salz, Zucker, Dotter, Vanillezucker und Butter zufü gen, 10 Minuten langsam mischen und weitere 3 Minuten etwas schneller auskneten. Der Teig sollte sich vom Schüsselrand lösen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten. Die ideale Teigtemperatur nach dem Kneten beträgt 28° C. Den Teig dann für 45 Minuten bei Raumtemperatur mit einem Tuch abgedeckt ruhen lassen. Während der Teigruhe darauf achten, dass der Teig nicht zu sehr auskühlt.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "600g Weizenmehl 700"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "160ml Rohmilch (24-26°C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "160ml Wasser"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Zucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Dotter (1 Stk.)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "15g Backhefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "12g Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "6g Vanillezucker"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufarbeitung",
+          "text": "Den reifen Teig auf eine mit Roggenmehl bermehlte Arbeitsfläche geben und in 60 g schwere Stücke teilen, rundschleifen und abge- deckt für 15 Minuten rasten lassen. Nun die entspannten Teiglinge zu Strängen rollen und mit etwas Roggenmehl 500 zu Knöpfen formen. Die Knöpfe zugedeckt ca. 30-45 Minuten rasten lassen.",
+          "stepTitle": "Aufarbeitung",
+          "stepDescription": "<p>Den reifen Teig auf eine mit Roggenmehl bermehlte Arbeitsfl&auml;che geben und in 60 g schwere St&uuml;cke teilen, rundschleifen und abge- deckt f&uuml;r 15 Minuten rasten lassen. Nun die entspannten Teiglinge zu Str&auml;ngen rollen und mit etwas Roggenmehl 500 zu Kn&ouml;pfen formen. Die Kn&ouml;pfe zugedeckt ca. 30-45 Minuten rasten lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Zimtknöpfe: In das auf 200° C aufgeheizte Backrohr geben und sofort be- schwaden. Die Knöpfe ca. 11-13 Minuten goldbraun backen. Die noch warmen Knöpfe nach dem Backen mit zerlassenener Butter besteichen und in einer Zimt-Zucker Mischung wälzen.",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>Zimtkn&ouml;pfe: In das auf 200&deg; C aufgeheizte Backrohr geben und sofort be- schwaden. Die Kn&ouml;pfe ca. 11-13 Minuten goldbraun backen. Die noch warmen Kn&ouml;pfe nach dem Backen mit zerlassenener Butter besteichen und in einer Zimt-Zucker Mischung w&auml;lzen.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "Einfacher Hefeteig",
+      "recipeCategory": [
+        "Brot und Gebäck"
+      ],
+      "recipeYield": "16 Stück",
+      "prepTime": "PT2H48M",
+      "cookTime": "PT12M",
+      "totalTime": "PT3H",
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Zimtsterne",
+      "recipeIngredient": [
+        "3 Eiklar",
+        "1Prise Salz",
+        "250g Staubzucker",
+        "400g Mandeln (gerieben)",
+        "2TL Zimt (gemahlen)",
+        "Staubzucker (zum Ausrollen)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Eiklar mit Salz anschlagen, Staubzucker nach und nach einrieseln lassen. Weiter schlagen bis eine dickcremige Masse entsteht. 1/4 der Masse abnehmen und kühl stellen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "3 Eiklar"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Prise Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Staubzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "400g Mandeln (gerieben)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2TL Zimt (gemahlen)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Staubzucker (zum Ausrollen)"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Mandeln mit Zimt vermischen und in die restliche Eischneemasse rühren. Mindestens eine Stunde gekühlt rasten lassen.",
+          "stepTitle": "",
+          "stepDescription": "<p>Mandeln mit Zimt vermischen und in die restliche Eischneemasse r&uuml;hren. Mindestens eine Stunde gek&uuml;hlt rasten lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Backrohr auf 120 &ordm;C Heißluft vorheizen.\nArbeitsfläche mit Staubzucker bestreuen und den Teig darauf auswalken. Sterne ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen. Den Ausstecher dazwischen immer wieder in Staubzucker tauchen.",
+          "stepTitle": "",
+          "stepDescription": "<p>Backrohr auf 120 &ordm;C Hei&szlig;luft vorheizen.</p>\n<p>Arbeitsfl&auml;che mit Staubzucker bestreuen und den Teig darauf auswalken. Sterne ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen. Den Ausstecher dazwischen immer wieder in Staubzucker tauchen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Die beiseite gestellte Eischneemasse mit einem Pinsel auf die Sterne streichen und die Zimtsterne ca. 15 Minuten backen. Darauf achten, dass sie nicht zu braun werden!",
+          "stepTitle": "",
+          "stepDescription": "<div>Die beiseite gestellte Eischneemasse mit einem Pinsel auf die Sterne streichen und die Zimtsterne ca. 15 Minuten backen. Darauf achten, dass sie nicht zu braun werden!</div>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Kekse"
+      ],
+      "recipeYield": "4 ",
+      "cookTime": "PT30M",
+      "totalTime": "PT30M",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "120 g",
+        "fatContent": "7 g",
+        "proteinContent": "1 g"
+      },
+      "isBasedOn": "ichkoche.at",
+      "dateModified": "2025-07-08T17:13:19.000Z",
+      "disambiguatingDescription": "3. Backrohr auf 120 &ordm;C Heißluft vorheizen.\n4. Arbeitsfläche mit Staubzucker bestreuen und den Teig darauf auswalken. Sterne ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen. Den Ausstecher dazwischen immer wieder in Staubzucker tauchen.\n5. Die beiseite gestellte Eischneemasse mit einem Pinsel auf die Sterne streichen und die Zimtsterne ca. 15 Minuten backen. Darauf achten, dass sie nicht zu braun werden!"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Zopf",
+      "recipeIngredient": [
+        "1000g Weizenmehl (Type 700)",
+        "550g Wasser (28 °C)",
+        "150g feiner Kristallzucker",
+        "100g Butter, Raumtemperatur",
+        "10g Natursteinsalz",
+        "20g Hefe",
+        "2 Eigelb",
+        "abgeriebene Schale einer Bio-Orange",
+        "1 Ei zum Abstreichen",
+        "Roggenmehl zum Bestäuben"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "TEIGBEREITUNG",
+          "text": "Weizenmehl mit Wasser, Zucker, Butterstücken, Salz, Hefe, Eigelb und Orangenabrieb miteinander vermischen. Dann in der Küchenma- schine 2 Minuten langsam und 8 Minuten schnell zu einem glatten, seidigen Teig kneten. Den Teig abgedeckt bei Raumtemperatur 1 Stunde ruhen lassen, danach in der Rührschüssel kurz zusammenschlagen (siehe S. 21), mit Folie abdecken und über Nacht (mindestens 12 Stunden) in den Kühlschrank stellen. Der Teig ist sehr weich, mehr Festigkeit zum späteren Flechten erhält er durch die Gare im Kühlschrank.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "1000g Weizenmehl (Type 700)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "550g Wasser (28 °C)"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g feiner Kristallzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Butter, Raumtemperatur"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g Natursteinsalz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "20g Hefe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Eigelb"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "abgeriebene Schale einer Bio-Orange"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Ei zum Abstreichen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Roggenmehl zum Bestäuben"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "AUFARBEITUNG",
+          "text": "Den Teig in zwei gleich große Teile portionieren und auf einer leicht bemehlten Arbeitsfläche rundwirken (siehe S. 21). Die Teiglinge leicht mit Mehl bestäuben, zudecken und 30 Minuten ruhen lassen. Danach jeden Teigling in drei Teile teilen und zu ca. 3 bis 4 cm dicken Strängen ausrollen. Die Stränge abdecken und 10 Minuten ruhen lassen. Anschließend aus den Strängen zwei Zöpfe formen. Dabei die Teigstränge ganz leicht mit Roggenmehl bestäuben, dann bekommt der Zopf einen schöneren Ausbund. Beide Zöpfe auf ein mit Backtrennpapier ausgelegtes Blech legen, nochmals zudecken und 30 Minuten ruhen lassen. Mit verquirltem Ei abstreichen und nochmals 15 Minuten ruhen lassen. Dann ein zweites Mal mit Ei abstreichen.",
+          "stepTitle": "AUFARBEITUNG",
+          "stepDescription": "<p>Den Teig in zwei gleich gro&szlig;e Teile portionieren und auf einer leicht bemehlten Arbeitsfl&auml;che rundwirken (siehe S. 21). Die Teiglinge leicht mit Mehl best&auml;uben, zudecken und 30 Minuten ruhen lassen. Danach jeden Teigling in drei Teile teilen und zu ca. 3 bis 4 cm dicken Str&auml;ngen ausrollen. Die Str&auml;nge abdecken und 10 Minuten ruhen lassen. Anschlie&szlig;end aus den Str&auml;ngen zwei Z&ouml;pfe formen. Dabei die Teigstr&auml;nge ganz leicht mit Roggenmehl best&auml;uben, dann bekommt der Zopf einen sch&ouml;neren Ausbund. Beide Z&ouml;pfe auf ein mit Backtrennpapier ausgelegtes Blech legen, nochmals zudecken und 30 Minuten ruhen lassen. Mit verquirltem Ei abstreichen und nochmals 15 Minuten ruhen lassen. Dann ein zweites Mal mit Ei abstreichen.</p>",
+          "time": 90,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "BACKEN",
+          "text": "Die Zöpfe in den auf 180 °C vorgeheizten Backofen schieben und in 35 Minuten goldbraun backen. Die Backzeit nicht verlängern, weil der Zopf dadurch austrocknet.",
+          "stepTitle": "BACKEN",
+          "stepDescription": "<p>Die Z&ouml;pfe in den auf 180 &deg;C vorgeheizten Backofen schieben und in 35 Minuten goldbraun backen. Die Backzeit nicht verl&auml;ngern, weil der Zopf dadurch austrocknet.</p>",
+          "time": 35,
+          "ingredients": []
+        }
+      ],
+      "description": "Striezel",
+      "recipeCategory": [
+        "Brot und Gebäck"
+      ],
+      "recipeYield": "2 Zöpfe",
+      "dateModified": "2025-07-08T18:54:26.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Zucchini-Suppe",
+      "recipeIngredient": [
+        "Butter",
+        "Öl",
+        "2 Zucchini",
+        "1 Zwiebel",
+        "3 Knoblauchzehen",
+        "2 Erdäpfel",
+        "2 Karotten",
+        "1L Gemüsebrühe",
+        "1 Chilischote",
+        "200ml Schlagsahne",
+        "Salz",
+        "Pfeffer schwarz",
+        "Petersilie"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Zwiebel würfeln, Knoblauch fein schneiden.\nKarotten und Erdäpfel schälen und klein schneiden.\nZucchini halbieren und in Scheiben schneiden, Chili feinhacken.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Öl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Zucchini"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Zwiebel"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3 Knoblauchzehen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Erdäpfel"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "2 Karotten"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1L Gemüsebrühe"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Chilischote"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200ml Schlagsahne"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Pfeffer schwarz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Petersilie"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Kochen",
+          "text": "Öl und Butter erhitzen, Zwiebeln darin anschwitzen. Am Ende auch Knoblauch mit anschwitzen.\nDann Karotten und Erdäpfel reingeben, diese unter Rühren mit anschwitzen und danach Zucchini dazugeben. \nMit Gemüsebrühe aufgießen, Chili dazu und aufkochen lassen.\nDann 20 min mit Deckel köcheln lassen, danach mit Pürierstab pürieren.\nSahne dazugeben, salzen bzw pfeffern und dann nochmal aufkochen lassen. \nMit Petersilie verfeinern und servieren.",
+          "stepTitle": "Kochen",
+          "stepDescription": "<p>&Ouml;l und Butter erhitzen, Zwiebeln darin anschwitzen. Am Ende auch Knoblauch mit anschwitzen.</p>\n<p>Dann Karotten und Erd&auml;pfel reingeben, diese unter R&uuml;hren mit anschwitzen und danach Zucchini dazugeben.&nbsp;</p>\n<p>Mit Gem&uuml;sebr&uuml;he aufgie&szlig;en, Chili dazu und aufkochen lassen.</p>\n<p>Dann 20 min mit Deckel k&ouml;cheln lassen, danach mit P&uuml;rierstab p&uuml;rieren.</p>\n<p>Sahne dazugeben, salzen bzw pfeffern und dann nochmal aufkochen lassen.&nbsp;</p>\n<p>Mit Petersilie verfeinern und servieren.&nbsp;</p>",
+          "time": 30,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Suppen"
+      ],
+      "recipeYield": "4 ",
+      "video": {
+        "@type": "VideoObject",
+        "name": "Zucchini-Suppe - Video",
+        "embedUrl": "https://m.youtube.com/embed/nVVJDYUnAes&feature=youtu.be"
+      },
+      "dateModified": "2025-07-08T17:13:19.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Marmorgugelgupf",
+      "recipeIngredient": [
+        "250g Butter",
+        "250g Zucker",
+        "1 Pgk Vannillezucker",
+        "350g Mehl",
+        "1 pgk Backpulver",
+        "4 Eier",
+        "1EL Rum",
+        "250ml Milch",
+        "3EL Kakaopulver"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 1",
+          "text": "Butter, Zucker, Vanillezucker und Rum schaumig schlagen.\nNach und nach Eidotter hinzugeben.\nMehl, Backpulver abwechselnd mit Milch unterrühren.\nEiweiß schaumig schlagen und unterheben.\nMasse teilen, in eine kommt Kakao dazu.\nForm einfetten, zuerst helle und dann dunkle Masse einfüllen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "250g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Zucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Pgk Vannillezucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "350g Mehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 pgk Backpulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "4 Eier"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1EL Rum"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250ml Milch"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3EL Kakaopulver"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Bei 160°C Umluft 50-60min backen.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Bei 160&deg;C Umluft 50-60min backen.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeYield": "1 Kuchen",
+      "dateModified": "2025-07-08T17:09:44.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Haselnusskuchen",
+      "recipeIngredient": [
+        "200g Butter",
+        "200g Zucker",
+        "4 Eier",
+        "200g Mehl",
+        "1Päckchen Backpulver",
+        "200g Haselnüsse",
+        "1TL Zimt",
+        "100ml Milch"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Teig vorbereiten",
+          "text": "Butter und Zucker cremig rühren.\nEier einzeln hinzufügen.\nMehl, Backpulver, Nüsse und Zimt mischen und abwechselnd mit der Milch unterrühren.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "200g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Zucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "4 Eier"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Mehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Päckchen Backpulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Haselnüsse"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1TL Zimt"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100ml Milch"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Teig in eine gefettete Form füllen und bei 180 °C ca. 50 Minuten backen.",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>Teig in eine gefettete Form f&uuml;llen und bei 180 &deg;C ca. 50 Minuten backen.</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Abkühlen lassen",
+          "text": "Den Kuchen aus der Form lösen und vollständig auskühlen lassen.",
+          "stepTitle": "Abkühlen lassen",
+          "stepDescription": "<p>Den Kuchen aus der Form l&ouml;sen und vollst&auml;ndig ausk&uuml;hlen lassen.</p>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeYield": "4 ",
+      "cookTime": "PT50M",
+      "totalTime": "PT50M",
+      "dateModified": "2025-07-08T16:44:05.000Z",
+      "disambiguatingDescription": "Kastenform 30cm"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Einkornbrot",
+      "recipeIngredient": [
+        "700g Einkorn",
+        "75g Roggensauerteig",
+        "570g Wasser",
+        "40g Leinsamen",
+        "20g Salz",
+        "Kochstück",
+        "Vorteig",
+        "25g Honig",
+        "3g Hefe"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorteig",
+          "text": "3-4h 27-28°C reifen lassen",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "150g Einkorn"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "75g Roggensauerteig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Wasser"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Kochstück",
+          "text": "Alle Zutaten aufkochen lassen bis es eingedickt ist.\nDanach bei 3-4h bei Zimmertemperatur quellen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "420g Wasser"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "40g Leinsamen"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "25g Einkorn"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g Salz"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Hauptteig",
+          "text": "Alle Zutaten bei kleinster Stufe kneten lassen.\nFalls zu trocken etwas Wasser hinzugeben.\nDanach 25min zugedeckt gehen lassen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "Kochstück"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Vorteig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "525g Einkorn"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "25g Honig"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "10g Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3g Hefe"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Aufarbeitung",
+          "text": "Grob zu einer Kugel formen und in bemehlten Gärkorb für ca 1h reifen lassen (Volumen soll ich sichtbar vergrößern).",
+          "stepTitle": "Aufarbeitung",
+          "stepDescription": "<p>Grob zu einer Kugel formen und in bemehlten G&auml;rkorb f&uuml;r ca 1h reifen lassen (Volumen soll ich sichtbar vergr&ouml;&szlig;ern).</p>",
+          "time": 0,
+          "ingredients": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Bachofen auf 250°C vorheizen.\nIm Brotbacktopf backen für 15min bei geschlossenen Deckel.\nDann bei 200°C bei offenen Deckel noch 55min backen.",
+          "stepTitle": "Backen",
+          "stepDescription": "<p>Bachofen auf 250&deg;C vorheizen.</p>\n<p>Im Brotbacktopf backen f&uuml;r 15min bei geschlossenen Deckel.</p>\n<p>Dann bei 200&deg;C bei offenen Deckel noch 55min backen.</p>",
+          "time": 70,
+          "ingredients": []
+        }
+      ],
+      "recipeYield": "4 ",
+      "dateModified": "2025-07-08T16:40:42.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Huhn-Tomaten-Sahne",
+      "recipeIngredient": [
+        "350g Tomaten",
+        "1großes Bund Rucola",
+        "350g Hähnchenbrustfilet",
+        "4 Knoblauchzehen",
+        "2EL Olivenöl",
+        "100g Sahne",
+        "1TL Tomatenmark",
+        "Salz",
+        "Chilipulver"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Vorbereitung",
+          "text": "Die Tomaten mit kochend heißem Wasser überbrühen, häuten und klein würfeln, dabei die Stielansätze entfernen. Rucola verlesen, von den dicken Stielen befreien, waschen, trockenschleudern und hacken. Das Hähnchenbrustfilet waschen, trockentupfen und in dünne Streifen schneiden. Den Knoblauch schälen und in feine Scheiben schneiden.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "350g Tomaten"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1großes Bund Rucola"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "350g Hähnchenbrustfilet"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "4 Knoblauchzehen"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Zubereitung",
+          "text": "Öl in einem Topf erhitzen. Hähnchenfleisch darin bei starker Hitze anbraten, bis es nicht mehr rosa ist, herausnehmen. Rucola, Tomaten und Knoblauch ins Fett geben und erwärmen. Sahne und Tomatenmark unterrühren, das Fleisch wieder untermischen. Mit Salz und Chilipulver würzen. Mit frisch gekochten Nudeln mischen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "2EL Olivenöl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "100g Sahne"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1TL Tomatenmark"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "Chilipulver"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "UND DAZU?",
+          "text": "Penne oder Fusilli nehmen und frisch geriebenen Parmesan darüber streuen.",
+          "stepTitle": "UND DAZU?",
+          "stepDescription": "Penne oder Fusilli nehmen und frisch geriebenen Parmesan darüber streuen.",
+          "time": 0,
+          "ingredients": [
+            {
+              "type": "separator",
+              "fullText": "",
+              "name": "Zwischenüberschrift",
+              "amount": null,
+              "unit": "",
+              "ingredientId": null
+            }
+          ]
+        }
+      ],
+      "recipeYield": "4 Für Personen",
+      "prepTime": "PT20M",
+      "totalTime": "PT20M",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "250 g",
+        "fatContent": "15 g",
+        "proteinContent": "22 g",
+        "sugarContent": "6 g"
+      },
+      "dateModified": "2025-08-03T15:22:05.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Kürbissuppe mit Ingwer und Kokosmilch",
+      "recipeIngredient": [
+        "800g Hokkaidokürbis(se) (geputzt gewogen)",
+        "600g Möhre(n) (geschält gewogen)",
+        "1 Stück(e) Ingwer (ca. 5 cm lang)",
+        "1 Zwiebel(n)",
+        "2EL Butter",
+        "1Liter Gemüsebrühe",
+        "500ml Kokosmilch",
+        "Salz und Pfeffer",
+        "Sojasauce",
+        "1 Zitrone(n), Saft davon",
+        "Koriandergrün (zum Garnieren)"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Zubereitung",
+          "text": "Kürbis, Möhren, Ingwer und Zwiebel schälen und würfeln, in der Butter andünsten. Mit der Brühe aufgießen und in etwa 15 - 20 Minuten weich kochen. Dann sehr fein pürieren, eventuell durch ein Sieb streichen. Die Kokosmilch unterrühren, mit Salz, Pfeffer, Sojasauce und Zitronensaft abschmecken und noch mal erwärmen. Mit Korianderblättchen garniert servieren. Eine schnelle, leicht exotische Suppe, schön im Menü. Ich benutze für diese Suppe immer einen Hokkaido, den muss man nicht schälen. In Thailand isst man Kürbissuppe mit kleinen Garnelen als Einlage.",
+          "stepTitle": "Zubereitung",
+          "stepDescription": "<ul><li>Kürbis, Möhren, Ingwer und Zwiebel schälen und würfeln, in der Butter andünsten. Mit der Brühe aufgießen und in etwa 15 - 20 Minuten weich kochen. Dann sehr fein pürieren, eventuell durch ein Sieb streichen. Die Kokosmilch unterrühren, mit Salz, Pfeffer, Sojasauce und Zitronensaft abschmecken und noch mal erwärmen. Mit Korianderblättchen garniert servieren.</li> <li>Eine schnelle, leicht exotische Suppe, schön im Menü. Ich benutze für diese Suppe immer einen Hokkaido, den muss man nicht schälen. In Thailand isst man Kürbissuppe mit kleinen Garnelen als Einlage.</li></ul>",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "description": "Kürbissuppe mit Ingwer und Kokosmilch. Über 3695 Bewertungen und für schmackhaft befunden. Mit ► Portionsrechner ► Kochbuch ► Video-Tipps! Jetzt entdecken und ausprobieren!",
+      "recipeYield": "6 ",
+      "isBasedOn": "https://www.chefkoch.de/rezepte/259781101566295/Kuerbissuppe-mit-Ingwer-und-Kokosmilch.html",
+      "dateModified": "2025-10-06T15:32:28.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Ribiselkuchen mit Schneehaube",
+      "recipeIngredient": [],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "",
+          "text": "Für den Teig Eidotter mit Zucker, Vanillezucker und Wasser schaumig schlagen. Die geschmolzene Butter einrühren und das Mehl mit dem Backpulver versieben. Nun Milch und Mehl-Backpulver-Mischung abwechselnd nach und nach unter die cremig geschlagenen Eidotter rühren.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "3 Eigelb"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "150g Kristallzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1 Pkg Vanillezucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "50g Butter"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "3EL Wasser"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "250g Mehl"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "16g Backpulver"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "90ml Milch"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 2",
+          "text": "Ein Backblech einfettwn und die Masse aufstreichen.",
+          "stepTitle": "Schritt 2",
+          "stepDescription": "<p>Ein Backblech einfettwn und die Masse aufstreichen.</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 3",
+          "text": "Im auf 175 °C vorgeheizten Backrohr ca. 20 Minuten backen.",
+          "stepTitle": "Schritt 3",
+          "stepDescription": "<p>Im auf 175 &deg;C vorgeheizten Backrohr ca. 20 Minuten backen.</p>",
+          "time": 20,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 4",
+          "text": "Einstweilen das Eiweiß steif schlagen. Kurz bevor das Eiweiß fertig geschlagen ist, den Kristallzucker einrieseln lassen und fertig schlagen.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "3 Eiweiß"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "5g Zucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "200g Ribisel"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 5",
+          "text": "Die Ribiseln von der Rispe zupfen, waschen und abtropfen lassen.",
+          "stepTitle": "Schritt 5",
+          "stepDescription": "<p>Die Ribiseln von der Rispe zupfen, waschen und abtropfen lassen.&nbsp;</p>",
+          "time": 0,
+          "ingredients": [],
+          "cookingUtensils": []
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Schritt 6",
+          "text": "Ribisel auf den auf dem mittlerweile fertiggebackenen Kuchen gleichmäßig verteilen, dann Ribiselschaum darüber gehen und nochmals ca. 10 Minuten im Backofen bei gleicher Hitze überbacken.",
+          "stepTitle": "Schritt 6",
+          "stepDescription": "<p>Ribisel auf den auf dem mittlerweile fertiggebackenen Kuchen gleichm&auml;&szlig;ig verteilen, dann Ribiselschaum dar&uuml;ber gehen und nochmals ca. 10 Minuten im Backofen bei gleicher Hitze &uuml;berbacken.</p>",
+          "time": 10,
+          "ingredients": [],
+          "cookingUtensils": []
+        }
+      ],
+      "recipeYield": "1 ",
+      "cookTime": "PT30M",
+      "totalTime": "PT30M",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "792 g",
+        "fatContent": "47 g",
+        "proteinContent": "32 g",
+        "sugarContent": "56 g"
+      },
+      "isBasedOn": "https://www.ichkoche.at/ribiselkuchen-mit-schneehaube-rezept-9484/1",
+      "dateModified": "2025-10-11T13:48:16.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Kokos",
+      "recipeIngredient": [],
+      "recipeInstructions": [],
+      "recipeYield": "4 ",
+      "dateModified": "2026-12-02T17:50:16.000Z"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Kokosmakronen",
+      "recipeIngredient": [
+        "200g Kokosflocken",
+        "4Stk Eiklar",
+        "1Prise Salz",
+        "170g Staubzucker",
+        "1EL Zitronensaft",
+        "0.5TL Zitronenschale",
+        "40Stk Backoblaten"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Kokosflocken rösten",
+          "text": "Für die Kokosmakronen zuerst die Kokosflocken in einer beschichteten Pfanne ohne Öl oder Fett ganz kurz goldgelb anrösten - dabei ständig rühren.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "200g Kokosflocken"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Eischnee schlagen",
+          "text": "Danach das Eiklar in einer Schüssel mit einer Prise Salz zu einem sehr steifen Schnee schlagen. Dabei nach und nach den Staubzucker unterrieseln und den Zitronensaft dazugeben.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "4Stk Eiklar"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1Prise Salz"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "170g Staubzucker"
+            },
+            {
+              "@type": "HowToSupply",
+              "name": "1EL Zitronensaft"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Masse zubereiten",
+          "text": "Nun die abgeriebene Zitronenschale und die Kokosflocken vorsichtig in die Schneemasse unterheben.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "0.5TL Zitronenschale"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Formen",
+          "text": "Anschließend auf einem mit Backpapier ausgelegten Backblech die Backoblaten verteilen und darauf 1-2 Teelöffel (alternativ mit dem Eisportionierer) kleine Häufchen der Kokosmasse geben.",
+          "itemListElement": [
+            {
+              "@type": "HowToSupply",
+              "name": "40Stk Backoblaten"
+            }
+          ]
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Backen",
+          "text": "Die Kokosmakronen im vorgeheizten Backofen bei 150 Grad Umluft für rund 10-15 Minuten hellgelb backen und danach vollständig auf dem Blech auskühlen lassen.",
+          "stepTitle": "Backen",
+          "stepDescription": "Die Kokosmakronen im vorgeheizten Backofen bei 150 Grad Umluft für rund 10-15 Minuten hellgelb backen und danach vollständig auf dem Blech auskühlen lassen.",
+          "time": 0,
+          "ingredients": []
+        }
+      ],
+      "recipeCategory": [
+        "Kekse"
+      ],
+      "recipeYield": "40 Stücke",
+      "prepTime": "PT20M",
+      "cookTime": "PT20M",
+      "totalTime": "PT40M",
+      "dateModified": "2026-12-02T17:53:25.000Z"
+    }
+  ]
+}
