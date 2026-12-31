@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wurzelbrot – Rezept</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #2c3e50; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .recipe { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden; }
+        .recipe-image { width: 100%; max-height: 400px; object-fit: cover; }
+        .recipe-content { padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 10px; font-size: 28px; }
+        .description { color: #7f8c8d; font-size: 16px; margin-bottom: 20px; }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; padding: 15px; background: #ecf0f1; border-radius: 8px; }
+        .meta-item { font-size: 14px; }
+        .meta-item strong { color: #34495e; }
+        h2 { color: #34495e; font-size: 20px; margin: 25px 0 12px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .ingredients { list-style: none; }
+        .ingredients li { padding: 6px 0; padding-left: 20px; position: relative; }
+        .ingredients li::before { content: '•'; color: #3498db; position: absolute; left: 0; font-weight: bold; }
+        .steps { counter-reset: step; }
+        .step { margin-bottom: 15px; padding-left: 40px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; background: #3498db; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; }
+        .step-title { font-weight: bold; color: #2c3e50; margin-bottom: 4px; }
+        .nutrition { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+        .nutrition-item { background: #ecf0f1; padding: 10px; border-radius: 6px; text-align: center; }
+        .nutrition-item .value { font-size: 18px; font-weight: bold; color: #2c3e50; }
+        .nutrition-item .label { font-size: 12px; color: #7f8c8d; }
+        .notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+        .source { font-size: 13px; color: #95a5a6; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ecf0f1; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Alle Rezepte</a>
+        <article class="recipe">
+            <img src="../images/Wurzelbrot.jpg" alt="Wurzelbrot" class="recipe-image">
+            <div class="recipe-content">
+                <h1>Wurzelbrot</h1>
+                
+                <div class="meta"><span class="meta-item"><strong>Portionen:</strong> 4 Wurzelbrote</span><span class="meta-item"><strong>Kategorie:</strong> Brot und Gebäck</span><span class="meta-item"><strong>Gesamtzeit:</strong> PT13H</span></div>
+                        <h2>Zutaten</h2>
+        <ul class="ingredients">
+            <li>500g Wasser (22°C)</li>
+            <li>490g Weizenmehl 700</li>
+            <li>200g Roggenmehl 960</li>
+            <li>5g Backhefe</li>
+            <li>15g Salz</li>
+        </ul>
+                        <h2>Zubereitung</h2>
+        <div class="steps">
+            <div class="step"><div class="step-title">Teig</div><div>Für den Hauptteig, bis auf das Salz alle Zutaten in eine Misch- schüssel geben und 8 Minuten langsam mischen. Danach das Salz hinzufügen und den Teig etwas schneller 3 Minuten auskneten. Den fertigen Teig in eine geölte Teigwanne geben und zugedeckt bei Raumtemperatur 30 Minuten rasten lassen. Danach den Teig mit nassen Händen falten, wieder zudecken und im Kühlschrank bei 4-8° C 12-24 Stunden reifen.</div></div>
+            <div class="step"><div class="step-title">Aufarbeitung Wurzelbrot</div><div>Den Teig aus dem Kühlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfläche geben. Den Teig an der Oberseite leicht bemehlen, vorsichtig zu einem Rechteck ziehen und in 4 gleich große Stücke abstechen. Die Teiglinge zu Wurzelbroten verdrehen, auf ein mit Backpapier ausgelegtes Blech setzen und für 30 Minuten entspannen lassen.
+ 
+Tipp
+Die Brote können auch beliebig bestreut werden. Dazu die ver- drehten Wurzelbrote mit Wasser absteichen und in die Streumischung tauchen.</div></div>
+            <div class="step"><div class="step-title">Aufarbeitung Weizenlaibe</div><div>Den Teig aus dem Kühlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfläche geben. Den Teig in zwei gleich große Stücke teilen und zu Laiben falten. Die Laibe mit dem Schluss nach unten in bemehlte Gärkörbe geben und 45-90 Minuten zur Gare stellen.</div></div>
+            <div class="step"><div class="step-title">Backen Wurzelbrote</div><div>Das Backrohr auf 230° C vorheizen, das Blech einschieben und gut beschwaden. Die Wurzelbrote ca. 20-24 Minuten goldbraun ausbacken.</div></div>
+            <div class="step"><div class="step-title">Backen Weizenlaibe</div><div>Das Backrohr mitsamt Brotbacktopf auf 230° C aufheizen. Den ersten der Laibe in den heißen Topf geben und mit geschlosse nen Deckel 15 und mit geöffneten Deckel weitere 10-15 Minuten backen.
+Da der Teig aufgrund der Reifung im Kühlschrank recht langsam ist, können die Brote ohne weiters hintereinander gebacken werden.</div></div>
+        </div>
+                
+                
+                
+            </div>
+        </article>
+    </div>
+</body>
+</html>
