@@ -19,21 +19,46 @@
       "@type": "HowToStep",
       "name": "TEIGBEREITUNG",
       "text": "Weizenmehl mit Wasser, Zucker, Butterstücken, Salz, Hefe, Eigelb und Orangenabrieb miteinander vermischen. Dann in der Küchenma- schine 2 Minuten langsam und 8 Minuten schnell zu einem glatten, seidigen Teig kneten. Den Teig abgedeckt bei Raumtemperatur 1 Stunde ruhen lassen, danach in der Rührschüssel kurz zusammenschlagen (siehe S. 21), mit Folie abdecken und über Nacht (mindestens 12 Stunden) in den Kühlschrank stellen. Der Teig ist sehr weich, mehr Festigkeit zum späteren Flechten erhält er durch die Gare im Kühlschrank.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "TEIGBEREITUNG",
-          "ingredients": [
-            "1000g Weizenmehl (Type 700)",
-            "550g Wasser (28 °C)",
-            "150g feiner Kristallzucker",
-            "100g Butter, Raumtemperatur",
-            "10g Natursteinsalz",
-            "20g Hefe",
-            "2 Eigelb",
-            "abgeriebene Schale einer Bio-Orange",
-            "1 Ei zum Abstreichen",
-            "Roggenmehl zum Bestäuben"
-          ]
+          "@type": "HowToSupply",
+          "name": "1000g Weizenmehl (Type 700)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "550g Wasser (28 °C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g feiner Kristallzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Butter, Raumtemperatur"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Natursteinsalz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "20g Hefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "abgeriebene Schale einer Bio-Orange"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Ei zum Abstreichen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Roggenmehl zum Bestäuben"
         }
       ]
     },

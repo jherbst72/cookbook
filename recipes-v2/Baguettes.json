@@ -19,14 +19,18 @@
       "@type": "HowToStep",
       "name": "WEIZENSAUERTEIG",
       "text": "Für den einstufigen Weizensauerteig alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei (24-26°C) für 8-10 Stunden reifen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "WEIZENSAUERTEIG",
-          "ingredients": [
-            "40g Weizenmehl 700",
-            "30g Wasser (25-30°C)",
-            "5g Anstellgut"
-          ]
+          "@type": "HowToSupply",
+          "name": "40g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "30g Wasser (25-30°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "5g Anstellgut"
         }
       ]
     },
@@ -34,15 +38,22 @@
       "@type": "HowToStep",
       "name": "WEIZENVORTEIG - POOLISH",
       "text": "Für das Poolish Weizenmehl, Roggenmehl, Wasser und Hefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 8-10 Stunden reifen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "WEIZENVORTEIG - POOLISH",
-          "ingredients": [
-            "210g Weizenmehl 700",
-            "10g Roggenmehl 2500",
-            "230g Wasser (15-20°C)",
-            "1g Backhefe"
-          ]
+          "@type": "HowToSupply",
+          "name": "210g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Roggenmehl 2500"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "230g Wasser (15-20°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1g Backhefe"
         }
       ]
     },
@@ -50,17 +61,30 @@
       "@type": "HowToStep",
       "name": "HAUPTTEIG",
       "text": "Für den Hauptteig Sauerteig, Poolish, Weizenmehl, Backhefe und Wasser in die Knetschüssel geben und für 1-2 Minuten zu einem klumpenfreien Autolyseteig verkneten.Den Teig nun für 30-45 Minuten rasten lassen.\nNach der Autolyserast den Teig langsam 8 Minuten mischen.\nDanach das Salz hinzufügen und den Teig etwas schneller auskneten.\nDer voll ausgeknetete Teig sollte sich leicht vom Schüsselrand lösen, eine Teigtemperatur von 24-26°C haben und eine glatte leicht glänzende Oberfläche bekommen.\nDen fertigen Teig in eine geölte Teigwanne geben und für 45 Minuten bei Raumtemperatur rasten lassen. Nach 45 Minuten den Teig schonend falten, zudecken und im Kühlschrank bei 4-6°C für 8-24h reifen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "HAUPTTEIG",
-          "ingredients": [
-            "reifes Poolish",
-            "reifer Sauerteig",
-            "890g Weizenmehl 700",
-            "1g Backhefe",
-            "25g Salz",
-            "570g Wasser (30°C)"
-          ]
+          "@type": "HowToSupply",
+          "name": "reifes Poolish"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "reifer Sauerteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "890g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1g Backhefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "570g Wasser (30°C)"
         }
       ]
     },

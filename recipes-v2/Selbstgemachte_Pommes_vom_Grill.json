@@ -13,15 +13,22 @@
       "@type": "HowToStep",
       "name": "Vorbereitung",
       "text": "Die Kartoffeln schälen und mit einem scharfen Messer in Streifen schneiden. Anschließend noch einmal die Stärke von den Kartoffeln waschen",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Vorbereitung",
-          "ingredients": [
-            "500g Kartoffeln",
-            "3 EL Olivenöl",
-            "2 EL Paprikapulver",
-            "Etwas Salz"
-          ]
+          "@type": "HowToSupply",
+          "name": "500g Kartoffeln"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3 EL Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 EL Paprikapulver"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Etwas Salz"
         }
       ]
     },

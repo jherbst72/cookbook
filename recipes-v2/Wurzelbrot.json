@@ -14,16 +14,26 @@
       "@type": "HowToStep",
       "name": "Teig",
       "text": "Für den Hauptteig, bis auf das Salz alle Zutaten in eine Misch- schüssel geben und 8 Minuten langsam mischen. Danach das Salz hinzufügen und den Teig etwas schneller 3 Minuten auskneten. Den fertigen Teig in eine geölte Teigwanne geben und zugedeckt bei Raumtemperatur 30 Minuten rasten lassen. Danach den Teig mit nassen Händen falten, wieder zudecken und im Kühlschrank bei 4-8° C 12-24 Stunden reifen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Teig",
-          "ingredients": [
-            "500g Wasser (22°C)",
-            "490g Weizenmehl 700",
-            "200g Roggenmehl 960",
-            "5g Backhefe",
-            "15g Salz"
-          ]
+          "@type": "HowToSupply",
+          "name": "500g Wasser (22°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "490g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "200g Roggenmehl 960"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "5g Backhefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Salz"
         }
       ]
     },

@@ -16,12 +16,10 @@
       "@type": "HowToStep",
       "name": "Kokosflocken rösten",
       "text": "Für die Kokosmakronen zuerst die Kokosflocken in einer beschichteten Pfanne ohne Öl oder Fett ganz kurz goldgelb anrösten - dabei ständig rühren.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Kokosflocken rösten",
-          "ingredients": [
-            "200g Kokosflocken"
-          ]
+          "@type": "HowToSupply",
+          "name": "200g Kokosflocken"
         }
       ]
     },
@@ -29,15 +27,22 @@
       "@type": "HowToStep",
       "name": "Eischnee schlagen",
       "text": "Danach das Eiklar in einer Schüssel mit einer Prise Salz zu einem sehr steifen Schnee schlagen. Dabei nach und nach den Staubzucker unterrieseln und den Zitronensaft dazugeben.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Eischnee schlagen",
-          "ingredients": [
-            "4 Stk Eiklar",
-            "1 Prise Salz",
-            "170g Staubzucker",
-            "1 EL Zitronensaft"
-          ]
+          "@type": "HowToSupply",
+          "name": "4 Stk Eiklar"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Prise Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "170g Staubzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 EL Zitronensaft"
         }
       ]
     },
@@ -45,12 +50,10 @@
       "@type": "HowToStep",
       "name": "Masse zubereiten",
       "text": "Nun die abgeriebene Zitronenschale und die Kokosflocken vorsichtig in die Schneemasse unterheben.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Masse zubereiten",
-          "ingredients": [
-            "0.5 TL Zitronenschale"
-          ]
+          "@type": "HowToSupply",
+          "name": "0.5 TL Zitronenschale"
         }
       ]
     },
@@ -58,12 +61,10 @@
       "@type": "HowToStep",
       "name": "Formen",
       "text": "Anschließend auf einem mit Backpapier ausgelegten Backblech die Backoblaten verteilen und darauf 1-2 Teelöffel (alternativ mit dem Eisportionierer) kleine Häufchen der Kokosmasse geben.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Formen",
-          "ingredients": [
-            "40 Stk Backoblaten"
-          ]
+          "@type": "HowToSupply",
+          "name": "40 Stk Backoblaten"
         }
       ]
     },

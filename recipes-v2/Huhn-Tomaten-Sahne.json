@@ -18,15 +18,22 @@
       "@type": "HowToStep",
       "name": "Vorbereitung",
       "text": "Die Tomaten mit kochend heißem Wasser überbrühen, häuten und klein würfeln, dabei die Stielansätze entfernen. Rucola verlesen, von den dicken Stielen befreien, waschen, trockenschleudern und hacken. Das Hähnchenbrustfilet waschen, trockentupfen und in dünne Streifen schneiden. Den Knoblauch schälen und in feine Scheiben schneiden.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Vorbereitung",
-          "ingredients": [
-            "350g Tomaten",
-            "1großes Bund Rucola",
-            "350g Hähnchenbrustfilet",
-            "4 Knoblauchzehen"
-          ]
+          "@type": "HowToSupply",
+          "name": "350g Tomaten"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1großes Bund Rucola"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "350g Hähnchenbrustfilet"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "4 Knoblauchzehen"
         }
       ]
     },
@@ -34,16 +41,26 @@
       "@type": "HowToStep",
       "name": "Zubereitung",
       "text": "Öl in einem Topf erhitzen. Hähnchenfleisch darin bei starker Hitze anbraten, bis es nicht mehr rosa ist, herausnehmen. Rucola, Tomaten und Knoblauch ins Fett geben und erwärmen. Sahne und Tomatenmark unterrühren, das Fleisch wieder untermischen. Mit Salz und Chilipulver würzen. Mit frisch gekochten Nudeln mischen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Zubereitung",
-          "ingredients": [
-            "2 EL Olivenöl",
-            "100g Sahne",
-            "1 TL Tomatenmark",
-            "Salz",
-            "Chilipulver"
-          ]
+          "@type": "HowToSupply",
+          "name": "2 EL Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Sahne"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 TL Tomatenmark"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Chilipulver"
         }
       ]
     },

@@ -16,18 +16,34 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Butter in Topf schmelzen",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "",
-          "ingredients": [
-            "60g Butter",
-            "60g Mehl, glatt",
-            "0.75L Milch",
-            "6 EL Hartkäse, gerieben",
-            "Salz",
-            "Pfeffer, gemahlen",
-            "Muskatnuss, gerieben"
-          ]
+          "@type": "HowToSupply",
+          "name": "60g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "60g Mehl, glatt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.75L Milch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "6 EL Hartkäse, gerieben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Pfeffer, gemahlen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Muskatnuss, gerieben"
         }
       ]
     },

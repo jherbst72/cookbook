@@ -18,14 +18,18 @@
       "@type": "HowToStep",
       "name": "Vorteig",
       "text": "3-4h 27-28°C reifen lassen",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Vorteig",
-          "ingredients": [
-            "150g Einkorn",
-            "75g Roggensauerteig",
-            "150g Wasser"
-          ]
+          "@type": "HowToSupply",
+          "name": "150g Einkorn"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "75g Roggensauerteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Wasser"
         }
       ]
     },
@@ -33,15 +37,22 @@
       "@type": "HowToStep",
       "name": "Kochstück",
       "text": "Alle Zutaten aufkochen lassen bis es eingedickt ist.\nDanach bei 3-4h bei Zimmertemperatur quellen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Kochstück",
-          "ingredients": [
-            "420g Wasser",
-            "40g Leinsamen",
-            "25g Einkorn",
-            "10g Salz"
-          ]
+          "@type": "HowToSupply",
+          "name": "420g Wasser"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "40g Leinsamen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Einkorn"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Salz"
         }
       ]
     },
@@ -49,17 +60,30 @@
       "@type": "HowToStep",
       "name": "Hauptteig",
       "text": "Alle Zutaten bei kleinster Stufe kneten lassen.\nFalls zu trocken etwas Wasser hinzugeben.\nDanach 25min zugedeckt gehen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Hauptteig",
-          "ingredients": [
-            "Kochstück",
-            "Vorteig",
-            "525g Einkorn",
-            "25g Honig",
-            "10g Salz",
-            "3g Hefe"
-          ]
+          "@type": "HowToSupply",
+          "name": "Kochstück"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Vorteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "525g Einkorn"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Honig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3g Hefe"
         }
       ]
     },

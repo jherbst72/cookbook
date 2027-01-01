@@ -16,18 +16,34 @@
       "@type": "HowToStep",
       "name": "Hauptteig",
       "text": "Für den Hauptteig die Mehle mit dem Sauerteig und allen anderen Zutaten vermengen. Auf langsamster Stufe der Küchenmaschine rund 10 Minuten kneten, bis ein homogener Teig entsteht. Danach mit einem feachten Tuch abgedeckt 30 bis 35 Minuten ruhen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Hauptteig",
-          "ingredients": [
-            "250g Sauerteig",
-            "250g Roggenmehl (Type 960), gesiebt",
-            "250g Weizenmehl (Type 1600)",
-            "15g Brotgewürz",
-            "18g Salz",
-            "15g Hefe",
-            "370g Wasser oder Weißwein (Raumtemperatur)"
-          ]
+          "@type": "HowToSupply",
+          "name": "250g Sauerteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Roggenmehl (Type 960), gesiebt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Weizenmehl (Type 1600)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Brotgewürz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "18g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Hefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "370g Wasser oder Weißwein (Raumtemperatur)"
         }
       ]
     },

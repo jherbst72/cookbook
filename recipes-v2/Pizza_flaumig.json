@@ -13,15 +13,22 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Hefe in Wasser auflösen, dann die Hälfte vom Mehl dazugeben und alles verrühren. \nDann Salz dazugeben, ebenfalls kurz verrühren lassen. \nErst dann restliches Mehl dazugeben und 15 Minuten in einer Knetmaschine kneten lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "",
-          "ingredients": [
-            "1000g Weizenmehl Type 00",
-            "25g Salz",
-            "1.5g Germ",
-            "620ml Wasser"
-          ]
+          "@type": "HowToSupply",
+          "name": "1000g Weizenmehl Type 00"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1.5g Germ"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "620ml Wasser"
         }
       ]
     },

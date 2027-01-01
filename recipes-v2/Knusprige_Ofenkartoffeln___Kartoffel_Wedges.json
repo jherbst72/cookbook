@@ -13,15 +13,22 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Den Ofen auf 200 Grad Umluft vorheizen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Schritt 1",
-          "ingredients": [
-            "800g festkochende Kartoffeln",
-            "4 EL Olivenöl",
-            "2 TL mildes Paprikapulver",
-            "1 TL Salz"
-          ]
+          "@type": "HowToSupply",
+          "name": "800g festkochende Kartoffeln"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "4 EL Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 TL mildes Paprikapulver"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 TL Salz"
         }
       ]
     },

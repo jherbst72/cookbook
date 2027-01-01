@@ -16,14 +16,18 @@
       "@type": "HowToStep",
       "name": "WEIZENVORTEIG - POOLISH",
       "text": "Für das Weizenpoolish alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Zimmertemperatur 10-20 Stunden reifen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "WEIZENVORTEIG - POOLISH",
-          "ingredients": [
-            "100g Weizenmehl 700",
-            "100g Wasser (18-20°C)",
-            "1g Backhefe"
-          ]
+          "@type": "HowToSupply",
+          "name": "100g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Wasser (18-20°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1g Backhefe"
         }
       ]
     },
@@ -31,19 +35,38 @@
       "@type": "HowToStep",
       "name": "HAUPTTEIG",
       "text": "Für den Hauptteig das Wasser und Vollmilch in eine Schüssel geben, Weizenpoolish, Weizenmehl, Gerstenmalz und Hefe zufügen.\n6 Minuten langsam mischen, dann Salz und Butter hinzugeben und 3-4 Minuten schnell auskneten.\nDer Teig sollte sich vom Schüsselrand lösen. Beim Mischen mit der Küchenmaschine darauf auchten, den Teig nicht zu überkneten. Die ideale Teigtemperatur nach dem Kneten beträgt 26°C.\nDen Teig dann für 45 Minuten bei Raumtemperatur mit einem Tuch abgedeckt ruhen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "HAUPTTEIG",
-          "ingredients": [
-            "Poolish",
-            "140ml Wasser (16-18°C)",
-            "60ml Vollmilch",
-            "430g Weizenmehl 700",
-            "8g aktives Gerstenmalz",
-            "14g Backhefe",
-            "10g Butter",
-            "10g Salz"
-          ]
+          "@type": "HowToSupply",
+          "name": "Poolish"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "140ml Wasser (16-18°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "60ml Vollmilch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "430g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "8g aktives Gerstenmalz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "14g Backhefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Salz"
         }
       ]
     },

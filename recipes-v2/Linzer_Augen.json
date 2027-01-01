@@ -18,20 +18,42 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Für den Mürbteig Mehl und Staubzucker versieben und mit den anderen Zutaten schnell zu einem geschmeidigen Teig verkneten. In Frischhaltefolie einschlagen und für ca. 1 Stunde im Kühlschrank ruhen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Schritt 1",
-          "ingredients": [
-            "300g Mehl",
-            "100g Staubzucker",
-            "1 Eigelb",
-            "200g Butter (zimmerwarm, in Stücke geschnitten)",
-            "1 Pkg Vanillezucker",
-            "Salz",
-            "Zitronenschale (gerieben)",
-            "Ribiselmarmelade (zum Füllen)",
-            "Staubzucker (zum Bestreuen)"
-          ]
+          "@type": "HowToSupply",
+          "name": "300g Mehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Staubzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "200g Butter (zimmerwarm, in Stücke geschnitten)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Pkg Vanillezucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Zitronenschale (gerieben)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Ribiselmarmelade (zum Füllen)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Staubzucker (zum Bestreuen)"
         }
       ]
     },

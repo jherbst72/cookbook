@@ -17,14 +17,18 @@
       "@type": "HowToStep",
       "name": "Vorteig",
       "text": "Für das Weizenvorteig Mehl, Wasser und Backhefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 12h stehen lassen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Vorteig",
-          "ingredients": [
-            "300g Weizenmehl",
-            "1g Hefe",
-            "190g Wasser (24-28°C)"
-          ]
+          "@type": "HowToSupply",
+          "name": "300g Weizenmehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1g Hefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "190g Wasser (24-28°C)"
         }
       ]
     },
@@ -32,17 +36,30 @@
       "@type": "HowToStep",
       "name": "Hauptteig",
       "text": "Für den Hauptteig das Wasser in eine Schüssel geben, Weizenvorteig, Weizenmehl, Salz , Gerstenmalz und Hefe zufügen.\n6 Minuten langsam mischen und 3-4 Minuten schnell auskneten.\nDer Teig sollte sich vom Schüsselrand lösen und eine glatte Oberfläche bekommen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten.\nDie ideale Teigtemeratur nach dem Kneten beträgt 26-28°C.\nDen Teig dann für 50 Minuten bei Raumtemperatur gut zugedeckt ruhen lassen. Während dieser Teigruhe den Teig einmal zusammenstoßen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Hauptteig",
-          "ingredients": [
-            "Vorteig",
-            "700g Weizenmehl",
-            "400ml Wasser (18°C)",
-            "20g Salz",
-            "15g Backhefe",
-            "8g Gerstenmalz"
-          ]
+          "@type": "HowToSupply",
+          "name": "Vorteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "700g Weizenmehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "400ml Wasser (18°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "20g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Backhefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "8g Gerstenmalz"
         }
       ]
     },

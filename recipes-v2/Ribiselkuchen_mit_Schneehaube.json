@@ -8,19 +8,38 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Für den Teig Eidotter mit Zucker, Vanillezucker und Wasser schaumig schlagen. Die geschmolzene Butter einrühren und das Mehl mit dem Backpulver versieben. Nun Milch und Mehl-Backpulver-Mischung abwechselnd nach und nach unter die cremig geschlagenen Eidotter rühren.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "",
-          "ingredients": [
-            "3 Eigelb",
-            "150g Kristallzucker",
-            "1 Pkg Vanillezucker",
-            "50g Butter",
-            "3 EL Wasser",
-            "250g Mehl",
-            "16g Backpulver",
-            "90ml Milch"
-          ]
+          "@type": "HowToSupply",
+          "name": "3 Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Kristallzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Pkg Vanillezucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3 EL Wasser"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Mehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "16g Backpulver"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "90ml Milch"
         }
       ]
     },
@@ -48,14 +67,18 @@
       "@type": "HowToStep",
       "name": "Schritt 4",
       "text": "Einstweilen das Eiweiß steif schlagen. Kurz bevor das Eiweiß fertig geschlagen ist, den Kristallzucker einrieseln lassen und fertig schlagen.",
-      "ingredientGroup": [
+      "itemListElement": [
         {
-          "name": "Schritt 4",
-          "ingredients": [
-            "3 Eiweiß",
-            "5g Zucker",
-            "200g Ribisel"
-          ]
+          "@type": "HowToSupply",
+          "name": "3 Eiweiß"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "5g Zucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "200g Ribisel"
         }
       ]
     },
