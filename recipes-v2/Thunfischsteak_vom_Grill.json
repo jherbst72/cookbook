@@ -16,34 +16,18 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Zunächst tupft man den Thunfisch mit Küchenrolle gut ab. Sofern du den Fisch am Stück gekauft hast, schneidest du nun 4 schöne Steaks &agrave; 200 g in etwa 2-3 cm Dicke daraus. Dann kannst du den Grill schon mal auf 280-300 Grad direkte Hitze vorheizen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "800g Thunfisch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "grober schwarzer Pfeffer"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "grobes Meersalz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Knoblauchzehen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Limette"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Olivenöl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Bund Frühlingszwiebeln"
+          "name": "Schritt 1",
+          "ingredients": [
+            "800g Thunfisch",
+            "grober schwarzer Pfeffer",
+            "grobes Meersalz",
+            "2 Knoblauchzehen",
+            "1 Limette",
+            "Olivenöl",
+            "1 Bund Frühlingszwiebeln"
+          ]
         }
       ]
     },

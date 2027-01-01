@@ -26,74 +26,28 @@
       "@type": "HowToStep",
       "name": "",
       "text": "1. Olivenöl erhitzen, Zwiebeln beigeben, hell rösten, Knoblauch, Karotten und Selleriewürfel kurz mitrösten.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Käsesauce (siehe unten)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "60g Zwiebeln"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "60g Karotten"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "60g Knollensellerie"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "400g Faschiertes"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "400g Tomaten, aus der Dose, mit Saft"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Butter zum Ausstreichen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 EL Olivenöl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Knoblauchzehen, gepresst"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Salz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Pfeffer, gemahlen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Lorbeerblatt"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Oregano"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "0.1L Rindsuppe oder Wasser"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "6 EL Parmesan, gerieben, zum Bestreuen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 EL Tomatenmark"
+          "name": "",
+          "ingredients": [
+            "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware",
+            "Käsesauce (siehe unten)",
+            "60g Zwiebeln",
+            "60g Karotten",
+            "60g Knollensellerie",
+            "400g Faschiertes",
+            "400g Tomaten, aus der Dose, mit Saft",
+            "Butter zum Ausstreichen",
+            "2 EL Olivenöl",
+            "2 Knoblauchzehen, gepresst",
+            "Salz",
+            "Pfeffer, gemahlen",
+            "1 Lorbeerblatt",
+            "Oregano",
+            "0.1L Rindsuppe oder Wasser",
+            "6 EL Parmesan, gerieben, zum Bestreuen",
+            "1 EL Tomatenmark"
+          ]
         }
       ]
     },

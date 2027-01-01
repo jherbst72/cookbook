@@ -17,38 +17,19 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Die Zitrone sehr gründlich waschen und mit einer Zester Reibe die gelbe Schale von der Zitrone vorsichtig abreiben. Darauf achten, dass die darunterliegende weiße Haut nicht mit abgerieben wird, da diese Bitterstoffe enthält. Die Zitronenzesten in eine kleine Schüssel geben und Beiseite stellen. Die Zitrone halbieren und den Saft auspressen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "500g Linguine"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "400ml frische Sahne"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Zitrone (unbehandelt)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Zwiebel"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Olivenöl nativ extra"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Petersilie (nach Geschmack)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Salz (nach Geschmack)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Pfeffer (nach Geschmack)"
+          "name": "Schritt 1",
+          "ingredients": [
+            "500g Linguine",
+            "400ml frische Sahne",
+            "1 Zitrone (unbehandelt)",
+            "1 Zwiebel",
+            "Olivenöl nativ extra",
+            "Petersilie (nach Geschmack)",
+            "Salz (nach Geschmack)",
+            "Pfeffer (nach Geschmack)"
+          ]
         }
       ]
     },

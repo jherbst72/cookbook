@@ -19,46 +19,21 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Für den Erdbeerkuchen mit Vanillecreme erst den Biskuitteig zubereiten.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "5 Stk Eier"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "150g Zucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "150g Mehl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Vanillezucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Msp Backpulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "500g Erdbeeren"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "100g Butter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "70g Staubzucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Tortengelee (rot)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Vanillepuddingpulver"
+          "name": "Schritt 1",
+          "ingredients": [
+            "5 Stk Eier",
+            "150g Zucker",
+            "150g Mehl",
+            "1 Vanillezucker",
+            "1 Msp Backpulver",
+            "500g Erdbeeren",
+            "100g Butter",
+            "70g Staubzucker",
+            "Tortengelee (rot)",
+            "1 Vanillepuddingpulver"
+          ]
         }
       ]
     },

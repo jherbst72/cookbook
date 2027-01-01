@@ -18,42 +18,20 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Butter, Zucker, Vanillezucker und Rum schaumig schlagen.\nNach und nach Eidotter hinzugeben.\nMehl, Backpulver abwechselnd mit Milch unterrühren.\nEiweiß schaumig schlagen und unterheben.\nMasse teilen, in eine kommt Kakao dazu.\nForm einfetten, zuerst helle und dann dunkle Masse einfüllen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "250g Butter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "250g Zucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Pgk Vannillezucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "350g Mehl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 pgk Backpulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "4 Eier"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 EL Rum"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "250ml Milch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "3 EL Kakaopulver"
+          "name": "Schritt 1",
+          "ingredients": [
+            "250g Butter",
+            "250g Zucker",
+            "1 Pgk Vannillezucker",
+            "350g Mehl",
+            "1 pgk Backpulver",
+            "4 Eier",
+            "1 EL Rum",
+            "250ml Milch",
+            "3 EL Kakaopulver"
+          ]
         }
       ]
     },

@@ -15,30 +15,17 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Eiklar mit Salz anschlagen, Staubzucker nach und nach einrieseln lassen. Weiter schlagen bis eine dickcremige Masse entsteht. 1/4 der Masse abnehmen und kühl stellen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "3 Eiklar"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Prise Salz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "250g Staubzucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "400g Mandeln (gerieben)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 TL Zimt (gemahlen)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Staubzucker (zum Ausrollen)"
+          "name": "",
+          "ingredients": [
+            "3 Eiklar",
+            "1 Prise Salz",
+            "250g Staubzucker",
+            "400g Mandeln (gerieben)",
+            "2 TL Zimt (gemahlen)",
+            "Staubzucker (zum Ausrollen)"
+          ]
         }
       ]
     },

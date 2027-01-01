@@ -18,42 +18,20 @@
       "@type": "HowToStep",
       "name": "TEIG",
       "text": "Für den Teig das Wasser und Rohmilch in eine Schüssel geben, Weizenmehl, Salz, Zucker, Dotter, Vanillezucker und Butter zufü gen, 10 Minuten langsam mischen und weitere 3 Minuten etwas schneller auskneten. Der Teig sollte sich vom Schüsselrand lösen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten. Die ideale Teigtemperatur nach dem Kneten beträgt 28° C. Den Teig dann für 45 Minuten bei Raumtemperatur mit einem Tuch abgedeckt ruhen lassen. Während der Teigruhe darauf achten, dass der Teig nicht zu sehr auskühlt.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "600g Weizenmehl 700"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "160ml Rohmilch (24-26°C)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "160ml Wasser"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "50g Butter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "50g Zucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "20g Dotter (1 Stk.)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "15g Backhefe"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "12g Salz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "6g Vanillezucker"
+          "name": "TEIG",
+          "ingredients": [
+            "600g Weizenmehl 700",
+            "160ml Rohmilch (24-26°C)",
+            "160ml Wasser",
+            "50g Butter",
+            "50g Zucker",
+            "20g Dotter (1 Stk.)",
+            "15g Backhefe",
+            "12g Salz",
+            "6g Vanillezucker"
+          ]
         }
       ]
     },

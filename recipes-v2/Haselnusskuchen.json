@@ -17,38 +17,19 @@
       "@type": "HowToStep",
       "name": "Teig vorbereiten",
       "text": "Butter und Zucker cremig rühren.\nEier einzeln hinzufügen.\nMehl, Backpulver, Nüsse und Zimt mischen und abwechselnd mit der Milch unterrühren.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "200g Butter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "200g Zucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "4 Eier"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "200g Mehl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Päckchen Backpulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "200g Haselnüsse"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 TL Zimt"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "100ml Milch"
+          "name": "Teig vorbereiten",
+          "ingredients": [
+            "200g Butter",
+            "200g Zucker",
+            "4 Eier",
+            "200g Mehl",
+            "1 Päckchen Backpulver",
+            "200g Haselnüsse",
+            "1 TL Zimt",
+            "100ml Milch"
+          ]
         }
       ]
     },

@@ -18,42 +18,20 @@
       "@type": "HowToStep",
       "name": "",
       "text": "1. Schnitzel in Streifen schneiden. Die Zwiebel und den Knoblauch klein schneiden und in einer größeren Pfanne andünsten bis die Zwiebel glasig werden.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "3 EL Currypulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "3 Stk Knoblauchzehen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "400ml Kokosmilch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Prise Paprikapulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "500g Hühnerschnitzel"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Prise Salz und Pfeffer"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 TL TK -Kräutermischung"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Schuss Zitronenöl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Stk Zwiebel"
+          "name": "",
+          "ingredients": [
+            "3 EL Currypulver",
+            "3 Stk Knoblauchzehen",
+            "400ml Kokosmilch",
+            "1 Prise Paprikapulver",
+            "500g Hühnerschnitzel",
+            "1 Prise Salz und Pfeffer",
+            "2 TL TK -Kräutermischung",
+            "1 Schuss Zitronenöl",
+            "1 Stk Zwiebel"
+          ]
         }
       ]
     },

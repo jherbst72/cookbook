@@ -15,22 +15,15 @@
       "@type": "HowToStep",
       "name": "Schritt 1",
       "text": "Alle Zutaten mischen und rasch zu einem geschmeidigen Teig kneten. Den Teig in Klarsichtfolie einschlagen und zwei Stunden rasten lassen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "280g Mehl (glatt)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "200g Butter (zimmerwarm)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "100g Walnüsse (geriebene)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "80g Staubzucker"
+          "name": "Schritt 1",
+          "ingredients": [
+            "280g Mehl (glatt)",
+            "200g Butter (zimmerwarm)",
+            "100g Walnüsse (geriebene)",
+            "80g Staubzucker"
+          ]
         }
       ]
     },
@@ -68,14 +61,13 @@
       "@type": "HowToStep",
       "name": "Schritt 5",
       "text": "Vanillezucker und Staubzucker vermischen und auf die noch heißen Vanillekipferln streuen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "Staubzucker (zum Bestreuen)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Vanillezucker (zum Bestreuen)"
+          "name": "Schritt 5",
+          "ingredients": [
+            "Staubzucker (zum Bestreuen)",
+            "Vanillezucker (zum Bestreuen)"
+          ]
         }
       ]
     }

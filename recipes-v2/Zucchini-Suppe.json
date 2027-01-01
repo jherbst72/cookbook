@@ -22,58 +22,24 @@
       "@type": "HowToStep",
       "name": "Vorbereitung",
       "text": "Zwiebel würfeln, Knoblauch fein schneiden.\nKarotten und Erdäpfel schälen und klein schneiden.\nZucchini halbieren und in Scheiben schneiden, Chili feinhacken.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "Butter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Öl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Zucchini"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Zwiebel"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "3 Knoblauchzehen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Erdäpfel"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Karotten"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1L Gemüsebrühe"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Chilischote"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "200ml Schlagsahne"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Salz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Pfeffer schwarz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Petersilie"
+          "name": "Vorbereitung",
+          "ingredients": [
+            "Butter",
+            "Öl",
+            "2 Zucchini",
+            "1 Zwiebel",
+            "3 Knoblauchzehen",
+            "2 Erdäpfel",
+            "2 Karotten",
+            "1L Gemüsebrühe",
+            "1 Chilischote",
+            "200ml Schlagsahne",
+            "Salz",
+            "Pfeffer schwarz",
+            "Petersilie"
+          ]
         }
       ]
     },

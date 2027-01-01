@@ -29,86 +29,31 @@
       "@type": "HowToStep",
       "name": "Vorbereitung",
       "text": "Rindschnitzel zwischen Frischhaltefolie plattieren.\nKarotten, Gelbe Rüben, Speck und Essiggurken in ca. 4 mm dicke Streifen schneiden.\nZwiebeln schälen, in grobe Würfel schneiden.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "100g Zwiebeln"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Salz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Pfeffer, schwarz, gemahlen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Estragonsenf zum Bestreichen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "4 EL Öl zum Anbraten"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Mehl zum Bestauben"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 EL Tomatenmark"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "0.75L Wasser oder Rindsuppe"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "10 Pfefferkörner"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Lorbeerblatt"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "FÜR DIE FÜLLE"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "50g Karotten, geschält"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "50g Gelbe Rüben, geschält"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "80g Selchspeck"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "50g Essiggurken"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "FÜR DIE SAUCE"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "0.2L Sauerrahm"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 EL Estragonsenf"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "20g Mehl, glatt"
+          "name": "Vorbereitung",
+          "ingredients": [
+            "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)",
+            "100g Zwiebeln",
+            "Salz",
+            "Pfeffer, schwarz, gemahlen",
+            "Estragonsenf zum Bestreichen",
+            "4 EL Öl zum Anbraten",
+            "Mehl zum Bestauben",
+            "1 EL Tomatenmark",
+            "0.75L Wasser oder Rindsuppe",
+            "10 Pfefferkörner",
+            "1 Lorbeerblatt",
+            "FÜR DIE FÜLLE",
+            "50g Karotten, geschält",
+            "50g Gelbe Rüben, geschält",
+            "80g Selchspeck",
+            "50g Essiggurken",
+            "FÜR DIE SAUCE",
+            "0.2L Sauerrahm",
+            "1 EL Estragonsenf",
+            "20g Mehl, glatt"
+          ]
         }
       ]
     },

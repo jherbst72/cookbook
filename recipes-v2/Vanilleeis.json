@@ -14,26 +14,16 @@
       "@type": "HowToStep",
       "name": "",
       "text": "In einem Topf die Sahne mit der Milch, den Vanillekörnchen mitsamt der ausgekratzten Vanilleschote langsam erwärmen, 10 min ziehen lassen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "300ml Schlagobers"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "75ml Milch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "3 St. Eigelb"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "90g Staubzucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 St Vanillestange"
+          "name": "",
+          "ingredients": [
+            "300ml Schlagobers",
+            "75ml Milch",
+            "3 St. Eigelb",
+            "90g Staubzucker",
+            "1 St Vanillestange"
+          ]
         }
       ]
     },

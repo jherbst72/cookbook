@@ -12,30 +12,17 @@
       "@type": "HowToStep",
       "name": "Starter",
       "text": "Das Pulver mit 20 g Wasser und 40 g Mehl verkneten und möglichst warm (um die 28-30 Grad, z.B. im eingeschalteten Backofen ohne Temperatur oder in einer Gärbox) stellen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "10g EVA Pulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "80g Weizenmehl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "40g Wasser"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "10g EVA Pulver"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "40g Weizenmehl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "20g Wasser"
+          "name": "Starter",
+          "ingredients": [
+            "10g EVA Pulver",
+            "80g Weizenmehl",
+            "40g Wasser",
+            "10g EVA Pulver",
+            "40g Weizenmehl",
+            "20g Wasser"
+          ]
         }
       ]
     },
@@ -43,14 +30,13 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Nach 12 Stunden nochmal mit dem restlichen Wasser und Weizenmehl verkneten und weitere 12 Stunden möglichst warm gehen lassen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "40g Weizenmehl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "20g Wasser"
+          "name": "",
+          "ingredients": [
+            "40g Weizenmehl",
+            "20g Wasser"
+          ]
         }
       ]
     }

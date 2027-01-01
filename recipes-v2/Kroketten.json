@@ -18,42 +18,20 @@
       "@type": "HowToStep",
       "name": "Vorbereitung",
       "text": "Heiße, passierte Kartoffeln am Herd mit Dotter, Butter und Gewürzen vermischen bis die Masse bindet.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "500g mehlige Kartoffeln, gekocht, passiert"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "3 Dotter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "20g Butter"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Salz"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Muskatnuss, gerieben"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Fett zum Frittieren"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Mehl, glatt"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Ei, verschlagen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Semmelbrösel"
+          "name": "Vorbereitung",
+          "ingredients": [
+            "500g mehlige Kartoffeln, gekocht, passiert",
+            "3 Dotter",
+            "20g Butter",
+            "Salz",
+            "Muskatnuss, gerieben",
+            "Fett zum Frittieren",
+            "Mehl, glatt",
+            "Ei, verschlagen",
+            "Semmelbrösel"
+          ]
         }
       ]
     },

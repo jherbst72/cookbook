@@ -13,14 +13,13 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Zitronen dünn schälen und mindestens 14 Tage in Alkohol einlegen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "10 Zitronen"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1L Alkohol"
+          "name": "",
+          "ingredients": [
+            "10 Zitronen",
+            "1L Alkohol"
+          ]
         }
       ]
     },
@@ -28,14 +27,13 @@
       "@type": "HowToStep",
       "name": "",
       "text": "Wasser mit Zucker aufkochen, erkalten lassen und mit dem Saft einer Zitrone und dem Alkohol vermengen.\nDanach Schalen entfernen",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "700g Zucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1L Wasser"
+          "name": "",
+          "ingredients": [
+            "700g Zucker",
+            "1L Wasser"
+          ]
         }
       ]
     },

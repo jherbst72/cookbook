@@ -22,58 +22,24 @@
       "@type": "HowToStep",
       "name": "Vorbereitung",
       "text": "Den Ofen auf 200°C (Umluft 180°C) vorheizen.\nDie Zwiebel und den Knoblauch sehr fein schneiden. Die Chilischote entkernen und ebenso fein hacken. Die Kirschtomaten waschen und halbieren. Den Parmesan reiben und den Mozzarella grob würfeln. Die Basilikumblätter abzupfen, waschen und trocken tupfen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "400g Rigatoni oder Penne"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Zwiebel(n)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Zehe/n Knoblauch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Chilischote(n), frisch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "500g Tomate(n), passierte"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Becher Sahne"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "50g Parmesan, frisch gerieben"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "125g Mozzarella"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "400g Cherrytomate(n)"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Bund Basilikum, frisch"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Olivenöl"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "n. B. Salz und Pfeffer, schwarzer"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "Zucker"
+          "name": "Vorbereitung",
+          "ingredients": [
+            "400g Rigatoni oder Penne",
+            "1 Zwiebel(n)",
+            "2 Zehe/n Knoblauch",
+            "1 Chilischote(n), frisch",
+            "500g Tomate(n), passierte",
+            "1 Becher Sahne",
+            "50g Parmesan, frisch gerieben",
+            "125g Mozzarella",
+            "400g Cherrytomate(n)",
+            "1 Bund Basilikum, frisch",
+            "Olivenöl",
+            "n. B. Salz und Pfeffer, schwarzer",
+            "Zucker"
+          ]
         }
       ]
     },

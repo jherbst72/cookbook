@@ -19,46 +19,21 @@
       "@type": "HowToStep",
       "name": "Boden vorbereiten",
       "text": "Butterkekse fein zerkleinern und mit den Butter in einem Topf vermischen und durchkneten, danach mit dieser Mischung die Backform auskleiden.\nIn den Kühlschrank stellen.",
-      "itemListElement": [
+      "ingredientGroup": [
         {
-          "@type": "HowToSupply",
-          "name": "300g Butterkekse"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "150g Butter, flüssig"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "250g Philadelphia"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "250g Topfen, cremig"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "100g Kristallzucker"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Ei"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "150g Joghurt"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "150g Schlagobers"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "2 Löffel Zitronensaft"
-        },
-        {
-          "@type": "HowToSupply",
-          "name": "1 Packung Vanillezucker"
+          "name": "Boden vorbereiten",
+          "ingredients": [
+            "300g Butterkekse",
+            "150g Butter, flüssig",
+            "250g Philadelphia",
+            "250g Topfen, cremig",
+            "100g Kristallzucker",
+            "1 Ei",
+            "150g Joghurt",
+            "150g Schlagobers",
+            "2 Löffel Zitronensaft",
+            "1 Packung Vanillezucker"
+          ]
         }
       ]
     },
