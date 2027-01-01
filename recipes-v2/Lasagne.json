@@ -1,0 +1,188 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lasagne",
+  "recipeIngredient": [
+    "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware",
+    "Käsesauce (siehe unten)",
+    "60g Zwiebeln",
+    "60g Karotten",
+    "60g Knollensellerie",
+    "400g Faschiertes",
+    "400g Tomaten, aus der Dose, mit Saft",
+    "Butter zum Ausstreichen",
+    "2EL Olivenöl",
+    "2 Knoblauchzehen, gepresst",
+    "Salz",
+    "Pfeffer, gemahlen",
+    "1 Lorbeerblatt",
+    "Oregano",
+    "0.1L Rindsuppe oder Wasser",
+    "6EL Parmesan, gerieben, zum Bestreuen",
+    "1EL Tomatenmark"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "1. Olivenöl erhitzen, Zwiebeln beigeben, hell rösten, Knoblauch, Karotten und Selleriewürfel kurz mitrösten.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Käsesauce (siehe unten)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "60g Zwiebeln"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "60g Karotten"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "60g Knollensellerie"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "400g Faschiertes"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "400g Tomaten, aus der Dose, mit Saft"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Butter zum Ausstreichen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2EL Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 Knoblauchzehen, gepresst"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Pfeffer, gemahlen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Lorbeerblatt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Oregano"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.1L Rindsuppe oder Wasser"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "6EL Parmesan, gerieben, zum Bestreuen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1EL Tomatenmark"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "2. Faschiertes beigeben, mit Salz, Pfeffer und Oregano würzen, kurz rösten.",
+      "stepTitle": "",
+      "stepDescription": "<p>2. Faschiertes beigeben, mit Salz, Pfeffer und Oregano würzen, kurz rösten.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "3. Tomatenmark einrühren, Tomaten hinzufügen, mit Tomatensaft und Suppe (Wasser) aufgießen.",
+      "stepTitle": "",
+      "stepDescription": "<p>3. Tomatenmark einrühren, Tomaten hinzufügen, mit Tomatensaft und Suppe (Wasser) aufgießen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "4. Zugedeckt ca. ½ Stunde dünsten, nach Bedarf Tomatensaft und Suppe (Wasser) zugießen.",
+      "stepTitle": "",
+      "stepDescription": "<p>4. Zugedeckt ca. ½ Stunde dünsten, nach Bedarf Tomatensaft und Suppe (Wasser) zugießen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "5. Formboden mit wenig Kasesauce bestreichen, mit Teigblättern auslegen.",
+      "stepTitle": "",
+      "stepDescription": "<p>5. Formboden mit wenig Kasesauce bestreichen, mit Teigblättern auslegen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "6. Abwechselnd Käse- und Fleischsauce einstreichen, mit Nudel- blättern bedecken.",
+      "stepTitle": "",
+      "stepDescription": "<p>6. Abwechselnd Käse- und Fleischsauce einstreichen, mit Nudel- blättern bedecken.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "7. Vorgang wiederholen, bis alle Zutaten verbraucht sind. Die obers Schicht sind Nudelblätter.",
+      "stepTitle": "",
+      "stepDescription": "<p>7. Vorgang wiederholen, bis alle Zutaten verbraucht sind. Die obers Schicht sind Nudelblätter.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "8. Mit Käsesauce bestreichen, mit geriebenem Parmesan bestreuen und mit Butterflocken belegen. Im vorgeheizten Rohr backen.",
+      "stepTitle": "",
+      "stepDescription": "<p>8. Mit Käsesauce bestreichen, mit geriebenem Parmesan bestreuen und mit Butterflocken belegen. Im vorgeheizten Rohr backen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Backen:",
+      "stepTitle": "",
+      "stepDescription": "<p>Backen:</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "2. Schiene von unten, 200°C Umluft Backdauer: ca. 25 Minuten",
+      "stepTitle": "",
+      "stepDescription": "<p>2. Schiene von unten, 200°C Umluft Backdauer: ca. 25 Minuten</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "keywords": "Pasta, Lasagne, Italienisch",
+  "recipeYield": "6 ",
+  "dateModified": "2025-10-04T17:04:50.000Z"
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Marmorgugelgupf",
+  "recipeIngredient": [
+    "250g Butter",
+    "250g Zucker",
+    "1 Pgk Vannillezucker",
+    "350g Mehl",
+    "1 pgk Backpulver",
+    "4 Eier",
+    "1EL Rum",
+    "250ml Milch",
+    "3EL Kakaopulver"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Butter, Zucker, Vanillezucker und Rum schaumig schlagen.\nNach und nach Eidotter hinzugeben.\nMehl, Backpulver abwechselnd mit Milch unterrühren.\nEiweiß schaumig schlagen und unterheben.\nMasse teilen, in eine kommt Kakao dazu.\nForm einfetten, zuerst helle und dann dunkle Masse einfüllen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "250g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Zucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Pgk Vannillezucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "350g Mehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 pgk Backpulver"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "4 Eier"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1EL Rum"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250ml Milch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3EL Kakaopulver"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Bei 160°C Umluft 50-60min backen.",
+      "stepTitle": "Schritt 2",
+      "stepDescription": "<p>Bei 160&deg;C Umluft 50-60min backen.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeYield": "1 Kuchen",
+  "dateModified": "2025-07-08T17:09:44.000Z"
+}

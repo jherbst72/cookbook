@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Limoncello",
+  "recipeIngredient": [
+    "10 Zitronen",
+    "1L Alkohol",
+    "700g Zucker",
+    "1L Wasser"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Zitronen dünn schälen und mindestens 14 Tage in Alkohol einlegen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "10 Zitronen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1L Alkohol"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Wasser mit Zucker aufkochen, erkalten lassen und mit dem Saft einer Zitrone und dem Alkohol vermengen.\nDanach Schalen entfernen",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "700g Zucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1L Wasser"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "In Flasche füllen, mindestens 1 Monat reifen lassen",
+      "stepTitle": "",
+      "stepDescription": "<p>In Flasche f&uuml;llen, mindestens 1 Monat reifen lassen</p>",
+      "time": 0,
+      "ingredients": [],
+      "cookingUtensils": []
+    }
+  ],
+  "recipeCategory": [
+    "Getränke"
+  ],
+  "recipeYield": "2 Liter",
+  "dateModified": "2025-12-14T10:05:35.000Z",
+  "disambiguatingDescription": ""
+}

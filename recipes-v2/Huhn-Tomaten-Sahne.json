@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Huhn-Tomaten-Sahne",
+  "recipeIngredient": [
+    "350g Tomaten",
+    "1großes Bund Rucola",
+    "350g Hähnchenbrustfilet",
+    "4 Knoblauchzehen",
+    "2EL Olivenöl",
+    "100g Sahne",
+    "1TL Tomatenmark",
+    "Salz",
+    "Chilipulver"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Die Tomaten mit kochend heißem Wasser überbrühen, häuten und klein würfeln, dabei die Stielansätze entfernen. Rucola verlesen, von den dicken Stielen befreien, waschen, trockenschleudern und hacken. Das Hähnchenbrustfilet waschen, trockentupfen und in dünne Streifen schneiden. Den Knoblauch schälen und in feine Scheiben schneiden.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "350g Tomaten"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1großes Bund Rucola"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "350g Hähnchenbrustfilet"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "4 Knoblauchzehen"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Zubereitung",
+      "text": "Öl in einem Topf erhitzen. Hähnchenfleisch darin bei starker Hitze anbraten, bis es nicht mehr rosa ist, herausnehmen. Rucola, Tomaten und Knoblauch ins Fett geben und erwärmen. Sahne und Tomatenmark unterrühren, das Fleisch wieder untermischen. Mit Salz und Chilipulver würzen. Mit frisch gekochten Nudeln mischen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "2EL Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Sahne"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1TL Tomatenmark"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Chilipulver"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "UND DAZU?",
+      "text": "Penne oder Fusilli nehmen und frisch geriebenen Parmesan darüber streuen.",
+      "stepTitle": "UND DAZU?",
+      "stepDescription": "Penne oder Fusilli nehmen und frisch geriebenen Parmesan darüber streuen.",
+      "time": 0,
+      "ingredients": [
+        {
+          "type": "separator",
+          "fullText": "",
+          "name": "Zwischenüberschrift",
+          "amount": null,
+          "unit": "",
+          "ingredientId": null
+        }
+      ]
+    }
+  ],
+  "recipeYield": "4 Für Personen",
+  "prepTime": "PT20M",
+  "totalTime": "PT20M",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "250 g",
+    "fatContent": "15 g",
+    "proteinContent": "22 g",
+    "sugarContent": "6 g"
+  },
+  "dateModified": "2025-08-03T15:22:05.000Z"
+}

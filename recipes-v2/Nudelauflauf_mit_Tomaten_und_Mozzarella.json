@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Nudelauflauf mit Tomaten und Mozzarella",
+  "recipeIngredient": [
+    "400g Rigatoni oder Penne",
+    "1 Zwiebel(n)",
+    "2 Zehe/n Knoblauch",
+    "1 Chilischote(n), frisch",
+    "500g Tomate(n), passierte",
+    "1Becher Sahne",
+    "50g Parmesan, frisch gerieben",
+    "125g Mozzarella",
+    "400g Cherrytomate(n)",
+    "1 Bund Basilikum, frisch",
+    "Olivenöl",
+    "n. B. Salz und Pfeffer, schwarzer",
+    "Zucker"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Den Ofen auf 200°C (Umluft 180°C) vorheizen.\nDie Zwiebel und den Knoblauch sehr fein schneiden. Die Chilischote entkernen und ebenso fein hacken. Die Kirschtomaten waschen und halbieren. Den Parmesan reiben und den Mozzarella grob würfeln. Die Basilikumblätter abzupfen, waschen und trocken tupfen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "400g Rigatoni oder Penne"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Zwiebel(n)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 Zehe/n Knoblauch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Chilischote(n), frisch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "500g Tomate(n), passierte"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1Becher Sahne"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Parmesan, frisch gerieben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "125g Mozzarella"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "400g Cherrytomate(n)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Bund Basilikum, frisch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "n. B. Salz und Pfeffer, schwarzer"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Zucker"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Pasta kochen",
+      "text": "In einem großen Topf Salzwasser zum Kochen bringen und die Nudeln darin laut Packungsangabe al Dente garen.",
+      "stepTitle": "Pasta kochen",
+      "stepDescription": "<p>In einem gro&szlig;en Topf Salzwasser zum Kochen bringen und die Nudeln darin laut Packungsangabe al Dente garen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Sauce kochen",
+      "text": "Währenddessen in einer großen Pfanne Olivenöl erhitzen und die Zwiebel, den Knoblauch und die Chilischote anschwitzen. Die passierten Tomaten hinzufügen und ein paar Minuten leicht köcheln lassen. Dann die Sahne und den geriebenen Parmesan unterrühren und die Sauce mit Salz, Pfeffer und einer ordentlichen Prise Zucker abschmecken.",
+      "stepTitle": "Sauce kochen",
+      "stepDescription": "<p>W&auml;hrenddessen in einer gro&szlig;en Pfanne Oliven&ouml;l erhitzen und die Zwiebel, den Knoblauch und die Chilischote anschwitzen. Die passierten Tomaten hinzuf&uuml;gen und ein paar Minuten leicht k&ouml;cheln lassen. Dann die Sahne und den geriebenen Parmesan unterr&uuml;hren und die Sauce mit Salz, Pfeffer und einer ordentlichen Prise Zucker abschmecken.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Wenn die Nudeln soweit sind, diese abgießen und in die Pfanne zur Sauce geben. Die Pfanne von der Hitze nehmen und die halbierten Kirschtomaten und die Hälfte der Mozzarellawürfel unterheben. Die Basilikumblätter in Streifen schneiden und ebenfalls unterheben.",
+      "stepTitle": "",
+      "stepDescription": "<p>Wenn die Nudeln soweit sind, diese abgie&szlig;en und in die Pfanne zur Sauce geben. Die Pfanne von der Hitze nehmen und die halbierten Kirschtomaten und die H&auml;lfte der Mozzarellaw&uuml;rfel unterheben. Die Basilikumbl&auml;tter in Streifen schneiden und ebenfalls unterheben.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Alles zusammen in eine Auflaufform geben, mit dem restlichen Mozzarella bestreuen und für ca. 20 Minuten auf mittlerer Schiene im Backofen gratinieren lassen.",
+      "stepTitle": "",
+      "stepDescription": "<p>Alles zusammen in eine Auflaufform geben, mit dem restlichen Mozzarella bestreuen und für ca. 20 Minuten auf mittlerer Schiene im Backofen gratinieren lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Aus",
+      "stepTitle": "",
+      "stepDescription": "<p>Aus <http://www.chefkoch.de/rezepte/2352371374010722/Cremiger-Nudelauflauf-mit-Tomaten-und-Mozzarrella.html</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeYield": "4 Personen",
+  "dateModified": "2025-09-26T17:32:51.000Z"
+}

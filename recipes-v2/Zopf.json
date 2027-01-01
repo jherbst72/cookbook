@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zopf",
+  "recipeIngredient": [
+    "1000g Weizenmehl (Type 700)",
+    "550g Wasser (28 °C)",
+    "150g feiner Kristallzucker",
+    "100g Butter, Raumtemperatur",
+    "10g Natursteinsalz",
+    "20g Hefe",
+    "2 Eigelb",
+    "abgeriebene Schale einer Bio-Orange",
+    "1 Ei zum Abstreichen",
+    "Roggenmehl zum Bestäuben"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "TEIGBEREITUNG",
+      "text": "Weizenmehl mit Wasser, Zucker, Butterstücken, Salz, Hefe, Eigelb und Orangenabrieb miteinander vermischen. Dann in der Küchenma- schine 2 Minuten langsam und 8 Minuten schnell zu einem glatten, seidigen Teig kneten. Den Teig abgedeckt bei Raumtemperatur 1 Stunde ruhen lassen, danach in der Rührschüssel kurz zusammenschlagen (siehe S. 21), mit Folie abdecken und über Nacht (mindestens 12 Stunden) in den Kühlschrank stellen. Der Teig ist sehr weich, mehr Festigkeit zum späteren Flechten erhält er durch die Gare im Kühlschrank.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "1000g Weizenmehl (Type 700)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "550g Wasser (28 °C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g feiner Kristallzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Butter, Raumtemperatur"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Natursteinsalz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "20g Hefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "abgeriebene Schale einer Bio-Orange"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Ei zum Abstreichen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Roggenmehl zum Bestäuben"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "AUFARBEITUNG",
+      "text": "Den Teig in zwei gleich große Teile portionieren und auf einer leicht bemehlten Arbeitsfläche rundwirken (siehe S. 21). Die Teiglinge leicht mit Mehl bestäuben, zudecken und 30 Minuten ruhen lassen. Danach jeden Teigling in drei Teile teilen und zu ca. 3 bis 4 cm dicken Strängen ausrollen. Die Stränge abdecken und 10 Minuten ruhen lassen. Anschließend aus den Strängen zwei Zöpfe formen. Dabei die Teigstränge ganz leicht mit Roggenmehl bestäuben, dann bekommt der Zopf einen schöneren Ausbund. Beide Zöpfe auf ein mit Backtrennpapier ausgelegtes Blech legen, nochmals zudecken und 30 Minuten ruhen lassen. Mit verquirltem Ei abstreichen und nochmals 15 Minuten ruhen lassen. Dann ein zweites Mal mit Ei abstreichen.",
+      "stepTitle": "AUFARBEITUNG",
+      "stepDescription": "<p>Den Teig in zwei gleich gro&szlig;e Teile portionieren und auf einer leicht bemehlten Arbeitsfl&auml;che rundwirken (siehe S. 21). Die Teiglinge leicht mit Mehl best&auml;uben, zudecken und 30 Minuten ruhen lassen. Danach jeden Teigling in drei Teile teilen und zu ca. 3 bis 4 cm dicken Str&auml;ngen ausrollen. Die Str&auml;nge abdecken und 10 Minuten ruhen lassen. Anschlie&szlig;end aus den Str&auml;ngen zwei Z&ouml;pfe formen. Dabei die Teigstr&auml;nge ganz leicht mit Roggenmehl best&auml;uben, dann bekommt der Zopf einen sch&ouml;neren Ausbund. Beide Z&ouml;pfe auf ein mit Backtrennpapier ausgelegtes Blech legen, nochmals zudecken und 30 Minuten ruhen lassen. Mit verquirltem Ei abstreichen und nochmals 15 Minuten ruhen lassen. Dann ein zweites Mal mit Ei abstreichen.</p>",
+      "time": 90,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "BACKEN",
+      "text": "Die Zöpfe in den auf 180 °C vorgeheizten Backofen schieben und in 35 Minuten goldbraun backen. Die Backzeit nicht verlängern, weil der Zopf dadurch austrocknet.",
+      "stepTitle": "BACKEN",
+      "stepDescription": "<p>Die Z&ouml;pfe in den auf 180 &deg;C vorgeheizten Backofen schieben und in 35 Minuten goldbraun backen. Die Backzeit nicht verl&auml;ngern, weil der Zopf dadurch austrocknet.</p>",
+      "time": 35,
+      "ingredients": []
+    }
+  ],
+  "description": "Striezel",
+  "recipeCategory": [
+    "Brot und Gebäck"
+  ],
+  "recipeYield": "2 Zöpfe",
+  "dateModified": "2025-07-08T18:54:26.000Z"
+}

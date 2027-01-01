@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baguettes",
+  "recipeIngredient": [
+    "1140g Weizenmehl 700",
+    "30g Wasser (25-30°C)",
+    "5g Anstellgut",
+    "10g Roggenmehl 2500",
+    "230g Wasser (15-20°C)",
+    "2g Backhefe",
+    "reifes Poolish",
+    "reifer Sauerteig",
+    "25g Salz",
+    "570g Wasser (30°C)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "WEIZENSAUERTEIG",
+      "text": "Für den einstufigen Weizensauerteig alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei (24-26°C) für 8-10 Stunden reifen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "40g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "30g Wasser (25-30°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "5g Anstellgut"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "WEIZENVORTEIG - POOLISH",
+      "text": "Für das Poolish Weizenmehl, Roggenmehl, Wasser und Hefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 8-10 Stunden reifen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "210g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Roggenmehl 2500"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "230g Wasser (15-20°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1g Backhefe"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "HAUPTTEIG",
+      "text": "Für den Hauptteig Sauerteig, Poolish, Weizenmehl, Backhefe und Wasser in die Knetschüssel geben und für 1-2 Minuten zu einem klumpenfreien Autolyseteig verkneten.Den Teig nun für 30-45 Minuten rasten lassen.\nNach der Autolyserast den Teig langsam 8 Minuten mischen.\nDanach das Salz hinzufügen und den Teig etwas schneller auskneten.\nDer voll ausgeknetete Teig sollte sich leicht vom Schüsselrand lösen, eine Teigtemperatur von 24-26°C haben und eine glatte leicht glänzende Oberfläche bekommen.\nDen fertigen Teig in eine geölte Teigwanne geben und für 45 Minuten bei Raumtemperatur rasten lassen. Nach 45 Minuten den Teig schonend falten, zudecken und im Kühlschrank bei 4-6°C für 8-24h reifen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "reifes Poolish"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "reifer Sauerteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "890g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1g Backhefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "570g Wasser (30°C)"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufbereitung",
+      "text": "Die Teigwanne aus dem Kühlschrank geben 45 Minuten bei Raumtemperatur akklimatisieren lassen, vorsichtig auf eine mit wenig Weizenmehl bestaubte Arbeitsfläche stürzen und Teiglinge je 250g abstechen. Nun die Teiglinge zusammenrollen, dabei gut auf Spannung bringen und vorlängen. Die vorgelängten Baguettes 10 Minuten rasten lassen und danach etwas länger ausrollen und die Enden leicht spitz formen. Die fertig geformten Teiglinge nun mit dem Schluss nach oben in gestaubte Baguettetücher legen und für 30 Minuten entspannen lassen.",
+      "stepTitle": "Aufbereitung",
+      "stepDescription": "<p>Die Teigwanne aus dem K&uuml;hlschrank geben 45 Minuten bei Raumtemperatur akklimatisieren lassen, vorsichtig auf eine mit wenig Weizenmehl bestaubte Arbeitsfl&auml;che st&uuml;rzen und Teiglinge je 250g abstechen. Nun die Teiglinge zusammenrollen, dabei gut auf Spannung bringen und vorl&auml;ngen. Die vorgel&auml;ngten Baguettes 10 Minuten rasten lassen und danach etwas l&auml;nger ausrollen und die Enden leicht spitz formen. Die fertig geformten Teiglinge nun mit dem Schluss nach oben in gestaubte Baguettet&uuml;cher legen und f&uuml;r 30 Minuten entspannen lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Die entspannten Teiglinge mit dem Schluss nach unten auf ein Backpapier legen und in den auf 245°C vorgeheizten Ofen geben und mit viel Schwaden für ca. 18-20 Minuten backen. Bei Baguettes ist eine gute Unterhitze sehr wichtig! Daher den Ofen mit einem Backstein oder einem Backblech vorheizen und die Teiglinge direkt auf die heiße Oberfläche ziehen!",
+      "stepTitle": "Backen",
+      "stepDescription": "<p>Die entspannten Teiglinge mit dem Schluss nach unten auf ein Backpapier legen und in den auf 245&deg;C vorgeheizten Ofen geben und mit viel Schwaden f&uuml;r ca. 18-20 Minuten backen. Bei Baguettes ist eine gute Unterhitze sehr wichtig! Daher den Ofen mit einem Backstein oder einem Backblech vorheizen und die Teiglinge direkt auf die hei&szlig;e Oberfl&auml;che ziehen!</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Brot und Gebäck"
+  ],
+  "recipeYield": "8 Stück",
+  "dateModified": "2025-07-08T19:13:03.000Z"
+}

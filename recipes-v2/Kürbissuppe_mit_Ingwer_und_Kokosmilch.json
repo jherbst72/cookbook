@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kürbissuppe mit Ingwer und Kokosmilch",
+  "recipeIngredient": [
+    "800g Hokkaidokürbis(se) (geputzt gewogen)",
+    "600g Möhre(n) (geschält gewogen)",
+    "1 Stück(e) Ingwer (ca. 5 cm lang)",
+    "1 Zwiebel(n)",
+    "2EL Butter",
+    "1Liter Gemüsebrühe",
+    "500ml Kokosmilch",
+    "Salz und Pfeffer",
+    "Sojasauce",
+    "1 Zitrone(n), Saft davon",
+    "Koriandergrün (zum Garnieren)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Zubereitung",
+      "text": "Kürbis, Möhren, Ingwer und Zwiebel schälen und würfeln, in der Butter andünsten. Mit der Brühe aufgießen und in etwa 15 - 20 Minuten weich kochen. Dann sehr fein pürieren, eventuell durch ein Sieb streichen. Die Kokosmilch unterrühren, mit Salz, Pfeffer, Sojasauce und Zitronensaft abschmecken und noch mal erwärmen. Mit Korianderblättchen garniert servieren. Eine schnelle, leicht exotische Suppe, schön im Menü. Ich benutze für diese Suppe immer einen Hokkaido, den muss man nicht schälen. In Thailand isst man Kürbissuppe mit kleinen Garnelen als Einlage.",
+      "stepTitle": "Zubereitung",
+      "stepDescription": "<ul><li>Kürbis, Möhren, Ingwer und Zwiebel schälen und würfeln, in der Butter andünsten. Mit der Brühe aufgießen und in etwa 15 - 20 Minuten weich kochen. Dann sehr fein pürieren, eventuell durch ein Sieb streichen. Die Kokosmilch unterrühren, mit Salz, Pfeffer, Sojasauce und Zitronensaft abschmecken und noch mal erwärmen. Mit Korianderblättchen garniert servieren.</li> <li>Eine schnelle, leicht exotische Suppe, schön im Menü. Ich benutze für diese Suppe immer einen Hokkaido, den muss man nicht schälen. In Thailand isst man Kürbissuppe mit kleinen Garnelen als Einlage.</li></ul>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "description": "Kürbissuppe mit Ingwer und Kokosmilch. Über 3695 Bewertungen und für schmackhaft befunden. Mit ► Portionsrechner ► Kochbuch ► Video-Tipps! Jetzt entdecken und ausprobieren!",
+  "recipeYield": "6 ",
+  "isBasedOn": "https://www.chefkoch.de/rezepte/259781101566295/Kuerbissuppe-mit-Ingwer-und-Kokosmilch.html",
+  "dateModified": "2025-10-06T15:32:28.000Z"
+}

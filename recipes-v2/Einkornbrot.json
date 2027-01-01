@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Einkornbrot",
+  "recipeIngredient": [
+    "700g Einkorn",
+    "75g Roggensauerteig",
+    "570g Wasser",
+    "40g Leinsamen",
+    "20g Salz",
+    "Kochstück",
+    "Vorteig",
+    "25g Honig",
+    "3g Hefe"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorteig",
+      "text": "3-4h 27-28°C reifen lassen",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "150g Einkorn"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "75g Roggensauerteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Wasser"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Kochstück",
+      "text": "Alle Zutaten aufkochen lassen bis es eingedickt ist.\nDanach bei 3-4h bei Zimmertemperatur quellen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "420g Wasser"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "40g Leinsamen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Einkorn"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Salz"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Hauptteig",
+      "text": "Alle Zutaten bei kleinster Stufe kneten lassen.\nFalls zu trocken etwas Wasser hinzugeben.\nDanach 25min zugedeckt gehen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "Kochstück"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Vorteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "525g Einkorn"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Honig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3g Hefe"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufarbeitung",
+      "text": "Grob zu einer Kugel formen und in bemehlten Gärkorb für ca 1h reifen lassen (Volumen soll ich sichtbar vergrößern).",
+      "stepTitle": "Aufarbeitung",
+      "stepDescription": "<p>Grob zu einer Kugel formen und in bemehlten G&auml;rkorb f&uuml;r ca 1h reifen lassen (Volumen soll ich sichtbar vergr&ouml;&szlig;ern).</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Bachofen auf 250°C vorheizen.\nIm Brotbacktopf backen für 15min bei geschlossenen Deckel.\nDann bei 200°C bei offenen Deckel noch 55min backen.",
+      "stepTitle": "Backen",
+      "stepDescription": "<p>Bachofen auf 250&deg;C vorheizen.</p>\n<p>Im Brotbacktopf backen f&uuml;r 15min bei geschlossenen Deckel.</p>\n<p>Dann bei 200&deg;C bei offenen Deckel noch 55min backen.</p>",
+      "time": 70,
+      "ingredients": []
+    }
+  ],
+  "recipeYield": "4 ",
+  "dateModified": "2025-07-08T16:40:42.000Z"
+}

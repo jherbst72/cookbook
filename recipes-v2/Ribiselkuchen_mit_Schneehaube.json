@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ribiselkuchen mit Schneehaube",
+  "recipeIngredient": [],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Für den Teig Eidotter mit Zucker, Vanillezucker und Wasser schaumig schlagen. Die geschmolzene Butter einrühren und das Mehl mit dem Backpulver versieben. Nun Milch und Mehl-Backpulver-Mischung abwechselnd nach und nach unter die cremig geschlagenen Eidotter rühren.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "3 Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Kristallzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Pkg Vanillezucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3EL Wasser"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Mehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "16g Backpulver"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "90ml Milch"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Ein Backblech einfettwn und die Masse aufstreichen.",
+      "stepTitle": "Schritt 2",
+      "stepDescription": "<p>Ein Backblech einfettwn und die Masse aufstreichen.</p>",
+      "time": 0,
+      "ingredients": [],
+      "cookingUtensils": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Im auf 175 °C vorgeheizten Backrohr ca. 20 Minuten backen.",
+      "stepTitle": "Schritt 3",
+      "stepDescription": "<p>Im auf 175 &deg;C vorgeheizten Backrohr ca. 20 Minuten backen.</p>",
+      "time": 20,
+      "ingredients": [],
+      "cookingUtensils": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Einstweilen das Eiweiß steif schlagen. Kurz bevor das Eiweiß fertig geschlagen ist, den Kristallzucker einrieseln lassen und fertig schlagen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "3 Eiweiß"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "5g Zucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "200g Ribisel"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Die Ribiseln von der Rispe zupfen, waschen und abtropfen lassen.",
+      "stepTitle": "Schritt 5",
+      "stepDescription": "<p>Die Ribiseln von der Rispe zupfen, waschen und abtropfen lassen.&nbsp;</p>",
+      "time": 0,
+      "ingredients": [],
+      "cookingUtensils": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 6",
+      "text": "Ribisel auf den auf dem mittlerweile fertiggebackenen Kuchen gleichmäßig verteilen, dann Ribiselschaum darüber gehen und nochmals ca. 10 Minuten im Backofen bei gleicher Hitze überbacken.",
+      "stepTitle": "Schritt 6",
+      "stepDescription": "<p>Ribisel auf den auf dem mittlerweile fertiggebackenen Kuchen gleichm&auml;&szlig;ig verteilen, dann Ribiselschaum dar&uuml;ber gehen und nochmals ca. 10 Minuten im Backofen bei gleicher Hitze &uuml;berbacken.</p>",
+      "time": 10,
+      "ingredients": [],
+      "cookingUtensils": []
+    }
+  ],
+  "recipeYield": "1 ",
+  "cookTime": "PT30M",
+  "totalTime": "PT30M",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "792 g",
+    "fatContent": "47 g",
+    "proteinContent": "32 g",
+    "sugarContent": "56 g"
+  },
+  "isBasedOn": "https://www.ichkoche.at/ribiselkuchen-mit-schneehaube-rezept-9484/1",
+  "dateModified": "2025-10-11T13:48:16.000Z"
+}

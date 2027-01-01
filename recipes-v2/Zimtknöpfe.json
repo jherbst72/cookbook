@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zimtknöpfe",
+  "recipeIngredient": [
+    "600g Weizenmehl 700",
+    "160ml Rohmilch (24-26°C)",
+    "160ml Wasser",
+    "50g Butter",
+    "50g Zucker",
+    "20g Dotter (1 Stk.)",
+    "15g Backhefe",
+    "12g Salz",
+    "6g Vanillezucker"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "TEIG",
+      "text": "Für den Teig das Wasser und Rohmilch in eine Schüssel geben, Weizenmehl, Salz, Zucker, Dotter, Vanillezucker und Butter zufü gen, 10 Minuten langsam mischen und weitere 3 Minuten etwas schneller auskneten. Der Teig sollte sich vom Schüsselrand lösen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten. Die ideale Teigtemperatur nach dem Kneten beträgt 28° C. Den Teig dann für 45 Minuten bei Raumtemperatur mit einem Tuch abgedeckt ruhen lassen. Während der Teigruhe darauf achten, dass der Teig nicht zu sehr auskühlt.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "600g Weizenmehl 700"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "160ml Rohmilch (24-26°C)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "160ml Wasser"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Zucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "20g Dotter (1 Stk.)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Backhefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "12g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "6g Vanillezucker"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufarbeitung",
+      "text": "Den reifen Teig auf eine mit Roggenmehl bermehlte Arbeitsfläche geben und in 60 g schwere Stücke teilen, rundschleifen und abge- deckt für 15 Minuten rasten lassen. Nun die entspannten Teiglinge zu Strängen rollen und mit etwas Roggenmehl 500 zu Knöpfen formen. Die Knöpfe zugedeckt ca. 30-45 Minuten rasten lassen.",
+      "stepTitle": "Aufarbeitung",
+      "stepDescription": "<p>Den reifen Teig auf eine mit Roggenmehl bermehlte Arbeitsfl&auml;che geben und in 60 g schwere St&uuml;cke teilen, rundschleifen und abge- deckt f&uuml;r 15 Minuten rasten lassen. Nun die entspannten Teiglinge zu Str&auml;ngen rollen und mit etwas Roggenmehl 500 zu Kn&ouml;pfen formen. Die Kn&ouml;pfe zugedeckt ca. 30-45 Minuten rasten lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Zimtknöpfe: In das auf 200° C aufgeheizte Backrohr geben und sofort be- schwaden. Die Knöpfe ca. 11-13 Minuten goldbraun backen. Die noch warmen Knöpfe nach dem Backen mit zerlassenener Butter besteichen und in einer Zimt-Zucker Mischung wälzen.",
+      "stepTitle": "Backen",
+      "stepDescription": "<p>Zimtkn&ouml;pfe: In das auf 200&deg; C aufgeheizte Backrohr geben und sofort be- schwaden. Die Kn&ouml;pfe ca. 11-13 Minuten goldbraun backen. Die noch warmen Kn&ouml;pfe nach dem Backen mit zerlassenener Butter besteichen und in einer Zimt-Zucker Mischung w&auml;lzen.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "description": "Einfacher Hefeteig",
+  "recipeCategory": [
+    "Brot und Gebäck"
+  ],
+  "recipeYield": "16 Stück",
+  "prepTime": "PT2H48M",
+  "cookTime": "PT12M",
+  "totalTime": "PT3H",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}
