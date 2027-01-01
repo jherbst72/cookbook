@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesecake",
+  "recipeIngredient": [
+    "300g Butterkekse",
+    "150g Butter, flüssig",
+    "250g Philadelphia",
+    "250g Topfen, cremig",
+    "100g Kristallzucker",
+    "1 Ei",
+    "150g Joghurt",
+    "150g Schlagobers",
+    "2 Löffel Zitronensaft",
+    "1 Packung Vanillezucker"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Boden vorbereiten",
+      "text": "Butterkekse fein zerkleinern und mit den Butter in einem Topf vermischen und durchkneten, danach mit dieser Mischung die Backform auskleiden.\nIn den Kühlschrank stellen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "300g Butterkekse"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Butter, flüssig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Philadelphia"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Topfen, cremig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Kristallzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Ei"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Joghurt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Schlagobers"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 Löffel Zitronensaft"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Packung Vanillezucker"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Saure Sahne",
+      "text": "In einer Schüssel Schlagobers, Joghurt und 2 Löffel Zitronensaft gut verrühren.",
+      "stepTitle": "Saure Sahne",
+      "stepDescription": "<p>In einer Sch&uuml;ssel Schlagobers, Joghurt und 2 L&ouml;ffel Zitronensaft gut verr&uuml;hren.</p>\n<p>&nbsp;</p>\n<div id=\"simple-translate\" class=\"simple-translate-system-theme\">\n<div>\n<div class=\"simple-translate-button isShow\" style=\"background-image: url('moz-extension://a8a72b02-3d17-4273-89d3-ec67ea7faed2/icons/512.png'); height: 22px; width: 22px; top: 82px; left: -1px;\">&nbsp;</div>\n<div class=\"simple-translate-panel \" style=\"width: 300px; height: 200px; top: 0px; left: 0px; font-size: 13px;\">\n<div class=\"simple-translate-result-wrapper\" style=\"overflow: hidden;\">\n<div class=\"simple-translate-move\" draggable=\"true\">&nbsp;</div>\n<div class=\"simple-translate-result-contents\">\n<p class=\"simple-translate-result\" dir=\"auto\">&nbsp;</p>\n<p class=\"simple-translate-candidate\" dir=\"auto\">&nbsp;</p>\n</div>\n</div>\n</div>\n</div>\n</div>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Topfenfüllung",
+      "text": "In einer anderen Schüssel Philadelphia, Topfen, Zucker, Vanillezucker mit den Handmixer verrühren. Danach das Ei dazugeben und nochmals cremig verrühren.\nVon der sauren Sahne 170g dazugeben und verrühren, den Rest zur Seite stellen.",
+      "stepTitle": "Topfenfüllung",
+      "stepDescription": "<p>In einer anderen Sch&uuml;ssel Philadelphia, Topfen, Zucker, Vanillezucker mit den Handmixer verr&uuml;hren. Danach das Ei dazugeben und nochmals cremig verr&uuml;hren.</p>\n<p>Von der sauren Sahne 170g dazugeben und verr&uuml;hren, den Rest zur Seite stellen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Torte backen",
+      "text": "Ofen auf 165°C Ober/Unterhitze erhitzen.\nDie Form aus dem Kühlschrank nehmen und die Topfencreme einfüllen, danach kommt die Torte für 1h in den Ofen.\nNach 1h die Torte aus dem Ofen nehmen, 2-3 Löffen der sauren Sahne oben verteilen und sofort in den Kühlschrank geben.Nach 1h die restliche saure Sahne oben verteilen und dann für mind. 10h in den Kühlschrank geben.",
+      "stepTitle": "Torte backen",
+      "stepDescription": "<p>Ofen auf 165&deg;C Ober/Unterhitze erhitzen.</p>\n<p>Die Form aus dem K&uuml;hlschrank nehmen und die Topfencreme einf&uuml;llen, danach kommt die Torte f&uuml;r 1h in den Ofen.</p>\n<p>Nach 1h die Torte aus dem Ofen nehmen, 2-3 L&ouml;ffen der sauren Sahne oben verteilen und sofort in den K&uuml;hlschrank geben.<br>Nach 1h die restliche saure Sahne oben verteilen und dann f&uuml;r mind. 10h in den K&uuml;hlschrank geben.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "description": "16-18cm Backform für hohe Torte, 22cm wird entsprechend weniger hoch.",
+  "recipeCategory": [
+    "Nachtisch"
+  ],
+  "recipeYield": "8 ",
+  "isBasedOn": "https://www.tavolartegusto.it/ricetta/new-york-cheesecake/",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

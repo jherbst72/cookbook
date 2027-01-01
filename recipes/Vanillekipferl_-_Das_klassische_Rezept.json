@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vanillekipferl - Das klassische Rezept",
+  "recipeIngredient": [
+    "280g Mehl (glatt)",
+    "200g Butter (zimmerwarm)",
+    "100g Walnüsse (geriebene)",
+    "80g Staubzucker",
+    "",
+    ""
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Alle Zutaten mischen und rasch zu einem geschmeidigen Teig kneten. Den Teig in Klarsichtfolie einschlagen und zwei Stunden rasten lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Das Backrohr auf 170 &ordm;C Heißluft vorheizen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Den Teig mit einer Teigkarte in einige gleich große Teile abtrennen und daraus Rollen zu ca. 1 1/2 cm Durchmesser machen. Diese Stränge wiederum in kleine Stücke teilen und daraus Kipferln formen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Auf ein mit Backpapier ausgelegtes Blech legen und ca. 15 Minuten backen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Vanillezucker und Staubzucker vermischen und auf die noch heißen Vanillekipferln streuen."
+    }
+  ],
+  "recipeCategory": [
+    "Kekse"
+  ],
+  "recipeYield": "2 Bleche",
+  "cookTime": "PT1H",
+  "totalTime": "PT1H",
+  "isBasedOn": "ichkoche.at",
+  "dateModified": "2025-12-14T11:04:30.000Z",
+  "disambiguatingDescription": "Tipp\nErsetzen Sie die Nüsse durch Mandeln - so erhalten Sie hellere Kipferl. Diese sind aber auch etwas trockener.\nDie saftigsten Vanillekipferl erhalten Sie mit Walnüssen.\nVermissen Sie im Rezept ein Ei? Vanillekipferl ohne Ei werden ganz besonders mürb. Die Kipferl zergehen förmlich auf der Zunge!\nEine Frage an unsere User:Welche Tipps haben Sie, damit die Vanillekipferl nicht brechen?Jetzt kommentieren und Herzen sammeln!"
+}

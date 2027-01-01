@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta al limone",
+  "recipeIngredient": [
+    "500g Linguine",
+    "400ml frische Sahne",
+    "1 Zitrone (unbehandelt)",
+    "1 Zwiebel",
+    "Olivenöl nativ extra",
+    "Petersilie (nach Geschmack)",
+    "Salz (nach Geschmack)",
+    "Pfeffer (nach Geschmack)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Die Zitrone sehr gründlich waschen und mit einer Zester Reibe die gelbe Schale von der Zitrone vorsichtig abreiben. Darauf achten, dass die darunterliegende weiße Haut nicht mit abgerieben wird, da diese Bitterstoffe enthält. Die Zitronenzesten in eine kleine Schüssel geben und Beiseite stellen. Die Zitrone halbieren und den Saft auspressen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "500g Linguine"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "400ml frische Sahne"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Zitrone (unbehandelt)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Zwiebel"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Olivenöl nativ extra"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Petersilie (nach Geschmack)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz (nach Geschmack)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Pfeffer (nach Geschmack)"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Einen großen Topf mit reichlich gesalzenem Wasser zum Kochen bringen und die Pasta darin al dente kochen.",
+      "stepTitle": "Schritt 2",
+      "stepDescription": "<p>Einen gro&szlig;en Topf mit reichlich gesalzenem Wasser zum Kochen bringen und die Pasta darin al dente kochen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Die Zwiebel schälen und grob hacken. Etwas Olivenöl in eine große Pfanne geben und die Zwiebel darin glasig dünsten.",
+      "stepTitle": "Schritt 3",
+      "stepDescription": "<p>Die Zwiebel sch&auml;len und grob hacken. Etwas Oliven&ouml;l in eine gro&szlig;e Pfanne geben und die Zwiebel darin glasig d&uuml;nsten.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Die angeschwitzten Zwiebeln mit der Sahne ablöschen. Den Zitronensaft hinzugeben und unter ständigem Rühren kurz aufkochen lassen.",
+      "stepTitle": "Schritt 4",
+      "stepDescription": "<p>Die angeschwitzten Zwiebeln mit der Sahne ablöschen. Den Zitronensaft hinzugeben und unter ständigem Rühren kurz aufkochen lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Die Soße in den Becher des Stabmixers geben und gründlich mixen, bis eine schöne, cremige Soße entstanden ist. Anschließend zurück in die Pfanne gießen, etwa die Hälfte der Zitronenzesten hinzugeben, mit Salz und Pfeffer abschmecken und erneut kurz aufkochen lassen. Die Hitze anschließend reduzieren und leicht köcheln lassen, bis die Nudeln gar sind.",
+      "stepTitle": "Schritt 5",
+      "stepDescription": "<p>Die Soße in den Becher des Stabmixers geben und gründlich mixen, bis eine schöne, cremige Soße entstanden ist. Anschließend zurück in die Pfanne gießen, etwa die Hälfte der Zitronenzesten hinzugeben, mit Salz und Pfeffer abschmecken und erneut kurz aufkochen lassen. Die Hitze anschließend reduzieren und leicht köcheln lassen, bis die Nudeln gar sind.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 6",
+      "text": "Die fertige Pasta direkt in die Pfanne abtropfen lassen. Alles gründlich vermischen und kurz ziehen lassen.",
+      "stepTitle": "Schritt 6",
+      "stepDescription": "<p>Die fertige Pasta direkt in die Pfanne abtropfen lassen. Alles gründlich vermischen und kurz ziehen lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 7",
+      "text": "Letztlich auf tiefe Teller verteilen, mit den restlichen Zitronenzesten und gehackter Petersilie garnieren und heiß servieren.Buon appetito!",
+      "stepTitle": "Schritt 7",
+      "stepDescription": "<p>Letztlich auf tiefe Teller verteilen, mit den restlichen Zitronenzesten und gehackter Petersilie garnieren und heiß servieren.Buon appetito!</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "description": "Wer den Geschmack von sonnengereiften Zitronen liebt, wird auch dieses Gericht mögen. Die Zubereitung ist im Handumdrehen erledigt, und das Ergebnis ist ein leichtes, aber geschmacklich intensives Gericht, das besonders in den wärmeren Monaten seine volle Wirkung entfaltet. Zwiebel, Sahne, Zitrone und ein paar Gewürze, mehr braucht es nicht. Dazu ein Glas gut gekühlten Weißwein! Besser und schneller kann ein Feierabend mit einem selbst gekochten Gericht nicht beginnen.",
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "4 ",
+  "prepTime": "PT5M",
+  "cookTime": "PT15M",
+  "totalTime": "PT20M",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "506 g",
+    "fatContent": "43 g",
+    "proteinContent": "12 g",
+    "sugarContent": "13 g"
+  },
+  "isBasedOn": "italianstylecooking.net",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

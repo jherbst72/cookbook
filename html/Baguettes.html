@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baguettes – Rezept</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #2c3e50; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .recipe { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden; }
+        .recipe-image { width: 100%; max-height: 400px; object-fit: cover; }
+        .recipe-content { padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 10px; font-size: 28px; }
+        .description { color: #7f8c8d; font-size: 16px; margin-bottom: 20px; }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; padding: 15px; background: #ecf0f1; border-radius: 8px; }
+        .meta-item { font-size: 14px; }
+        .meta-item strong { color: #34495e; }
+        h2 { color: #34495e; font-size: 20px; margin: 25px 0 12px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .ingredients { list-style: none; }
+        .ingredients li { padding: 6px 0; padding-left: 20px; position: relative; }
+        .ingredients li::before { content: '•'; color: #3498db; position: absolute; left: 0; font-weight: bold; }
+        .steps { counter-reset: step; }
+        .step { margin-bottom: 15px; padding-left: 40px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; background: #3498db; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; }
+        .step-title { font-weight: bold; color: #2c3e50; margin-bottom: 4px; }
+        .nutrition { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+        .nutrition-item { background: #ecf0f1; padding: 10px; border-radius: 6px; text-align: center; }
+        .nutrition-item .value { font-size: 18px; font-weight: bold; color: #2c3e50; }
+        .nutrition-item .label { font-size: 12px; color: #7f8c8d; }
+        .notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+        .source { font-size: 13px; color: #95a5a6; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ecf0f1; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Alle Rezepte</a>
+        <article class="recipe">
+            <img src="../images/Baguettes.jpg" alt="Baguettes" class="recipe-image">
+            <div class="recipe-content">
+                <h1>Baguettes</h1>
+                
+                <div class="meta"><span class="meta-item"><strong>Portionen:</strong> 8 Stück</span><span class="meta-item"><strong>Kategorie:</strong> Brot und Gebäck</span></div>
+                        <h2>Zutaten</h2>
+        <ul class="ingredients">
+            <li>1140g Weizenmehl 700</li>
+            <li>30g Wasser (25-30°C)</li>
+            <li>5g Anstellgut</li>
+            <li>10g Roggenmehl 2500</li>
+            <li>230g Wasser (15-20°C)</li>
+            <li>2g Backhefe</li>
+            <li>reifes Poolish</li>
+            <li>reifer Sauerteig</li>
+            <li>25g Salz</li>
+            <li>570g Wasser (30°C)</li>
+        </ul>
+                        <h2>Zubereitung</h2>
+        <div class="steps">
+            <div class="step"><div class="step-title">WEIZENSAUERTEIG</div><div>Für den einstufigen Weizensauerteig alle Zutaten in einer Schüssel verrühren, gut durchmischen und zugedeckt bei (24-26°C) für 8-10 Stunden reifen lassen.</div></div>
+            <div class="step"><div class="step-title">WEIZENVORTEIG - POOLISH</div><div>Für das Poolish Weizenmehl, Roggenmehl, Wasser und Hefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 8-10 Stunden reifen lassen.</div></div>
+            <div class="step"><div class="step-title">HAUPTTEIG</div><div>Für den Hauptteig Sauerteig, Poolish, Weizenmehl, Backhefe und Wasser in die Knetschüssel geben und für 1-2 Minuten zu einem klumpenfreien Autolyseteig verkneten.Den Teig nun für 30-45 Minuten rasten lassen.
+Nach der Autolyserast den Teig langsam 8 Minuten mischen.
+Danach das Salz hinzufügen und den Teig etwas schneller auskneten.
+Der voll ausgeknetete Teig sollte sich leicht vom Schüsselrand lösen, eine Teigtemperatur von 24-26°C haben und eine glatte leicht glänzende Oberfläche bekommen.
+Den fertigen Teig in eine geölte Teigwanne geben und für 45 Minuten bei Raumtemperatur rasten lassen. Nach 45 Minuten den Teig schonend falten, zudecken und im Kühlschrank bei 4-6°C für 8-24h reifen lassen.</div></div>
+            <div class="step"><div class="step-title">Aufbereitung</div><div>Die Teigwanne aus dem Kühlschrank geben 45 Minuten bei Raumtemperatur akklimatisieren lassen, vorsichtig auf eine mit wenig Weizenmehl bestaubte Arbeitsfläche stürzen und Teiglinge je 250g abstechen. Nun die Teiglinge zusammenrollen, dabei gut auf Spannung bringen und vorlängen. Die vorgelängten Baguettes 10 Minuten rasten lassen und danach etwas länger ausrollen und die Enden leicht spitz formen. Die fertig geformten Teiglinge nun mit dem Schluss nach oben in gestaubte Baguettetücher legen und für 30 Minuten entspannen lassen.</div></div>
+            <div class="step"><div class="step-title">Backen</div><div>Die entspannten Teiglinge mit dem Schluss nach unten auf ein Backpapier legen und in den auf 245°C vorgeheizten Ofen geben und mit viel Schwaden für ca. 18-20 Minuten backen. Bei Baguettes ist eine gute Unterhitze sehr wichtig! Daher den Ofen mit einem Backstein oder einem Backblech vorheizen und die Teiglinge direkt auf die heiße Oberfläche ziehen!</div></div>
+        </div>
+                
+                
+                
+            </div>
+        </article>
+    </div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheesecake – Rezept</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #2c3e50; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .recipe { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden; }
+        .recipe-image { width: 100%; max-height: 400px; object-fit: cover; }
+        .recipe-content { padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 10px; font-size: 28px; }
+        .description { color: #7f8c8d; font-size: 16px; margin-bottom: 20px; }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; padding: 15px; background: #ecf0f1; border-radius: 8px; }
+        .meta-item { font-size: 14px; }
+        .meta-item strong { color: #34495e; }
+        h2 { color: #34495e; font-size: 20px; margin: 25px 0 12px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .ingredients { list-style: none; }
+        .ingredients li { padding: 6px 0; padding-left: 20px; position: relative; }
+        .ingredients li::before { content: '•'; color: #3498db; position: absolute; left: 0; font-weight: bold; }
+        .steps { counter-reset: step; }
+        .step { margin-bottom: 15px; padding-left: 40px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; background: #3498db; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; }
+        .step-title { font-weight: bold; color: #2c3e50; margin-bottom: 4px; }
+        .nutrition { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+        .nutrition-item { background: #ecf0f1; padding: 10px; border-radius: 6px; text-align: center; }
+        .nutrition-item .value { font-size: 18px; font-weight: bold; color: #2c3e50; }
+        .nutrition-item .label { font-size: 12px; color: #7f8c8d; }
+        .notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+        .source { font-size: 13px; color: #95a5a6; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ecf0f1; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Alle Rezepte</a>
+        <article class="recipe">
+            <img src="../images/Cheesecake.jpg" alt="Cheesecake" class="recipe-image">
+            <div class="recipe-content">
+                <h1>Cheesecake</h1>
+                <p class="description">16-18cm Backform für hohe Torte, 22cm wird entsprechend weniger hoch.</p>
+                <div class="meta"><span class="meta-item"><strong>Portionen:</strong> 8 </span><span class="meta-item"><strong>Kategorie:</strong> Nachtisch</span></div>
+                        <h2>Zutaten</h2>
+        <ul class="ingredients">
+            <li>300g Butterkekse</li>
+            <li>150g Butter, flüssig</li>
+            <li>250g Philadelphia</li>
+            <li>250g Topfen, cremig</li>
+            <li>100g Kristallzucker</li>
+            <li>1 Ei</li>
+            <li>150g Joghurt</li>
+            <li>150g Schlagobers</li>
+            <li>2 Löffel Zitronensaft</li>
+            <li>1 Packung Vanillezucker</li>
+        </ul>
+                        <h2>Zubereitung</h2>
+        <div class="steps">
+            <div class="step"><div class="step-title">Boden vorbereiten</div><div>Butterkekse fein zerkleinern und mit den Butter in einem Topf vermischen und durchkneten, danach mit dieser Mischung die Backform auskleiden.
+In den Kühlschrank stellen.</div></div>
+            <div class="step"><div class="step-title">Saure Sahne</div><div>In einer Schüssel Schlagobers, Joghurt und 2 Löffel Zitronensaft gut verrühren.</div></div>
+            <div class="step"><div class="step-title">Topfenfüllung</div><div>In einer anderen Schüssel Philadelphia, Topfen, Zucker, Vanillezucker mit den Handmixer verrühren. Danach das Ei dazugeben und nochmals cremig verrühren.
+Von der sauren Sahne 170g dazugeben und verrühren, den Rest zur Seite stellen.</div></div>
+            <div class="step"><div class="step-title">Torte backen</div><div>Ofen auf 165°C Ober/Unterhitze erhitzen.
+Die Form aus dem Kühlschrank nehmen und die Topfencreme einfüllen, danach kommt die Torte für 1h in den Ofen.
+Nach 1h die Torte aus dem Ofen nehmen, 2-3 Löffen der sauren Sahne oben verteilen und sofort in den Kühlschrank geben.Nach 1h die restliche saure Sahne oben verteilen und dann für mind. 10h in den Kühlschrank geben.</div></div>
+        </div>
+                
+                
+                        <div class="source">Quelle: https://www.tavolartegusto.it/ricetta/new-york-cheesecake/</div>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

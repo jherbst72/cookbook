@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vanilleeis",
+  "recipeIngredient": [
+    "300ml Schlagobers",
+    "75ml Milch",
+    "3 St. Eigelb",
+    "90g Staubzucker",
+    "1 St Vanillestange"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "In einem Topf die Sahne mit der Milch, den Vanillekörnchen mitsamt der ausgekratzten Vanilleschote langsam erwärmen, 10 min ziehen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "300ml Schlagobers"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "75ml Milch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3 St. Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "90g Staubzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 St Vanillestange"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Die Eigelbe mit dem Zucker in einer Schüssel verrühren. Die Eiermasse über dem heißen Wasserbad mit den Schneebesen des Handrührgeräts dickschaumig aufschlagen.",
+      "stepTitle": "",
+      "stepDescription": "<p>Die Eigelbe mit dem Zucker in einer Schüssel verrühren. Die Eiermasse über dem heißen Wasserbad mit den Schneebesen des Handrührgeräts dickschaumig aufschlagen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Die Vanilleschote aus der heißen Sahne entfernen und 5 EL heißes Vanilleobers unter die Eigelb-Creme rühren.",
+      "stepTitle": "",
+      "stepDescription": "<p>Die Vanilleschote aus der heißen Sahne entfernen und 5 EL heißes Vanilleobers unter die Eigelb-Creme rühren.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Nach und nach das ganze Vanilleobers unter ständigem Rühren dazugeben, bis die Mischung dicklich ist.",
+      "stepTitle": "",
+      "stepDescription": "<p>Nach und nach das ganze Vanilleobers unter ständigem Rühren dazugeben, bis die Mischung dicklich ist.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "In eine Schüssel mit Eiswürfeln stellen und gelegentlich umrühren.",
+      "stepTitle": "",
+      "stepDescription": "<p>In eine Schüssel mit Eiswürfeln stellen und gelegentlich umrühren.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Wenn diese Creme richtig kalt ist, in der Eismaschine 25 min zu Eis rühren.",
+      "stepTitle": "",
+      "stepDescription": "<p>Wenn diese Creme richtig kalt ist, in der Eismaschine 25 min zu Eis rühren.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Nachtisch"
+  ],
+  "recipeYield": "4 ",
+  "dateModified": "2025-07-08T18:44:03.000Z"
+}

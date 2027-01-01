@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Haselnusskuchen",
+  "recipeIngredient": [
+    "200g Butter",
+    "200g Zucker",
+    "4 Eier",
+    "200g Mehl",
+    "1 Päckchen Backpulver",
+    "200g Haselnüsse",
+    "1 TL Zimt",
+    "100ml Milch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Teig vorbereiten",
+      "text": "Butter und Zucker cremig rühren.\nEier einzeln hinzufügen.\nMehl, Backpulver, Nüsse und Zimt mischen und abwechselnd mit der Milch unterrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Teig in eine gefettete Form füllen und bei 180 °C ca. 50 Minuten backen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Abkühlen lassen",
+      "text": "Den Kuchen aus der Form lösen und vollständig auskühlen lassen."
+    }
+  ],
+  "recipeYield": "4 ",
+  "cookTime": "PT50M",
+  "totalTime": "PT50M",
+  "dateModified": "2025-07-08T16:44:05.000Z",
+  "disambiguatingDescription": "Kastenform 30cm"
+}

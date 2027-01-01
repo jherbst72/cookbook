@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Linzer Augen",
+  "recipeIngredient": [
+    "300g Mehl",
+    "100g Staubzucker",
+    "1 Eigelb",
+    "200g Butter (zimmerwarm, in Stücke geschnitten)",
+    "1 Pkg Vanillezucker",
+    "Salz",
+    "Zitronenschale (gerieben)",
+    "Ribiselmarmelade (zum Füllen)",
+    "Staubzucker (zum Bestreuen)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Für den Mürbteig Mehl und Staubzucker versieben und mit den anderen Zutaten schnell zu einem geschmeidigen Teig verkneten. In Frischhaltefolie einschlagen und für ca. 1 Stunde im Kühlschrank ruhen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "300g Mehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Staubzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Eigelb"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "200g Butter (zimmerwarm, in Stücke geschnitten)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Pkg Vanillezucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Zitronenschale (gerieben)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Ribiselmarmelade (zum Füllen)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Staubzucker (zum Bestreuen)"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Ein Backblech mit Backpapier auslegen und das Backrohr auf 200 °C vorheizen.",
+      "stepTitle": "Schritt 2",
+      "stepDescription": "<p>Ein Backblech mit Backpapier auslegen und das Backrohr auf 200 °C vorheizen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Den Teig auf einer bemehlten Arbeitsfläche dünn ausrollen. Mit einem runden, gewellten Keksaustecher große Kreise ausstechen. In die Hälfte der Kreise je drei kleine Sterne ausstechen.",
+      "stepTitle": "Schritt 3",
+      "stepDescription": "<p>Den Teig auf einer bemehlten Arbeitsfläche dünn ausrollen. Mit einem runden, gewellten Keksaustecher große Kreise ausstechen. In die Hälfte der Kreise je drei kleine Sterne ausstechen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Auf das Backblech legen und ungefähr 10 Minuten backen. Danach auskühlen lassen.",
+      "stepTitle": "Schritt 4",
+      "stepDescription": "<p>Auf das Backblech legen und ungefähr 10 Minuten backen. Danach auskühlen lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Die Marmelade glattrühren und die Kreise ohne Löcher damit bestreichen. Die anderen Kekse daraufsetzen. Vor dem Servieren die Linzer Augen mit Staubzucker bestreuen.",
+      "stepTitle": "Schritt 5",
+      "stepDescription": "<p>Die Marmelade glattrühren und die Kreise ohne Löcher damit bestreichen. Die anderen Kekse daraufsetzen. Vor dem Servieren die Linzer Augen mit Staubzucker bestreuen.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Kekse"
+  ],
+  "recipeYield": "90 Kekse",
+  "cookTime": "PT1H",
+  "totalTime": "PT1H",
+  "isBasedOn": "ichkoche.at",
+  "dateModified": "2025-07-08T19:13:19.000Z",
+  "disambiguatingDescription": "Tipp\nWer möchte, kann für die Linzer Augen natürlich auch eine andere Marmelade verwenden."
+}

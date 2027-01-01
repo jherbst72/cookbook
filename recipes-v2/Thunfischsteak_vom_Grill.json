@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thunfischsteak vom Grill",
+  "recipeIngredient": [
+    "800g Thunfisch",
+    "grober schwarzer Pfeffer",
+    "grobes Meersalz",
+    "2 Knoblauchzehen",
+    "1 Limette",
+    "Olivenöl",
+    "1 Bund Frühlingszwiebeln"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Zunächst tupft man den Thunfisch mit Küchenrolle gut ab. Sofern du den Fisch am Stück gekauft hast, schneidest du nun 4 schöne Steaks &agrave; 200 g in etwa 2-3 cm Dicke daraus. Dann kannst du den Grill schon mal auf 280-300 Grad direkte Hitze vorheizen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "800g Thunfisch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "grober schwarzer Pfeffer"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "grobes Meersalz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "2 Knoblauchzehen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Limette"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Olivenöl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Bund Frühlingszwiebeln"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Da ich den schönen Geschmack des Thunfischs nicht verfälschen will, mariniere ich die Steaks vorher nicht. Leg die Steaks auf das Grillrost und schließe den Deckel. Pro Seite grillst du den Thunfisch für ca. 60 Sekunden auf direkter Hitze. Der Fisch sollte nun ein richtig schönes Grillmuster bekommen haben. Anschließend lässt du den Thunfisch noch 2 Minuten bei indirekter Hitze (140 Grad) ruhen und ziehen.",
+      "stepTitle": "Schritt 2",
+      "stepDescription": "<p>Da ich den sch&ouml;nen Geschmack des Thunfischs nicht verf&auml;lschen will, mariniere ich die Steaks vorher nicht. Leg die Steaks auf das Grillrost und schlie&szlig;e den Deckel. Pro Seite grillst du den Thunfisch f&uuml;r ca. 60 Sekunden auf direkter Hitze. Der Fisch sollte nun ein richtig sch&ouml;nes Grillmuster bekommen haben. Anschlie&szlig;end l&auml;sst du den Thunfisch noch 2 Minuten bei indirekter Hitze (140 Grad) ruhen und ziehen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Während der Fisch noch ruht, presst du eine Limette und vermischst den Saft mit 2-3 Esslöffeln Olivenöl. Ich habe bewusst eine Limette und keine Zitrone gewählt, da die Säure der Limette nicht so intensiv ist wie die einer Zitrone. Dann schälst du den Knoblauch, hackst Ihn in feine Stücke und gibst Ihn ebenfalls zu dem Öl. Die Frühlingszwiebeln schneidest du in feine Röllchen.",
+      "stepTitle": "Schritt 3",
+      "stepDescription": "<p>Während der Fisch noch ruht, presst du eine Limette und vermischst den Saft mit 2-3 Esslöffeln Olivenöl. Ich habe bewusst eine Limette und keine Zitrone gewählt, da die Säure der Limette nicht so intensiv ist wie die einer Zitrone. Dann schälst du den Knoblauch, hackst Ihn in feine Stücke und gibst Ihn ebenfalls zu dem Öl. Die Frühlingszwiebeln schneidest du in feine Röllchen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Dein Fisch ist jetzt fertig und kann vom Grill genommen werden. Zum Abschluss noch etwas groben Pfeffer uns grobes Salz darüber und ein Löffel deiner Olivenölmixtur sowie eine handvoll von den geschnittenen Frühlingszwiebeln.",
+      "stepTitle": "Schritt 4",
+      "stepDescription": "<p>Dein Fisch ist jetzt fertig und kann vom Grill genommen werden. Zum Abschluss noch etwas groben Pfeffer uns grobes Salz darüber und ein Löffel deiner Olivenölmixtur sowie eine handvoll von den geschnittenen Frühlingszwiebeln.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Perfekt dazu passt unser gegrillter Spargel, ein Grillgemüse oder einfach ein grüner Blattsalat. Ich wünsche viel Spaß beim Nachgrillen und guten Appetit.",
+      "stepTitle": "Schritt 5",
+      "stepDescription": "<p>Perfekt dazu passt unser gegrillter Spargel, ein Grillgemüse oder einfach ein grüner Blattsalat. Ich wünsche viel Spaß beim Nachgrillen und guten Appetit.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "description": "Eine leckere  und gesunde Alternative zum üblichen Steak oder Pute.",
+  "recipeYield": "4 ",
+  "prepTime": "PT1H10M",
+  "cookTime": "PT1H5M",
+  "totalTime": "PT2H15M",
+  "isBasedOn": "grillkameraden.de",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

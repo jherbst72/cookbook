@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pizza flaumig",
+  "recipeIngredient": [
+    "1000g Weizenmehl Type 00",
+    "25g Salz",
+    "1.5g Germ",
+    "620ml Wasser"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Hefe in Wasser auflösen, dann die Hälfte vom Mehl dazugeben und alles verrühren. \nDann Salz dazugeben, ebenfalls kurz verrühren lassen. \nErst dann restliches Mehl dazugeben und 15 Minuten in einer Knetmaschine kneten lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Stockgare",
+      "text": "Den gekneteten Teig als Ganzes abgedeckt 1h ruhen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Stückgare",
+      "text": "Teig portionieren in 280g Teiglinge, auf Spannung bringen und dann mind. 12h (max 24h) in einer Pizzabox in den Kühlschrank stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "4h vor Zubereitung Pizzabox aus dem Kühlschrank nehmen und Teiglinge darin anwärmen lassen.\nDanach Pizza zubereiten."
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "6 ",
+  "dateModified": "2026-08-08T20:08:42.000Z"
+}

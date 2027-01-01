@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Wurzelbrot",
+  "recipeIngredient": [
+    "500g Wasser (22°C)",
+    "490g Weizenmehl 700",
+    "200g Roggenmehl 960",
+    "5g Backhefe",
+    "15g Salz"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Teig",
+      "text": "Für den Hauptteig, bis auf das Salz alle Zutaten in eine Misch- schüssel geben und 8 Minuten langsam mischen. Danach das Salz hinzufügen und den Teig etwas schneller 3 Minuten auskneten. Den fertigen Teig in eine geölte Teigwanne geben und zugedeckt bei Raumtemperatur 30 Minuten rasten lassen. Danach den Teig mit nassen Händen falten, wieder zudecken und im Kühlschrank bei 4-8° C 12-24 Stunden reifen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufarbeitung Wurzelbrot",
+      "text": "Den Teig aus dem Kühlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfläche geben. Den Teig an der Oberseite leicht bemehlen, vorsichtig zu einem Rechteck ziehen und in 4 gleich große Stücke abstechen. Die Teiglinge zu Wurzelbroten verdrehen, auf ein mit Backpapier ausgelegtes Blech setzen und für 30 Minuten entspannen lassen.\n \nTipp\nDie Brote können auch beliebig bestreut werden. Dazu die ver- drehten Wurzelbrote mit Wasser absteichen und in die Streumischung tauchen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufarbeitung Weizenlaibe",
+      "text": "Den Teig aus dem Kühlschrank geben mit Roggenmehl bemehlen und auf eine ebenfalls leicht bemehlte Arbeitsfläche geben. Den Teig in zwei gleich große Stücke teilen und zu Laiben falten. Die Laibe mit dem Schluss nach unten in bemehlte Gärkörbe geben und 45-90 Minuten zur Gare stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen Wurzelbrote",
+      "text": "Das Backrohr auf 230° C vorheizen, das Blech einschieben und gut beschwaden. Die Wurzelbrote ca. 20-24 Minuten goldbraun ausbacken."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen Weizenlaibe",
+      "text": "Das Backrohr mitsamt Brotbacktopf auf 230° C aufheizen. Den ersten der Laibe in den heißen Topf geben und mit geschlosse nen Deckel 15 und mit geöffneten Deckel weitere 10-15 Minuten backen.\nDa der Teig aufgrund der Reifung im Kühlschrank recht langsam ist, können die Brote ohne weiters hintereinander gebacken werden."
+    }
+  ],
+  "recipeCategory": [
+    "Brot und Gebäck"
+  ],
+  "keywords": "Backen, Brot",
+  "recipeYield": "4 Wurzelbrote",
+  "cookTime": "PT1H",
+  "totalTime": "PT13H",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

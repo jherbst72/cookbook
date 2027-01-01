@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pizza flaumig",
+  "recipeIngredient": [
+    "1000g Weizenmehl Type 00",
+    "25g Salz",
+    "1.5g Germ",
+    "620ml Wasser"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Hefe in Wasser auflösen, dann die Hälfte vom Mehl dazugeben und alles verrühren. \nDann Salz dazugeben, ebenfalls kurz verrühren lassen. \nErst dann restliches Mehl dazugeben und 15 Minuten in einer Knetmaschine kneten lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "1000g Weizenmehl Type 00"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "25g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1.5g Germ"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "620ml Wasser"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Stockgare",
+      "text": "Den gekneteten Teig als Ganzes abgedeckt 1h ruhen lassen.",
+      "stepTitle": "Stockgare",
+      "stepDescription": "<p>Den gekneteten Teig als Ganzes abgedeckt 1h ruhen lassen.&nbsp;</p>",
+      "time": 60,
+      "ingredients": [],
+      "cookingUtensils": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Stückgare",
+      "text": "Teig portionieren in 280g Teiglinge, auf Spannung bringen und dann mind. 12h (max 24h) in einer Pizzabox in den Kühlschrank stellen.",
+      "stepTitle": "Stückgare",
+      "stepDescription": "<p>Teig portionieren in 280g Teiglinge, auf Spannung bringen und dann mind. 12h (max 24h) in einer Pizzabox in den K&uuml;hlschrank stellen.</p>",
+      "time": 720,
+      "ingredients": [],
+      "cookingUtensils": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "4h vor Zubereitung Pizzabox aus dem Kühlschrank nehmen und Teiglinge darin anwärmen lassen.\nDanach Pizza zubereiten.",
+      "stepTitle": "",
+      "stepDescription": "<p>4h vor Zubereitung Pizzabox aus dem K&uuml;hlschrank nehmen und Teiglinge darin anw&auml;rmen lassen.</p>\n<p>Danach Pizza zubereiten.</p>",
+      "time": 0,
+      "ingredients": [],
+      "cookingUtensils": []
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "6 ",
+  "dateModified": "2026-08-08T20:08:42.000Z"
+}

@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rindsrouladen",
+  "recipeIngredient": [
+    "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)",
+    "100g Zwiebeln",
+    "Salz",
+    "Pfeffer, schwarz, gemahlen",
+    "Estragonsenf zum Bestreichen",
+    "4 EL Öl zum Anbraten",
+    "Mehl zum Bestauben",
+    "1 EL Tomatenmark",
+    "0.75L Wasser oder Rindsuppe",
+    "10 Pfefferkörner",
+    "1 Lorbeerblatt",
+    "FÜR DIE FÜLLE",
+    "50g Karotten, geschält",
+    "50g Gelbe Rüben, geschält",
+    "80g Selchspeck",
+    "50g Essiggurken",
+    "FÜR DIE SAUCE",
+    "0.2L Sauerrahm",
+    "1 EL Estragonsenf",
+    "20g Mehl, glatt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Rindschnitzel zwischen Frischhaltefolie plattieren.\nKarotten, Gelbe Rüben, Speck und Essiggurken in ca. 4 mm dicke Streifen schneiden.\nZwiebeln schälen, in grobe Würfel schneiden.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Zwiebeln"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Pfeffer, schwarz, gemahlen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Estragonsenf zum Bestreichen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "4 EL Öl zum Anbraten"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Mehl zum Bestauben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 EL Tomatenmark"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.75L Wasser oder Rindsuppe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "10 Pfefferkörner"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Lorbeerblatt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "FÜR DIE FÜLLE"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Karotten, geschält"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Gelbe Rüben, geschält"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "80g Selchspeck"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "50g Essiggurken"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "FÜR DIE SAUCE"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.2L Sauerrahm"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 EL Estragonsenf"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "20g Mehl, glatt"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "So wird es gemacht",
+      "text": "Fleisch salzen, pfeffern, mit Senf bestreichen.\nMit Speck-, Gurkerln- und Wurzelstreifen belegen.\nEinrollen und fixieren.\nÖl erhitzen, Fleisch rundum anbraten, aus dem Topf heben Zwiebeln im Ol rosten. Mehl ein- rühren, braun rösten. Tomatenmark beigeben, rösten, mit Flüssigkeit aufgießen.\nRouladen in den kochenden Saft legen\nGewürze beigeben, zugedeckt im heißen Rohr bei 180 °C ca. 1&frac12; Stunden weich dunsten.\nRouladen aus der Sauce heben. Zahnstocher, Spagat etc. entfernen. warm stellen.\nSenf und Mehl verrühren, in die kochende Sauce rühren.\nSauce aufkochen, Rouladen einlegen, ziehen lassen.",
+      "stepTitle": "So wird es gemacht",
+      "stepDescription": "<ol>\n<li>Fleisch salzen, pfeffern, mit Senf bestreichen.</li>\n<li>Mit Speck-, Gurkerln- und Wurzelstreifen belegen.</li>\n<li>Einrollen und fixieren.</li>\n<li>&Ouml;l erhitzen, Fleisch rundum anbraten, aus dem Topf heben Zwiebeln im Ol rosten. Mehl ein- r&uuml;hren, braun r&ouml;sten. Tomatenmark beigeben, r&ouml;sten, mit Fl&uuml;ssigkeit aufgie&szlig;en.</li>\n<li>Rouladen in den kochenden Saft legen</li>\n<li>Gew&uuml;rze beigeben, zugedeckt im hei&szlig;en Rohr bei 180 &deg;C ca. 1&frac12; Stunden weich dunsten.</li>\n<li>Rouladen aus der Sauce heben. Zahnstocher, Spagat etc. entfernen. warm stellen.</li>\n<li>Senf und Mehl verr&uuml;hren, in die kochende Sauce r&uuml;hren.</li>\n<li>Sauce aufkochen, Rouladen einlegen, ziehen lassen.</li>\n</ol>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "4 ",
+  "dateModified": "2025-07-08T17:13:03.000Z"
+}

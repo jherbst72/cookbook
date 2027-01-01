@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Erdbeerkuchen mit Vanillecreme",
+  "recipeIngredient": [
+    "5 Stk Eier",
+    "150g Zucker",
+    "150g Mehl",
+    "1 Vanillezucker",
+    "1 Msp Backpulver",
+    "500g Erdbeeren",
+    "100g Butter",
+    "70g Staubzucker",
+    "Tortengelee (rot)",
+    "1 Vanillepuddingpulver"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Für den Erdbeerkuchen mit Vanillecreme erst den Biskuitteig zubereiten.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "5 Stk Eier"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Zucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "150g Mehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Vanillezucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Msp Backpulver"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "500g Erdbeeren"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "70g Staubzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Tortengelee (rot)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Vanillepuddingpulver"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Für den Biskuitteig die Eier trennen.\nDas Eiklar zu Schnee aufschlagen.\nDie Dotter mit Zucker schaumig schlagen und das Ganze mit Mehl, Backpulver und den Schnee unterheben.",
+      "stepTitle": "Schritt 2",
+      "stepDescription": "<p>F&uuml;r den Biskuitteig die Eier trennen.</p>\n<p>Das Eiklar zu Schnee aufschlagen.</p>\n<p>Die Dotter mit Zucker schaumig schlagen und das Ganze mit Mehl, Backpulver und den Schnee unterheben.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Bei 180 °C Ober- und Unterhitze 35 Minuten backen.\nFür die Creme den Vanillepudding nach Packungsanleitung zubereiten und erkalten lassen.",
+      "stepTitle": "Schritt 3",
+      "stepDescription": "<p>Bei 180 &deg;C Ober- und Unterhitze 35 Minuten backen.</p>\n<p>F&uuml;r die Creme den Vanillepudding nach Packungsanleitung zubereiten und erkalten lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Die Butter mit dem Staubzucker schaumig schlagen und den Pudding unterrühren. Die Creme auf dem Biskuitboden verteilen und fest werden lassen.",
+      "stepTitle": "Schritt 4",
+      "stepDescription": "<p>Die Butter mit dem Staubzucker schaumig schlagen und den Pudding unterr&uuml;hren. Die Creme auf dem Biskuitboden verteilen und fest werden lassen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Auf der festen Creme halbierte Erdbeeren verteilen und mit rotem Tortengelee überziehen. Denn Erdbeerkuchen mit Vanillecreme mit Schlagobers servieren.",
+      "stepTitle": "Schritt 5",
+      "stepDescription": "<p>Auf der festen Creme halbierte Erdbeeren verteilen und mit rotem Tortengelee überziehen. Denn Erdbeerkuchen mit Vanillecreme mit Schlagobers servieren.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Nachtisch"
+  ],
+  "recipeYield": "10 ",
+  "cookTime": "PT1H",
+  "totalTime": "PT1H",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "146 g",
+    "fatContent": "7 g",
+    "proteinContent": "9 g",
+    "sugarContent": "10 g"
+  },
+  "isBasedOn": "ichkoche.at",
+  "dateModified": "2025-07-08T17:13:19.000Z",
+  "disambiguatingDescription": "Tipp\nWer möchte streut noch ein paar gehackte Pistazienkerne über den Erdbeerkuchen mit Vanillecreme."
+}

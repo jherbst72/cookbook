@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lebkuchen",
+  "recipeIngredient": [
+    "750g Roggenmehl",
+    "250g Gelbzucker",
+    "300g Honig",
+    "100g Nüsse gerieben",
+    "100g Orangat, Zitronat, Aranzini fein gerieben",
+    "1.5 EL Lebkuchengewürz",
+    "0.5 TL Zimt",
+    "0.5 EL Natron",
+    "0.5 Zitronen- und Orangen (Saft+Schale)",
+    "4 Eier"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Alle Zutaten zusammenmischen und zu festen Teig kneten.\n2 Tage in Klarsichtfolie im Kühlschrank rasten lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "750g Roggenmehl"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Gelbzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "300g Honig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Nüsse gerieben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "100g Orangat, Zitronat, Aranzini fein gerieben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1.5 EL Lebkuchengewürz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.5 TL Zimt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.5 EL Natron"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.5 Zitronen- und Orangen (Saft+Schale)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "4 Eier"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Teig nicht zu dünn ausrollen, Formen ausstechen und auf Backpapier legen.\nDanach bei 190°C Heissluft ca 5 Minuten (hell) backen.",
+      "stepTitle": "",
+      "stepDescription": "<p>Teig nicht zu d&uuml;nn ausrollen, Formen ausstechen und auf Backpapier legen.</p>\n<p>Danach bei 190&deg;C Heissluft ca 5 Minuten (hell) backen.</p>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Kekse"
+  ],
+  "recipeYield": "2 kg",
+  "dateModified": "2026-12-10T17:12:16.000Z"
+}

@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rindsrouladen",
+  "recipeIngredient": [
+    "4 Rindsschnitzel (Hieferscherzel oder Ortschwanzel)",
+    "100g Zwiebeln",
+    "Salz",
+    "Pfeffer, schwarz, gemahlen",
+    "Estragonsenf zum Bestreichen",
+    "4 EL Öl zum Anbraten",
+    "Mehl zum Bestauben",
+    "1 EL Tomatenmark",
+    "0.75L Wasser oder Rindsuppe",
+    "10 Pfefferkörner",
+    "1 Lorbeerblatt",
+    "FÜR DIE FÜLLE",
+    "50g Karotten, geschält",
+    "50g Gelbe Rüben, geschält",
+    "80g Selchspeck",
+    "50g Essiggurken",
+    "FÜR DIE SAUCE",
+    "0.2L Sauerrahm",
+    "1 EL Estragonsenf",
+    "20g Mehl, glatt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Rindschnitzel zwischen Frischhaltefolie plattieren.\nKarotten, Gelbe Rüben, Speck und Essiggurken in ca. 4 mm dicke Streifen schneiden.\nZwiebeln schälen, in grobe Würfel schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "So wird es gemacht",
+      "text": "Fleisch salzen, pfeffern, mit Senf bestreichen.\nMit Speck-, Gurkerln- und Wurzelstreifen belegen.\nEinrollen und fixieren.\nÖl erhitzen, Fleisch rundum anbraten, aus dem Topf heben Zwiebeln im Ol rosten. Mehl ein- rühren, braun rösten. Tomatenmark beigeben, rösten, mit Flüssigkeit aufgießen.\nRouladen in den kochenden Saft legen\nGewürze beigeben, zugedeckt im heißen Rohr bei 180 °C ca. 1&frac12; Stunden weich dunsten.\nRouladen aus der Sauce heben. Zahnstocher, Spagat etc. entfernen. warm stellen.\nSenf und Mehl verrühren, in die kochende Sauce rühren.\nSauce aufkochen, Rouladen einlegen, ziehen lassen."
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "4 ",
+  "dateModified": "2025-07-08T17:13:03.000Z"
+}

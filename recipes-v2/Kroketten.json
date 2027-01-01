@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kroketten",
+  "recipeIngredient": [
+    "500g mehlige Kartoffeln, gekocht, passiert",
+    "3 Dotter",
+    "20g Butter",
+    "Salz",
+    "Muskatnuss, gerieben",
+    "Fett zum Frittieren",
+    "Mehl, glatt",
+    "Ei, verschlagen",
+    "Semmelbrösel"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Heiße, passierte Kartoffeln am Herd mit Dotter, Butter und Gewürzen vermischen bis die Masse bindet.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "500g mehlige Kartoffeln, gekocht, passiert"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "3 Dotter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "20g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Muskatnuss, gerieben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Fett zum Frittieren"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Mehl, glatt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Ei, verschlagen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Semmelbrösel"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Zubereitung ",
+      "text": "Masse mit einem Spritzsack ohne Tülle auf eine bemehlte Arbeits- fläche spritzen und in ca. 5 cm lange Stücke schneiden.\nIn Mehl, Ei und Semmelbröseln panieren.\nSchwimmend in heißem Öl bei 170 °C knusprig backen.",
+      "stepTitle": "Zubereitung ",
+      "stepDescription": "<ol>\n<li>Masse mit einem Spritzsack ohne T&uuml;lle auf eine bemehlte Arbeits- fl&auml;che spritzen und in ca. 5 cm lange St&uuml;cke schneiden.</li>\n<li>In Mehl, Ei und Semmelbr&ouml;seln panieren.</li>\n<li>Schwimmend in hei&szlig;em &Ouml;l bei 170 &deg;C knusprig backen.</li>\n</ol>",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "description": "1kg erdäpfel = ca 55 kroketten",
+  "recipeCategory": [
+    "Beilage"
+  ],
+  "recipeYield": "500 Gramm",
+  "dateModified": "2025-07-08T17:13:03.000Z"
+}

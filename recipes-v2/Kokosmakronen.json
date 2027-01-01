@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kokosmakronen",
+  "recipeIngredient": [
+    "200g Kokosflocken",
+    "4 Stk Eiklar",
+    "1 Prise Salz",
+    "170g Staubzucker",
+    "1 EL Zitronensaft",
+    "0.5 TL Zitronenschale",
+    "40 Stk Backoblaten"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Kokosflocken rösten",
+      "text": "Für die Kokosmakronen zuerst die Kokosflocken in einer beschichteten Pfanne ohne Öl oder Fett ganz kurz goldgelb anrösten - dabei ständig rühren.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "200g Kokosflocken"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Eischnee schlagen",
+      "text": "Danach das Eiklar in einer Schüssel mit einer Prise Salz zu einem sehr steifen Schnee schlagen. Dabei nach und nach den Staubzucker unterrieseln und den Zitronensaft dazugeben.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "4 Stk Eiklar"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 Prise Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "170g Staubzucker"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "1 EL Zitronensaft"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Masse zubereiten",
+      "text": "Nun die abgeriebene Zitronenschale und die Kokosflocken vorsichtig in die Schneemasse unterheben.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "0.5 TL Zitronenschale"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Formen",
+      "text": "Anschließend auf einem mit Backpapier ausgelegten Backblech die Backoblaten verteilen und darauf 1-2 Teelöffel (alternativ mit dem Eisportionierer) kleine Häufchen der Kokosmasse geben.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "40 Stk Backoblaten"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Die Kokosmakronen im vorgeheizten Backofen bei 150 Grad Umluft für rund 10-15 Minuten hellgelb backen und danach vollständig auf dem Blech auskühlen lassen.",
+      "stepTitle": "Backen",
+      "stepDescription": "Die Kokosmakronen im vorgeheizten Backofen bei 150 Grad Umluft für rund 10-15 Minuten hellgelb backen und danach vollständig auf dem Blech auskühlen lassen.",
+      "time": 0,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Kekse"
+  ],
+  "recipeYield": "40 Stücke",
+  "prepTime": "PT20M",
+  "cookTime": "PT20M",
+  "totalTime": "PT40M",
+  "dateModified": "2026-12-02T17:53:25.000Z"
+}

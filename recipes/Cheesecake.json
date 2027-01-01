@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesecake",
+  "recipeIngredient": [
+    "300g Butterkekse",
+    "150g Butter, flüssig",
+    "250g Philadelphia",
+    "250g Topfen, cremig",
+    "100g Kristallzucker",
+    "1 Ei",
+    "150g Joghurt",
+    "150g Schlagobers",
+    "2 Löffel Zitronensaft",
+    "1 Packung Vanillezucker"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Boden vorbereiten",
+      "text": "Butterkekse fein zerkleinern und mit den Butter in einem Topf vermischen und durchkneten, danach mit dieser Mischung die Backform auskleiden.\nIn den Kühlschrank stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Saure Sahne",
+      "text": "In einer Schüssel Schlagobers, Joghurt und 2 Löffel Zitronensaft gut verrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Topfenfüllung",
+      "text": "In einer anderen Schüssel Philadelphia, Topfen, Zucker, Vanillezucker mit den Handmixer verrühren. Danach das Ei dazugeben und nochmals cremig verrühren.\nVon der sauren Sahne 170g dazugeben und verrühren, den Rest zur Seite stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Torte backen",
+      "text": "Ofen auf 165°C Ober/Unterhitze erhitzen.\nDie Form aus dem Kühlschrank nehmen und die Topfencreme einfüllen, danach kommt die Torte für 1h in den Ofen.\nNach 1h die Torte aus dem Ofen nehmen, 2-3 Löffen der sauren Sahne oben verteilen und sofort in den Kühlschrank geben.Nach 1h die restliche saure Sahne oben verteilen und dann für mind. 10h in den Kühlschrank geben."
+    }
+  ],
+  "description": "16-18cm Backform für hohe Torte, 22cm wird entsprechend weniger hoch.",
+  "recipeCategory": [
+    "Nachtisch"
+  ],
+  "recipeYield": "8 ",
+  "isBasedOn": "https://www.tavolartegusto.it/ricetta/new-york-cheesecake/",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

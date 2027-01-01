@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Erdbeerkuchen mit Vanillecreme",
+  "recipeIngredient": [
+    "5 Stk Eier",
+    "150g Zucker",
+    "150g Mehl",
+    "1 Vanillezucker",
+    "1 Msp Backpulver",
+    "500g Erdbeeren",
+    "100g Butter",
+    "70g Staubzucker",
+    "Tortengelee (rot)",
+    "1 Vanillepuddingpulver"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 1",
+      "text": "Für den Erdbeerkuchen mit Vanillecreme erst den Biskuitteig zubereiten."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 2",
+      "text": "Für den Biskuitteig die Eier trennen.\nDas Eiklar zu Schnee aufschlagen.\nDie Dotter mit Zucker schaumig schlagen und das Ganze mit Mehl, Backpulver und den Schnee unterheben."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 3",
+      "text": "Bei 180 °C Ober- und Unterhitze 35 Minuten backen.\nFür die Creme den Vanillepudding nach Packungsanleitung zubereiten und erkalten lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 4",
+      "text": "Die Butter mit dem Staubzucker schaumig schlagen und den Pudding unterrühren. Die Creme auf dem Biskuitboden verteilen und fest werden lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Schritt 5",
+      "text": "Auf der festen Creme halbierte Erdbeeren verteilen und mit rotem Tortengelee überziehen. Denn Erdbeerkuchen mit Vanillecreme mit Schlagobers servieren."
+    }
+  ],
+  "recipeCategory": [
+    "Nachtisch"
+  ],
+  "recipeYield": "10 ",
+  "cookTime": "PT1H",
+  "totalTime": "PT1H",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "146 cal",
+    "fatContent": "7 g",
+    "proteinContent": "9 g",
+    "sugarContent": "10 g"
+  },
+  "isBasedOn": "ichkoche.at",
+  "dateModified": "2025-07-08T17:13:19.000Z",
+  "disambiguatingDescription": "Tipp\nWer möchte streut noch ein paar gehackte Pistazienkerne über den Erdbeerkuchen mit Vanillecreme."
+}

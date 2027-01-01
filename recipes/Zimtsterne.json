@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zimtsterne",
+  "recipeIngredient": [
+    "3 Eiklar",
+    "1 Prise Salz",
+    "250g Staubzucker",
+    "400g Mandeln (gerieben)",
+    "2 TL Zimt (gemahlen)",
+    "Staubzucker (zum Ausrollen)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Eiklar mit Salz anschlagen, Staubzucker nach und nach einrieseln lassen. Weiter schlagen bis eine dickcremige Masse entsteht. 1/4 der Masse abnehmen und kühl stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Mandeln mit Zimt vermischen und in die restliche Eischneemasse rühren. Mindestens eine Stunde gekühlt rasten lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Backrohr auf 120 &ordm;C Heißluft vorheizen.\nArbeitsfläche mit Staubzucker bestreuen und den Teig darauf auswalken. Sterne ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen. Den Ausstecher dazwischen immer wieder in Staubzucker tauchen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Die beiseite gestellte Eischneemasse mit einem Pinsel auf die Sterne streichen und die Zimtsterne ca. 15 Minuten backen. Darauf achten, dass sie nicht zu braun werden!"
+    }
+  ],
+  "recipeCategory": [
+    "Kekse"
+  ],
+  "recipeYield": "4 ",
+  "cookTime": "PT30M",
+  "totalTime": "PT30M",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "120 cal",
+    "fatContent": "7 g",
+    "proteinContent": "1 g"
+  },
+  "isBasedOn": "ichkoche.at",
+  "dateModified": "2025-07-08T17:13:19.000Z",
+  "disambiguatingDescription": "3. Backrohr auf 120 &ordm;C Heißluft vorheizen.\n4. Arbeitsfläche mit Staubzucker bestreuen und den Teig darauf auswalken. Sterne ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen. Den Ausstecher dazwischen immer wieder in Staubzucker tauchen.\n5. Die beiseite gestellte Eischneemasse mit einem Pinsel auf die Sterne streichen und die Zimtsterne ca. 15 Minuten backen. Darauf achten, dass sie nicht zu braun werden!"
+}

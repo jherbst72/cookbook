@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Einkornbrot – Rezept</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #2c3e50; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .recipe { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden; }
+        .recipe-image { width: 100%; max-height: 400px; object-fit: cover; }
+        .recipe-content { padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 10px; font-size: 28px; }
+        .description { color: #7f8c8d; font-size: 16px; margin-bottom: 20px; }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; padding: 15px; background: #ecf0f1; border-radius: 8px; }
+        .meta-item { font-size: 14px; }
+        .meta-item strong { color: #34495e; }
+        h2 { color: #34495e; font-size: 20px; margin: 25px 0 12px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .ingredients { list-style: none; }
+        .ingredients li { padding: 6px 0; padding-left: 20px; position: relative; }
+        .ingredients li::before { content: '•'; color: #3498db; position: absolute; left: 0; font-weight: bold; }
+        .steps { counter-reset: step; }
+        .step { margin-bottom: 15px; padding-left: 40px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; background: #3498db; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; }
+        .step-title { font-weight: bold; color: #2c3e50; margin-bottom: 4px; }
+        .nutrition { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+        .nutrition-item { background: #ecf0f1; padding: 10px; border-radius: 6px; text-align: center; }
+        .nutrition-item .value { font-size: 18px; font-weight: bold; color: #2c3e50; }
+        .nutrition-item .label { font-size: 12px; color: #7f8c8d; }
+        .notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+        .source { font-size: 13px; color: #95a5a6; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ecf0f1; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Alle Rezepte</a>
+        <article class="recipe">
+            <img src="../images/Einkornbrot.jpg" alt="Einkornbrot" class="recipe-image">
+            <div class="recipe-content">
+                <h1>Einkornbrot</h1>
+                
+                <div class="meta"><span class="meta-item"><strong>Portionen:</strong> 4 </span></div>
+                        <h2>Zutaten</h2>
+        <ul class="ingredients">
+            <li>700g Einkorn</li>
+            <li>75g Roggensauerteig</li>
+            <li>570g Wasser</li>
+            <li>40g Leinsamen</li>
+            <li>20g Salz</li>
+            <li>Kochstück</li>
+            <li>Vorteig</li>
+            <li>25g Honig</li>
+            <li>3g Hefe</li>
+        </ul>
+                        <h2>Zubereitung</h2>
+        <div class="steps">
+            <div class="step"><div class="step-title">Vorteig</div><div>3-4h 27-28°C reifen lassen</div></div>
+            <div class="step"><div class="step-title">Kochstück</div><div>Alle Zutaten aufkochen lassen bis es eingedickt ist.
+Danach bei 3-4h bei Zimmertemperatur quellen lassen.</div></div>
+            <div class="step"><div class="step-title">Hauptteig</div><div>Alle Zutaten bei kleinster Stufe kneten lassen.
+Falls zu trocken etwas Wasser hinzugeben.
+Danach 25min zugedeckt gehen lassen.</div></div>
+            <div class="step"><div class="step-title">Aufarbeitung</div><div>Grob zu einer Kugel formen und in bemehlten Gärkorb für ca 1h reifen lassen (Volumen soll ich sichtbar vergrößern).</div></div>
+            <div class="step"><div class="step-title">Backen</div><div>Bachofen auf 250°C vorheizen.
+Im Brotbacktopf backen für 15min bei geschlossenen Deckel.
+Dann bei 200°C bei offenen Deckel noch 55min backen.</div></div>
+        </div>
+                
+                
+                
+            </div>
+        </article>
+    </div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lasagne",
+  "recipeIngredient": [
+    "Lasagneteig (S. 151) oder 12 Blatt (250 g) Handelsware",
+    "Käsesauce (siehe unten)",
+    "60g Zwiebeln",
+    "60g Karotten",
+    "60g Knollensellerie",
+    "400g Faschiertes",
+    "400g Tomaten, aus der Dose, mit Saft",
+    "Butter zum Ausstreichen",
+    "2 EL Olivenöl",
+    "2 Knoblauchzehen, gepresst",
+    "Salz",
+    "Pfeffer, gemahlen",
+    "1 Lorbeerblatt",
+    "Oregano",
+    "0.1L Rindsuppe oder Wasser",
+    "6 EL Parmesan, gerieben, zum Bestreuen",
+    "1 EL Tomatenmark"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "1. Olivenöl erhitzen, Zwiebeln beigeben, hell rösten, Knoblauch, Karotten und Selleriewürfel kurz mitrösten."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "2. Faschiertes beigeben, mit Salz, Pfeffer und Oregano würzen, kurz rösten."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "3. Tomatenmark einrühren, Tomaten hinzufügen, mit Tomatensaft und Suppe (Wasser) aufgießen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "4. Zugedeckt ca. ½ Stunde dünsten, nach Bedarf Tomatensaft und Suppe (Wasser) zugießen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "5. Formboden mit wenig Kasesauce bestreichen, mit Teigblättern auslegen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "6. Abwechselnd Käse- und Fleischsauce einstreichen, mit Nudel- blättern bedecken."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "7. Vorgang wiederholen, bis alle Zutaten verbraucht sind. Die obers Schicht sind Nudelblätter."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "8. Mit Käsesauce bestreichen, mit geriebenem Parmesan bestreuen und mit Butterflocken belegen. Im vorgeheizten Rohr backen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Backen:"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "2. Schiene von unten, 200°C Umluft Backdauer: ca. 25 Minuten"
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "keywords": "Pasta, Lasagne, Italienisch",
+  "recipeYield": "6 ",
+  "dateModified": "2025-10-04T17:04:50.000Z"
+}

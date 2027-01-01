@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasta al limone – Rezept</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #2c3e50; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .recipe { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden; }
+        .recipe-image { width: 100%; max-height: 400px; object-fit: cover; }
+        .recipe-content { padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 10px; font-size: 28px; }
+        .description { color: #7f8c8d; font-size: 16px; margin-bottom: 20px; }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; padding: 15px; background: #ecf0f1; border-radius: 8px; }
+        .meta-item { font-size: 14px; }
+        .meta-item strong { color: #34495e; }
+        h2 { color: #34495e; font-size: 20px; margin: 25px 0 12px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .ingredients { list-style: none; }
+        .ingredients li { padding: 6px 0; padding-left: 20px; position: relative; }
+        .ingredients li::before { content: '•'; color: #3498db; position: absolute; left: 0; font-weight: bold; }
+        .steps { counter-reset: step; }
+        .step { margin-bottom: 15px; padding-left: 40px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; background: #3498db; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; }
+        .step-title { font-weight: bold; color: #2c3e50; margin-bottom: 4px; }
+        .nutrition { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+        .nutrition-item { background: #ecf0f1; padding: 10px; border-radius: 6px; text-align: center; }
+        .nutrition-item .value { font-size: 18px; font-weight: bold; color: #2c3e50; }
+        .nutrition-item .label { font-size: 12px; color: #7f8c8d; }
+        .notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+        .source { font-size: 13px; color: #95a5a6; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ecf0f1; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Alle Rezepte</a>
+        <article class="recipe">
+            <img src="../images/Pasta_al_limone.jpg" alt="Pasta al limone" class="recipe-image">
+            <div class="recipe-content">
+                <h1>Pasta al limone</h1>
+                <p class="description">Wer den Geschmack von sonnengereiften Zitronen liebt, wird auch dieses Gericht mögen. Die Zubereitung ist im Handumdrehen erledigt, und das Ergebnis ist ein leichtes, aber geschmacklich intensives Gericht, das besonders in den wärmeren Monaten seine volle Wirkung entfaltet. Zwiebel, Sahne, Zitrone und ein paar Gewürze, mehr braucht es nicht. Dazu ein Glas gut gekühlten Weißwein! Besser und schneller kann ein Feierabend mit einem selbst gekochten Gericht nicht beginnen.</p>
+                <div class="meta"><span class="meta-item"><strong>Portionen:</strong> 4 </span><span class="meta-item"><strong>Kategorie:</strong> Hauptspeise</span><span class="meta-item"><strong>Gesamtzeit:</strong> PT20M</span></div>
+                        <h2>Zutaten</h2>
+        <ul class="ingredients">
+            <li>500g Linguine</li>
+            <li>400ml frische Sahne</li>
+            <li>1 Zitrone (unbehandelt)</li>
+            <li>1 Zwiebel</li>
+            <li>Olivenöl nativ extra</li>
+            <li>Petersilie (nach Geschmack)</li>
+            <li>Salz (nach Geschmack)</li>
+            <li>Pfeffer (nach Geschmack)</li>
+        </ul>
+                        <h2>Zubereitung</h2>
+        <div class="steps">
+            <div class="step"><div class="step-title">Schritt 1</div><div>Die Zitrone sehr gründlich waschen und mit einer Zester Reibe die gelbe Schale von der Zitrone vorsichtig abreiben. Darauf achten, dass die darunterliegende weiße Haut nicht mit abgerieben wird, da diese Bitterstoffe enthält. Die Zitronenzesten in eine kleine Schüssel geben und Beiseite stellen. Die Zitrone halbieren und den Saft auspressen.</div></div>
+            <div class="step"><div class="step-title">Schritt 2</div><div>Einen großen Topf mit reichlich gesalzenem Wasser zum Kochen bringen und die Pasta darin al dente kochen.</div></div>
+            <div class="step"><div class="step-title">Schritt 3</div><div>Die Zwiebel schälen und grob hacken. Etwas Olivenöl in eine große Pfanne geben und die Zwiebel darin glasig dünsten.</div></div>
+            <div class="step"><div class="step-title">Schritt 4</div><div>Die angeschwitzten Zwiebeln mit der Sahne ablöschen. Den Zitronensaft hinzugeben und unter ständigem Rühren kurz aufkochen lassen.</div></div>
+            <div class="step"><div class="step-title">Schritt 5</div><div>Die Soße in den Becher des Stabmixers geben und gründlich mixen, bis eine schöne, cremige Soße entstanden ist. Anschließend zurück in die Pfanne gießen, etwa die Hälfte der Zitronenzesten hinzugeben, mit Salz und Pfeffer abschmecken und erneut kurz aufkochen lassen. Die Hitze anschließend reduzieren und leicht köcheln lassen, bis die Nudeln gar sind.</div></div>
+            <div class="step"><div class="step-title">Schritt 6</div><div>Die fertige Pasta direkt in die Pfanne abtropfen lassen. Alles gründlich vermischen und kurz ziehen lassen.</div></div>
+            <div class="step"><div class="step-title">Schritt 7</div><div>Letztlich auf tiefe Teller verteilen, mit den restlichen Zitronenzesten und gehackter Petersilie garnieren und heiß servieren.Buon appetito!</div></div>
+        </div>
+                        <h2>Nährwerte (pro 100g)</h2>
+        <div class="nutrition">
+            <div class="nutrition-item"><div class="value">506</div><div class="label">Kalorien</div></div><div class="nutrition-item"><div class="value">43g</div><div class="label">Fett</div></div><div class="nutrition-item"><div class="value">12g</div><div class="label">Protein</div></div><div class="nutrition-item"><div class="value">13g</div><div class="label">Zucker</div></div>
+        </div>
+                
+                        <div class="source">Quelle: italianstylecooking.net</div>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

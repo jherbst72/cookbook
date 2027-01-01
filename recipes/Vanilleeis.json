@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vanilleeis",
+  "recipeIngredient": [
+    "300ml Schlagobers",
+    "75ml Milch",
+    "3 St. Eigelb",
+    "90g Staubzucker",
+    "1 St Vanillestange"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "In einem Topf die Sahne mit der Milch, den Vanillekörnchen mitsamt der ausgekratzten Vanilleschote langsam erwärmen, 10 min ziehen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Die Eigelbe mit dem Zucker in einer Schüssel verrühren. Die Eiermasse über dem heißen Wasserbad mit den Schneebesen des Handrührgeräts dickschaumig aufschlagen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Die Vanilleschote aus der heißen Sahne entfernen und 5 EL heißes Vanilleobers unter die Eigelb-Creme rühren."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Nach und nach das ganze Vanilleobers unter ständigem Rühren dazugeben, bis die Mischung dicklich ist."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "In eine Schüssel mit Eiswürfeln stellen und gelegentlich umrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Wenn diese Creme richtig kalt ist, in der Eismaschine 25 min zu Eis rühren."
+    }
+  ],
+  "recipeCategory": [
+    "Nachtisch"
+  ],
+  "recipeYield": "4 ",
+  "dateModified": "2025-07-08T18:44:03.000Z"
+}

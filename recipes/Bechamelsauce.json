@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bechamelsauce",
+  "recipeIngredient": [
+    "60g Butter",
+    "60g Mehl, glatt",
+    "0.75L Milch",
+    "6 EL Hartkäse, gerieben",
+    "Salz",
+    "Pfeffer, gemahlen",
+    "Muskatnuss, gerieben"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Butter in Topf schmelzen"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Mehl einrühren, farblos anschwitzen, vom Herd nehmen und etwas abkühlen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Milch aufkochen, mit Schneebesen rasch unter mehl butter Gemisch rühren"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "ca. 5 min kochen, mit salz, pfeffer und muskatnuss würzen, käse einrühren"
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "6 ",
+  "dateModified": "2025-10-04T17:17:57.000Z"
+}

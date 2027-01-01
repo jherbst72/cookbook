@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bechamelsauce",
+  "recipeIngredient": [
+    "60g Butter",
+    "60g Mehl, glatt",
+    "0.75L Milch",
+    "6 EL Hartkäse, gerieben",
+    "Salz",
+    "Pfeffer, gemahlen",
+    "Muskatnuss, gerieben"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Butter in Topf schmelzen",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "60g Butter"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "60g Mehl, glatt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "0.75L Milch"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "6 EL Hartkäse, gerieben"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Pfeffer, gemahlen"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "Muskatnuss, gerieben"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Mehl einrühren, farblos anschwitzen, vom Herd nehmen und etwas abkühlen.",
+      "stepTitle": "",
+      "stepDescription": "<p>Mehl einr&uuml;hren, farblos anschwitzen, vom Herd nehmen und etwas abk&uuml;hlen.</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "Milch aufkochen, mit Schneebesen rasch unter mehl butter Gemisch rühren",
+      "stepTitle": "",
+      "stepDescription": "<p>Milch aufkochen, mit Schneebesen rasch unter mehl butter Gemisch r&uuml;hren</p>",
+      "time": 0,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "ca. 5 min kochen, mit salz, pfeffer und muskatnuss würzen, käse einrühren",
+      "stepTitle": "",
+      "stepDescription": "<p>ca. 5 min kochen, mit salz, pfeffer und muskatnuss w&uuml;rzen, k&auml;se einr&uuml;hren</p>",
+      "time": 5,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "6 ",
+  "dateModified": "2025-10-04T17:17:57.000Z"
+}

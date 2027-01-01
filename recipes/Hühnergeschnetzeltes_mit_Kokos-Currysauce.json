@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hühnergeschnetzeltes mit Kokos-Currysauce",
+  "recipeIngredient": [
+    "3 EL Currypulver",
+    "3 Stk Knoblauchzehen",
+    "400ml Kokosmilch",
+    "1 Prise Paprikapulver",
+    "500g Hühnerschnitzel",
+    "1 Prise Salz und Pfeffer",
+    "2 TL TK -Kräutermischung",
+    "1 Schuss Zitronenöl",
+    "1 Stk Zwiebel"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "1. Schnitzel in Streifen schneiden. Die Zwiebel und den Knoblauch klein schneiden und in einer größeren Pfanne andünsten bis die Zwiebel glasig werden."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "2. Danach das Fleisch in die Pfanne geben und mit anbraten, bis das Fleisch Bratensaft von sich gegeben hat. Nun das Fleisch mit Salz, Pfeffer und Paprikapulver gut durchwürzen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "3. Anschließend erst ca 200 ml von der Kokosmilch zugeben und zwei EL Currypulver. Wenn nun die Sauce etwas dicker geworden ist, die restliche Kokosmilch dazu und nochmal einen EL Currypulver."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "",
+      "text": "4. Nun zum Schluss kommt die Kräutermischung rein und einen kleinen Schuss Zitronenöl."
+    }
+  ],
+  "recipeCategory": [
+    "Hauptspeise"
+  ],
+  "recipeYield": "3 für Portionen",
+  "dateModified": "2025-07-08T17:13:03.000Z"
+}

@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Selbstgemachte Pommes vom Grill",
+  "recipeIngredient": [
+    "500g Kartoffeln",
+    "3 EL Olivenöl",
+    "2 EL Paprikapulver",
+    "Etwas Salz"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Vorbereitung",
+      "text": "Die Kartoffeln schälen und mit einem scharfen Messer in Streifen schneiden. Anschließend noch einmal die Stärke von den Kartoffeln waschen"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Zubereitung",
+      "text": "Nun die Pommes in einer Grillpfanne oder auf der Grillplatte auf dem Grill mit geschlossenem Deckel circa 30 Minuten goldbraun grillen."
+    }
+  ],
+  "description": "Rustikales veganes Gemüsegericht für Grill-Anfänger und maximal 4 Gäste. Man hat mit einer Vorbereitungszeit von 10 Minuten zu rechnen; die reine Grillzeit beträgt ca. 30 Minuten. Es wird ein/e Pfanne benötigt.",
+  "recipeYield": "4 ",
+  "prepTime": "PT10M",
+  "totalTime": "PT10M",
+  "isBasedOn": "bbqlove.de",
+  "dateModified": "2025-07-08T17:13:19.000Z"
+}

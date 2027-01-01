@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wachauer – Rezept</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #2c3e50; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .recipe { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden; }
+        .recipe-image { width: 100%; max-height: 400px; object-fit: cover; }
+        .recipe-content { padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 10px; font-size: 28px; }
+        .description { color: #7f8c8d; font-size: 16px; margin-bottom: 20px; }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; padding: 15px; background: #ecf0f1; border-radius: 8px; }
+        .meta-item { font-size: 14px; }
+        .meta-item strong { color: #34495e; }
+        h2 { color: #34495e; font-size: 20px; margin: 25px 0 12px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .ingredients { list-style: none; }
+        .ingredients li { padding: 6px 0; padding-left: 20px; position: relative; }
+        .ingredients li::before { content: '•'; color: #3498db; position: absolute; left: 0; font-weight: bold; }
+        .steps { counter-reset: step; }
+        .step { margin-bottom: 15px; padding-left: 40px; position: relative; }
+        .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; background: #3498db; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; }
+        .step-title { font-weight: bold; color: #2c3e50; margin-bottom: 4px; }
+        .nutrition { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+        .nutrition-item { background: #ecf0f1; padding: 10px; border-radius: 6px; text-align: center; }
+        .nutrition-item .value { font-size: 18px; font-weight: bold; color: #2c3e50; }
+        .nutrition-item .label { font-size: 12px; color: #7f8c8d; }
+        .notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px 15px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+        .source { font-size: 13px; color: #95a5a6; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ecf0f1; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #3498db; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Alle Rezepte</a>
+        <article class="recipe">
+            <img src="../images/Wachauer.jpg" alt="Wachauer" class="recipe-image">
+            <div class="recipe-content">
+                <h1>Wachauer</h1>
+                
+                <div class="meta"><span class="meta-item"><strong>Portionen:</strong> 25 </span></div>
+                        <h2>Zutaten</h2>
+        <ul class="ingredients">
+            <li>1000g Weizenmehl</li>
+            <li>1g Hefe</li>
+            <li>190g Wasser (24-28°C)</li>
+            <li>Vorteig</li>
+            <li>400ml Wasser (18°C)</li>
+            <li>20g Salz</li>
+            <li>15g Backhefe</li>
+            <li>8g Gerstenmalz</li>
+        </ul>
+                        <h2>Zubereitung</h2>
+        <div class="steps">
+            <div class="step"><div class="step-title">Vorteig</div><div>Für das Weizenvorteig Mehl, Wasser und Backhefe in einer Schüssel verrühren, gut durchmischen und zugedeckt bei Raumtemperatur für 12h stehen lassen.</div></div>
+            <div class="step"><div class="step-title">Hauptteig</div><div>Für den Hauptteig das Wasser in eine Schüssel geben, Weizenvorteig, Weizenmehl, Salz , Gerstenmalz und Hefe zufügen.
+6 Minuten langsam mischen und 3-4 Minuten schnell auskneten.
+Der Teig sollte sich vom Schüsselrand lösen und eine glatte Oberfläche bekommen. Beim Mischen mit der Küchenmaschine darauf achten, den Teig nicht zu überkneten.
+Die ideale Teigtemeratur nach dem Kneten beträgt 26-28°C.
+Den Teig dann für 50 Minuten bei Raumtemperatur gut zugedeckt ruhen lassen. Während dieser Teigruhe den Teig einmal zusammenstoßen.</div></div>
+            <div class="step"><div class="step-title">Aufbereitung</div><div>Den reifen Teig auf eine mit Roggenmehl 500 bemehlte Arbeitsfläche geben und in 60g schwere Stücke teilen, rundschleifen und abgedeckt für 20 Minuten rasten lassen.
+Nun die Teiglinge in Roggenmehl 500 tauchen und auf einem Bäckertuch oder auf der Rückseite eines Backsimperls schleifen. Der Schluss sollte beim schleifen noch etwas offen bleiben.
+Die Teiglinge mit dem Schluss nach unten auf ein leicht bemehlten Bäckertuch setzten und für 20-40 Minuten zugedeckt aufgehen lassen. Die Teiglinge sollten während dieser Stückgare nicht zu sehr auskühlen.</div></div>
+            <div class="step"><div class="step-title">Backen</div><div>Die fertig aufgegangenen Teiglinge mit dem Schluss nach oben auf ein mit Backpapier ausgelegtes Blech geben, mit Wasser absprühen und im Ofen mit viel Schwaden bei 230°C für 16-18 Minuten backen.</div></div>
+        </div>
+                
+                
+                        <div class="source">Quelle: https://youtu.be/jkWvKBCKJQU</div>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

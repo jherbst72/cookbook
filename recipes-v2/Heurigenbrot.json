@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Heurigenbrot",
+  "recipeIngredient": [
+    "250g Sauerteig",
+    "250g Roggenmehl (Type 960), gesiebt",
+    "250g Weizenmehl (Type 1600)",
+    "15g Brotgewürz",
+    "18g Salz",
+    "15g Hefe",
+    "370g Wasser oder Weißwein (Raumtemperatur)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "name": "Hauptteig",
+      "text": "Für den Hauptteig die Mehle mit dem Sauerteig und allen anderen Zutaten vermengen. Auf langsamster Stufe der Küchenmaschine rund 10 Minuten kneten, bis ein homogener Teig entsteht. Danach mit einem feachten Tuch abgedeckt 30 bis 35 Minuten ruhen lassen.",
+      "itemListElement": [
+        {
+          "@type": "HowToSupply",
+          "name": "250g Sauerteig"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Roggenmehl (Type 960), gesiebt"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "250g Weizenmehl (Type 1600)"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Brotgewürz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "18g Salz"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "15g Hefe"
+        },
+        {
+          "@type": "HowToSupply",
+          "name": "370g Wasser oder Weißwein (Raumtemperatur)"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Aufarbeiten",
+      "text": "Den Teig auf eine bemehlte Arbeitsfläche geben und zum Laib rundwirken (siehe S. 21). Mit dem Schluss nach oben in ein rundes Simperl legen, das vorher mit Roggenmehl bestäubt wurde. Mit einem Tuch abgedeckt 50 bis 60 Minuten an einem warmen Ort (wenn kühler, erhöht sich die Gärzeit) ruhen lassen.",
+      "stepTitle": "Aufarbeiten",
+      "stepDescription": "<p>&nbsp;Den Teig auf eine bemehlte Arbeitsfl&auml;che geben und zum Laib rundwirken (siehe S. 21). Mit dem Schluss nach oben in ein rundes Simperl legen, das vorher mit Roggenmehl best&auml;ubt wurde. Mit einem Tuch abgedeckt 50 bis 60 Minuten an einem warmen Ort (wenn k&uuml;hler, erh&ouml;ht sich die G&auml;rzeit) ruhen lassen.</p>",
+      "time": 50,
+      "ingredients": []
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Backen",
+      "text": "Das Brot aus dem Simperl nehmen, mit dem Schluss nach oben auf ein mit Backtrennpapier ausgelegtes Blech legen. In den auf 250 °C vorgeheizten Backofen schieben, nach 5 Minuten die Backofentüre öffnen und den Schwaden ablassen. Danach bei fallender Hitze auf 180°C in 60 bis 65 Minuten fertig backen. Auf einem Gitterrost abkühlen lassen.",
+      "stepTitle": "Backen",
+      "stepDescription": "<p>Das Brot aus dem Simperl nehmen, mit dem Schluss nach oben auf ein mit Backtrennpapier ausgelegtes Blech legen. In den auf 250 &deg;C vorgeheizten Backofen schieben, nach 5 Minuten die Backofent&uuml;re &ouml;ffnen und den Schwaden ablassen. Danach bei fallender Hitze auf 180&deg;C in 60 bis 65 Minuten fertig backen. Auf einem Gitterrost abk&uuml;hlen lassen.</p>",
+      "time": 70,
+      "ingredients": []
+    }
+  ],
+  "recipeCategory": [
+    "Brot und Gebäck"
+  ],
+  "recipeYield": "1 Laib",
+  "dateModified": "2025-07-08T18:38:00.000Z"
+}
