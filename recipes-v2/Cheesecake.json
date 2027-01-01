@@ -11,8 +11,8 @@
     "1 Ei",
     "150g Joghurt",
     "150g Schlagobers",
-    "2Löffel Zitronensaft",
-    "1Packung Vanillezucker"
+    "2 Löffel Zitronensaft",
+    "1 Packung Vanillezucker"
   ],
   "recipeInstructions": [
     {
@@ -54,11 +54,11 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "2Löffel Zitronensaft"
+          "name": "2 Löffel Zitronensaft"
         },
         {
           "@type": "HowToSupply",
-          "name": "1Packung Vanillezucker"
+          "name": "1 Packung Vanillezucker"
         }
       ]
     },

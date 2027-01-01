@@ -4,10 +4,10 @@
   "name": "Zimtsterne",
   "recipeIngredient": [
     "3 Eiklar",
-    "1Prise Salz",
+    "1 Prise Salz",
     "250g Staubzucker",
     "400g Mandeln (gerieben)",
-    "2TL Zimt (gemahlen)",
+    "2 TL Zimt (gemahlen)",
     "Staubzucker (zum Ausrollen)"
   ],
   "recipeInstructions": [
@@ -22,7 +22,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1Prise Salz"
+          "name": "1 Prise Salz"
         },
         {
           "@type": "HowToSupply",
@@ -34,7 +34,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "2TL Zimt (gemahlen)"
+          "name": "2 TL Zimt (gemahlen)"
         },
         {
           "@type": "HowToSupply",

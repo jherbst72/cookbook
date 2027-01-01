@@ -3,13 +3,13 @@
   "@type": "Recipe",
   "name": "Hühnergeschnetzeltes mit Kokos-Currysauce",
   "recipeIngredient": [
-    "3EL Currypulver",
+    "3 EL Currypulver",
     "3 Stk Knoblauchzehen",
     "400ml Kokosmilch",
-    "1Prise Paprikapulver",
+    "1 Prise Paprikapulver",
     "500g Hühnerschnitzel",
-    "1Prise Salz und Pfeffer",
-    "2TL TK -Kräutermischung",
+    "1 Prise Salz und Pfeffer",
+    "2 TL TK -Kräutermischung",
     "1 Schuss Zitronenöl",
     "1 Stk Zwiebel"
   ],
@@ -21,7 +21,7 @@
       "itemListElement": [
         {
           "@type": "HowToSupply",
-          "name": "3EL Currypulver"
+          "name": "3 EL Currypulver"
         },
         {
           "@type": "HowToSupply",
@@ -33,7 +33,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1Prise Paprikapulver"
+          "name": "1 Prise Paprikapulver"
         },
         {
           "@type": "HowToSupply",
@@ -41,11 +41,11 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1Prise Salz und Pfeffer"
+          "name": "1 Prise Salz und Pfeffer"
         },
         {
           "@type": "HowToSupply",
-          "name": "2TL TK -Kräutermischung"
+          "name": "2 TL TK -Kräutermischung"
         },
         {
           "@type": "HowToSupply",

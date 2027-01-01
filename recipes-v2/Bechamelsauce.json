@@ -6,7 +6,7 @@
     "60g Butter",
     "60g Mehl, glatt",
     "0.75L Milch",
-    "6EL Hartkäse, gerieben",
+    "6 EL Hartkäse, gerieben",
     "Salz",
     "Pfeffer, gemahlen",
     "Muskatnuss, gerieben"
@@ -31,7 +31,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "6EL Hartkäse, gerieben"
+          "name": "6 EL Hartkäse, gerieben"
         },
         {
           "@type": "HowToSupply",

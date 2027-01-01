@@ -4,9 +4,9 @@
   "name": "Knusprige Ofenkartoffeln – Kartoffel Wedges",
   "recipeIngredient": [
     "800g festkochende Kartoffeln",
-    "4EL Olivenöl",
-    "2TL mildes Paprikapulver",
-    "1TL Salz"
+    "4 EL Olivenöl",
+    "2 TL mildes Paprikapulver",
+    "1 TL Salz"
   ],
   "recipeInstructions": [
     {
@@ -20,15 +20,15 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "4EL Olivenöl"
+          "name": "4 EL Olivenöl"
         },
         {
           "@type": "HowToSupply",
-          "name": "2TL mildes Paprikapulver"
+          "name": "2 TL mildes Paprikapulver"
         },
         {
           "@type": "HowToSupply",
-          "name": "1TL Salz"
+          "name": "1 TL Salz"
         }
       ]
     },

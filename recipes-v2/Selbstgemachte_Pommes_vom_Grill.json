@@ -4,8 +4,8 @@
   "name": "Selbstgemachte Pommes vom Grill",
   "recipeIngredient": [
     "500g Kartoffeln",
-    "3EL Olivenöl",
-    "2EL Paprikapulver",
+    "3 EL Olivenöl",
+    "2 EL Paprikapulver",
     "Etwas Salz"
   ],
   "recipeInstructions": [
@@ -20,11 +20,11 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "3EL Olivenöl"
+          "name": "3 EL Olivenöl"
         },
         {
           "@type": "HowToSupply",
-          "name": "2EL Paprikapulver"
+          "name": "2 EL Paprikapulver"
         },
         {
           "@type": "HowToSupply",

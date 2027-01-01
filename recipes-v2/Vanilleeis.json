@@ -7,7 +7,7 @@
     "75ml Milch",
     "3 St. Eigelb",
     "90g Staubzucker",
-    "1St Vanillestange"
+    "1 St Vanillestange"
   ],
   "recipeInstructions": [
     {
@@ -33,7 +33,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1St Vanillestange"
+          "name": "1 St Vanillestange"
         }
       ]
     },

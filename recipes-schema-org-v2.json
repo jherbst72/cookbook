@@ -61,8 +61,8 @@
         "1 Ei",
         "150g Joghurt",
         "150g Schlagobers",
-        "2Löffel Zitronensaft",
-        "1Packung Vanillezucker"
+        "2 Löffel Zitronensaft",
+        "1 Packung Vanillezucker"
       ],
       "recipeInstructions": [
         {
@@ -98,11 +98,11 @@
       "@type": "Recipe",
       "name": "Erdbeerkuchen mit Vanillecreme",
       "recipeIngredient": [
-        "5Stk Eier",
+        "5 Stk Eier",
         "150g Zucker",
         "150g Mehl",
         "1 Vanillezucker",
-        "1Msp Backpulver",
+        "1 Msp Backpulver",
         "500g Erdbeeren",
         "100g Butter",
         "70g Staubzucker",
@@ -238,7 +238,7 @@
         "60g Butter",
         "60g Mehl, glatt",
         "0.75L Milch",
-        "6EL Hartkäse, gerieben",
+        "6 EL Hartkäse, gerieben",
         "Salz",
         "Pfeffer, gemahlen",
         "Muskatnuss, gerieben"
@@ -275,13 +275,13 @@
       "@type": "Recipe",
       "name": "Hühnergeschnetzeltes mit Kokos-Currysauce",
       "recipeIngredient": [
-        "3EL Currypulver",
+        "3 EL Currypulver",
         "3 Stk Knoblauchzehen",
         "400ml Kokosmilch",
-        "1Prise Paprikapulver",
+        "1 Prise Paprikapulver",
         "500g Hühnerschnitzel",
-        "1Prise Salz und Pfeffer",
-        "2TL TK -Kräutermischung",
+        "1 Prise Salz und Pfeffer",
+        "2 TL TK -Kräutermischung",
         "1 Schuss Zitronenöl",
         "1 Stk Zwiebel"
       ],
@@ -318,9 +318,9 @@
       "name": "Knusprige Ofenkartoffeln – Kartoffel Wedges",
       "recipeIngredient": [
         "800g festkochende Kartoffeln",
-        "4EL Olivenöl",
-        "2TL mildes Paprikapulver",
-        "1TL Salz"
+        "4 EL Olivenöl",
+        "2 TL mildes Paprikapulver",
+        "1 TL Salz"
       ],
       "recipeInstructions": [
         {
@@ -406,15 +406,15 @@
         "400g Faschiertes",
         "400g Tomaten, aus der Dose, mit Saft",
         "Butter zum Ausstreichen",
-        "2EL Olivenöl",
+        "2 EL Olivenöl",
         "2 Knoblauchzehen, gepresst",
         "Salz",
         "Pfeffer, gemahlen",
         "1 Lorbeerblatt",
         "Oregano",
         "0.1L Rindsuppe oder Wasser",
-        "6EL Parmesan, gerieben, zum Bestreuen",
-        "1EL Tomatenmark"
+        "6 EL Parmesan, gerieben, zum Bestreuen",
+        "1 EL Tomatenmark"
       ],
       "recipeInstructions": [
         {
@@ -484,9 +484,9 @@
         "300g Honig",
         "100g Nüsse gerieben",
         "100g Orangat, Zitronat, Aranzini fein gerieben",
-        "1.5EL Lebkuchengewürz",
-        "0.5TL Zimt",
-        "0.5EL Natron",
+        "1.5 EL Lebkuchengewürz",
+        "0.5 TL Zimt",
+        "0.5 EL Natron",
         "0.5 Zitronen- und Orangen (Saft+Schale)",
         "4 Eier"
       ],
@@ -573,7 +573,7 @@
         "100g Staubzucker",
         "1 Eigelb",
         "200g Butter (zimmerwarm, in Stücke geschnitten)",
-        "1Pkg Vanillezucker",
+        "1 Pkg Vanillezucker",
         "Salz",
         "Zitronenschale (gerieben)",
         "Ribiselmarmelade (zum Füllen)",
@@ -625,7 +625,7 @@
         "2 Zehe/n Knoblauch",
         "1 Chilischote(n), frisch",
         "500g Tomate(n), passierte",
-        "1Becher Sahne",
+        "1 Becher Sahne",
         "50g Parmesan, frisch gerieben",
         "125g Mozzarella",
         "400g Cherrytomate(n)",
@@ -783,9 +783,9 @@
         "Salz",
         "Pfeffer, schwarz, gemahlen",
         "Estragonsenf zum Bestreichen",
-        "4EL Öl zum Anbraten",
+        "4 EL Öl zum Anbraten",
         "Mehl zum Bestauben",
-        "1EL Tomatenmark",
+        "1 EL Tomatenmark",
         "0.75L Wasser oder Rindsuppe",
         "10 Pfefferkörner",
         "1 Lorbeerblatt",
@@ -796,7 +796,7 @@
         "50g Essiggurken",
         "FÜR DIE SAUCE",
         "0.2L Sauerrahm",
-        "1EL Estragonsenf",
+        "1 EL Estragonsenf",
         "20g Mehl, glatt"
       ],
       "recipeInstructions": [
@@ -822,8 +822,8 @@
       "name": "Selbstgemachte Pommes vom Grill",
       "recipeIngredient": [
         "500g Kartoffeln",
-        "3EL Olivenöl",
-        "2EL Paprikapulver",
+        "3 EL Olivenöl",
+        "2 EL Paprikapulver",
         "Etwas Salz"
       ],
       "recipeInstructions": [
@@ -900,7 +900,7 @@
         "75ml Milch",
         "3 St. Eigelb",
         "90g Staubzucker",
-        "1St Vanillestange"
+        "1 St Vanillestange"
       ],
       "recipeInstructions": [
         {
@@ -1124,10 +1124,10 @@
       "name": "Zimtsterne",
       "recipeIngredient": [
         "3 Eiklar",
-        "1Prise Salz",
+        "1 Prise Salz",
         "250g Staubzucker",
         "400g Mandeln (gerieben)",
-        "2TL Zimt (gemahlen)",
+        "2 TL Zimt (gemahlen)",
         "Staubzucker (zum Ausrollen)"
       ],
       "recipeInstructions": [
@@ -1258,9 +1258,9 @@
         "350g Mehl",
         "1 pgk Backpulver",
         "4 Eier",
-        "1EL Rum",
+        "1 EL Rum",
         "250ml Milch",
-        "3EL Kakaopulver"
+        "3 EL Kakaopulver"
       ],
       "recipeInstructions": [
         {
@@ -1285,9 +1285,9 @@
         "200g Zucker",
         "4 Eier",
         "200g Mehl",
-        "1Päckchen Backpulver",
+        "1 Päckchen Backpulver",
         "200g Haselnüsse",
-        "1TL Zimt",
+        "1 TL Zimt",
         "100ml Milch"
       ],
       "recipeInstructions": [
@@ -1365,9 +1365,9 @@
         "1großes Bund Rucola",
         "350g Hähnchenbrustfilet",
         "4 Knoblauchzehen",
-        "2EL Olivenöl",
+        "2 EL Olivenöl",
         "100g Sahne",
-        "1TL Tomatenmark",
+        "1 TL Tomatenmark",
         "Salz",
         "Chilipulver"
       ],
@@ -1408,8 +1408,8 @@
         "600g Möhre(n) (geschält gewogen)",
         "1 Stück(e) Ingwer (ca. 5 cm lang)",
         "1 Zwiebel(n)",
-        "2EL Butter",
-        "1Liter Gemüsebrühe",
+        "2 EL Butter",
+        "1 Liter Gemüsebrühe",
         "500ml Kokosmilch",
         "Salz und Pfeffer",
         "Sojasauce",
@@ -1490,12 +1490,12 @@
       "name": "Kokosmakronen",
       "recipeIngredient": [
         "200g Kokosflocken",
-        "4Stk Eiklar",
-        "1Prise Salz",
+        "4 Stk Eiklar",
+        "1 Prise Salz",
         "170g Staubzucker",
-        "1EL Zitronensaft",
-        "0.5TL Zitronenschale",
-        "40Stk Backoblaten"
+        "1 EL Zitronensaft",
+        "0.5 TL Zitronenschale",
+        "40 Stk Backoblaten"
       ],
       "recipeInstructions": [
         {

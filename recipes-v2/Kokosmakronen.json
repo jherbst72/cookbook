@@ -4,12 +4,12 @@
   "name": "Kokosmakronen",
   "recipeIngredient": [
     "200g Kokosflocken",
-    "4Stk Eiklar",
-    "1Prise Salz",
+    "4 Stk Eiklar",
+    "1 Prise Salz",
     "170g Staubzucker",
-    "1EL Zitronensaft",
-    "0.5TL Zitronenschale",
-    "40Stk Backoblaten"
+    "1 EL Zitronensaft",
+    "0.5 TL Zitronenschale",
+    "40 Stk Backoblaten"
   ],
   "recipeInstructions": [
     {
@@ -30,11 +30,11 @@
       "itemListElement": [
         {
           "@type": "HowToSupply",
-          "name": "4Stk Eiklar"
+          "name": "4 Stk Eiklar"
         },
         {
           "@type": "HowToSupply",
-          "name": "1Prise Salz"
+          "name": "1 Prise Salz"
         },
         {
           "@type": "HowToSupply",
@@ -42,7 +42,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1EL Zitronensaft"
+          "name": "1 EL Zitronensaft"
         }
       ]
     },
@@ -53,7 +53,7 @@
       "itemListElement": [
         {
           "@type": "HowToSupply",
-          "name": "0.5TL Zitronenschale"
+          "name": "0.5 TL Zitronenschale"
         }
       ]
     },
@@ -64,7 +64,7 @@
       "itemListElement": [
         {
           "@type": "HowToSupply",
-          "name": "40Stk Backoblaten"
+          "name": "40 Stk Backoblaten"
         }
       ]
     },

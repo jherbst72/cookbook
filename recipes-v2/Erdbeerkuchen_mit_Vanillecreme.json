@@ -3,11 +3,11 @@
   "@type": "Recipe",
   "name": "Erdbeerkuchen mit Vanillecreme",
   "recipeIngredient": [
-    "5Stk Eier",
+    "5 Stk Eier",
     "150g Zucker",
     "150g Mehl",
     "1 Vanillezucker",
-    "1Msp Backpulver",
+    "1 Msp Backpulver",
     "500g Erdbeeren",
     "100g Butter",
     "70g Staubzucker",
@@ -22,7 +22,7 @@
       "itemListElement": [
         {
           "@type": "HowToSupply",
-          "name": "5Stk Eier"
+          "name": "5 Stk Eier"
         },
         {
           "@type": "HowToSupply",
@@ -38,7 +38,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1Msp Backpulver"
+          "name": "1 Msp Backpulver"
         },
         {
           "@type": "HowToSupply",

@@ -7,9 +7,9 @@
     "1großes Bund Rucola",
     "350g Hähnchenbrustfilet",
     "4 Knoblauchzehen",
-    "2EL Olivenöl",
+    "2 EL Olivenöl",
     "100g Sahne",
-    "1TL Tomatenmark",
+    "1 TL Tomatenmark",
     "Salz",
     "Chilipulver"
   ],
@@ -44,7 +44,7 @@
       "itemListElement": [
         {
           "@type": "HowToSupply",
-          "name": "2EL Olivenöl"
+          "name": "2 EL Olivenöl"
         },
         {
           "@type": "HowToSupply",
@@ -52,7 +52,7 @@
         },
         {
           "@type": "HowToSupply",
-          "name": "1TL Tomatenmark"
+          "name": "1 TL Tomatenmark"
         },
         {
           "@type": "HowToSupply",
